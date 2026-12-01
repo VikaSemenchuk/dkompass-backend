@@ -1,0 +1,49 @@
+{
+    "compilerOptions": {
+        /* Runtime */
+        "target": "ES2025", 
+        "lib": [
+            "ES2025"
+        ],
+        "types": [
+            "node"
+        ],
+        /* Node Module Resolution */
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext", 
+        "customConditions": [
+            "development"
+        ], 
+        /* Build Output */
+        "rootDir": "./src", 
+        "outDir": "dist", 
+        "rewriteRelativeImportExtensions": true, 
+        /* Type Safety */
+        "noUncheckedIndexedAccess": true, 
+        /* Import And Syntax Checks */
+        "verbatimModuleSyntax": true, 
+        "isolatedModules": true, 
+        "erasableSyntaxOnly": true, 
+        /* Common Convenience */
+        "skipLibCheck": true, 
+        "resolveJsonModule": true, 
+        /* Default in TS7: Uncomment, if using TS5 or TS6 */
+        "strict": true, 
+        // "noUncheckedSideEffectImports": true, 
+        /* Optional: uncomment only when needed */
+        // "allowJs": true, 
+        // "checkJs": true, 
+        // "noImplicitOverride": true, 
+        // "noFallthroughCasesInSwitch": true, 
+        // "noImplicitReturns": true, 
+        // "exactOptionalPropertyTypes": true, 
+        "noUnusedLocals": true, 
+        // "noUnusedParameters": true, 
+        // "noEmit": true,
+      
+        // Use "paths" only for TS/bundler aliases. For Node runtime aliases, prefer package.json "imports".
+    },
+    "include": [
+        "src"
+    ] 
+}
