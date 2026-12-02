@@ -1,0 +1,71 @@
+[
+  {
+    "id": "situation.umzug-wohnen",
+    "name": "Umzug & Wohnen",
+    "description": "Eine Person plant einen Umzug, ist gerade umgezogen, sucht eine Wohnung oder benötigt Unterstützung bei Fragen und Problemen rund ums Wohnen.",
+    "intentExamples": [
+      "Ich ziehe nach Rheinland-Pfalz.",
+      "Ich bin gerade umgezogen. Was muss ich erledigen?",
+      "Ich suche eine Wohnung.",
+      "Ich finde keine Wohnung und brauche Hilfe.",
+      "Ich habe Probleme mit meinem Vermieter.",
+      "Welche Behörden muss ich nach meinem Umzug informieren?",
+      "Ich brauche Unterstützung bei meiner Wohnsituation."
+    ]
+  },
+  {
+    "id": "situation.aufenthalt",
+    "name": "Aufenthalt",
+    "description": "Eine Person benötigt Orientierung zu ihrem Aufenthaltsstatus, Einwanderung, Aufenthaltstiteln, Asyl, Verlängerungen, rechtlichen Voraussetzungen oder langfristigen Perspektiven in Deutschland.",
+    "intentExamples": [
+      "Ich möchte nach Deutschland ziehen.",
+      "Ich brauche einen Aufenthaltstitel.",
+      "Mein Aufenthaltstitel läuft bald ab.",
+      "Ich möchte meinen Aufenthalt verlängern.",
+      "Wie kann ich meine Aufenthaltserlaubnis ändern?",
+      "Ich möchte Asyl beantragen.",
+      "Ich möchte die deutsche Staatsangehörigkeit beantragen."
+    ]
+  },
+  {
+    "id": "situation.arbeit",
+    "name": "Arbeit",
+    "description": "Eine Person sucht Arbeit, möchte beruflich Fuß fassen, ihre Qualifikationen anerkennen lassen, sich weiterbilden oder benötigt Unterstützung bei arbeitsbezogenen Fragen.",
+    "intentExamples": [
+      "Ich suche Arbeit.",
+      "Ich möchte einen Job finden.",
+      "Wie kann ich meine ausländische Ausbildung anerkennen lassen?",
+      "Ich möchte mich beruflich weiterbilden.",
+      "Ich brauche Hilfe bei der Jobsuche.",
+      "Ich möchte eine Ausbildung machen.",
+      "Welche Möglichkeiten habe ich, in Deutschland zu arbeiten?"
+    ]
+  },
+  {
+    "id": "situation.familie",
+    "name": "Familie",
+    "description": "Eine Person benötigt Unterstützung bei familiären Angelegenheiten, etwa bei Partnerschaft, Kindern, Familienzusammenführung, Betreuung oder Veränderungen innerhalb der Familie.",
+    "intentExamples": [
+      "Ich möchte meine Familie nach Deutschland holen.",
+      "Ich möchte meine Frau oder meinen Mann nach Deutschland nachziehen lassen.",
+      "Ich habe ein Kind bekommen. Was muss ich erledigen?",
+      "Ich brauche einen Kindergartenplatz.",
+      "Ich möchte Unterstützung für meine Familie.",
+      "Ich habe Fragen zu Schule oder Betreuung meiner Kinder.",
+      "Meine familiäre Situation hat sich verändert."
+    ]
+  },
+  {
+    "id": "situation.fahrzeug",
+    "name": "Fahrzeug",
+    "description": "Eine Person benötigt Orientierung zu Fahrzeugen, Führerscheinen, Zulassung, Ummeldung, Import oder anderen mobilitätsbezogenen Verwaltungsangelegenheiten.",
+    "intentExamples": [
+      "Ich möchte ein Auto anmelden.",
+      "Ich muss mein Fahrzeug ummelden.",
+      "Ich habe ein Auto aus dem Ausland importiert.",
+      "Ich möchte meinen ausländischen Führerschein umschreiben lassen.",
+      "Ich brauche einen deutschen Führerschein.",
+      "Was muss ich tun, um ein Fahrzeug in Deutschland zuzulassen?"
+    ]
+  }
+]
