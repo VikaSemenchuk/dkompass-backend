@@ -11,8 +11,13 @@ export const connectToDB = async (): Promise<void> => {
   if (!DB_NAME) {
     throw new Error("DB_NAME is not defined in environment variables");
   }
-
-  await mongoose.connect(MONGODB_URI, {
-    dbName: DB_NAME,
-  });
+  try {
+    await mongoose.connect(MONGODB_URI, {
+      dbName: DB_NAME,
+    });
+    console.log("Connected to DB successfully");
+  } catch (error) {
+    console.error("DB connection failed:", error);
+    process.exit(1);
+  }
 };
