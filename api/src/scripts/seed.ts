@@ -3,7 +3,7 @@ import path from "node:path";
 import mongoose from "mongoose";
 import type { Types } from "mongoose";
 import { connectToDB } from "../db.ts";
-import { Situation, Category } from "#models";
+import { Situation, Category, Service } from "#models";
 
 const DATA_DIR = path.join(process.cwd(), "data");
 
@@ -37,7 +37,7 @@ try {
     situationIds.set(id, doc._id);
   }
 
-  let categoriesCount = 0;
+  const categoryIds = new Map<string, Types.ObjectId>();
 
   for (const { id, parentId, ...rest } of readAll("l2_")) {
     const situationId = situationIds.get(parentId);
@@ -45,16 +45,45 @@ try {
     if (!situationId)
       throw new Error(`No situation ${parentId} for category ${id}`);
 
-    await Category.findOneAndUpdate(
+    const doc = await Category.findOneAndUpdate(
       { key: id },
       { ...rest, key: id, situationId },
       { upsert: true, returnDocument: "after" },
     );
 
-    categoriesCount++;
+    if (!doc) throw new Error(`Category ${id} was not saved`);
+
+    categoryIds.set(id, doc._id);
   }
+
+  const fetchedAt = new Date();
+  let serviceCount = 0;
+
+  for (const { id, parentId, mayBeRelevant, ...rest } of readAll("l3_")) {
+    const categoryId = categoryIds.get(parentId);
+
+    if (!categoryId)
+      throw new Error(`No category ${parentId} for service ${id}`);
+
+    await Service.findOneAndUpdate(
+      { pvogId: id },
+      {
+        ...rest,
+        pvogId: id,
+        categoryId,
+        fetchedAt,
+        mayBeRelevant: (mayBeRelevant ?? []).filter(
+          (value: string) => !value.startsWith("{{"),
+        ),
+      },
+      { upsert: true, returnDocument: "after" },
+    );
+
+    serviceCount++;
+  }
+
   console.log(
-    `Seed done: ${situationIds.size} situations, ${categoriesCount} categories`,
+    `Seed done: ${situationIds.size} situations, ${categoryIds.size} categories, ${serviceCount} services`,
   );
 } catch (error) {
   console.error(error);
