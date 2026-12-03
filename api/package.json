@@ -2,17 +2,21 @@
   "name": "dkompass-api",
   "version": "1.0.0",
   "description": "",
-  "main": "dist/server.js",
+  "main": "dist/app.js",
   "imports": {
-      "#models": {
+    "#models": {
       "development": "./src/models/index.ts",
       "default": "./dist/models/index.js"
+    },
+    "#routes": {
+      "development": "./src/routes/index.ts",
+      "default": "./dist/routes/index.js"
     }
   },
   "scripts": {
-    "dev": "node --env-file=.env --watch --conditions development src/server.ts",
+    "dev": "node --env-file=.env --watch --conditions development src/app.ts",
     "build": "tsc",
-    "start": "node dist/server.js",
+    "start": "node dist/app.js",
     "seed": "node --env-file=.env --conditions development src/scripts/seed.ts"
   },
   "keywords": [],
