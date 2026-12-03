@@ -1,0 +1,1360 @@
+[
+  {
+    "de": "Förderung",
+    "uk": "підтримка",
+    "en": "support",
+    "note": "не «допомога» і не «фінансування»: один термін скрізь"
+  },
+  {
+    "de": "Wohnraumförderung",
+    "uk": "підтримка житла (Wohnraumförderung)",
+    "en": "housing support (Wohnraumförderung)"
+  },
+  {
+    "de": "Wohngeld",
+    "uk": "житлова субсидія (Wohngeld)",
+    "en": "housing benefit (Wohngeld)",
+    "note": "не плутати з Wohnraumförderung"
+  },
+  {
+    "de": "Anmeldung",
+    "uk": "реєстрація місця проживання (Anmeldung)",
+    "en": "registering your residence (Anmeldung)"
+  },
+  {
+    "de": "Abmeldung",
+    "uk": "зняття з реєстрації (Abmeldung)",
+    "en": "deregistration (Abmeldung)"
+  },
+  {
+    "de": "Melderegister",
+    "uk": "реєстр мешканців (Melderegister)",
+    "en": "residents' register (Melderegister)"
+  },
+  {
+    "de": "Meldebehörde",
+    "uk": "орган реєстрації (Meldebehörde)",
+    "en": "registration office (Meldebehörde)"
+  },
+  {
+    "de": "Rundfunkbeitrag",
+    "uk": "внесок за радіо- й телемовлення (Rundfunkbeitrag)",
+    "en": "broadcasting contribution (Rundfunkbeitrag)",
+    "note": "далі в тексті можна скорочувати до «внесок»"
+  },
+  {
+    "de": "Beitragsservice",
+    "uk": "служба внесків (Beitragsservice)",
+    "en": "contribution service (Beitragsservice)",
+    "note": "перевірити"
+  },
+  {
+    "de": "Wohnberechtigungsschein",
+    "uk": "свідоцтво на право отримання соціального житла (Wohnberechtigungsschein, WBS)",
+    "en": "housing entitlement certificate (Wohnberechtigungsschein, WBS)",
+    "note": "перевірити"
+  },
+  {
+    "de": "Antrag",
+    "uk": "заява",
+    "en": "application"
+  },
+  {
+    "de": "Bescheid",
+    "uk": "офіційне рішення (Bescheid)",
+    "en": "official decision (Bescheid)"
+  },
+  {
+    "de": "Haushaltsmitglieder",
+    "uk": "члени домогосподарства",
+    "en": "household members",
+    "note": "не «члени сім'ї»"
+  },
+  {
+    "de": "Darlehen",
+    "uk": "кредит",
+    "en": "loan"
+  },
+  {
+    "de": "Förderzusage",
+    "uk": "рішення про підтримку (Förderzusage)",
+    "en": "funding commitment (Förderzusage)"
+  },
+  {
+    "de": "Rechtsanspruch",
+    "uk": "юридичне право",
+    "en": "legal entitlement",
+    "note": "не «правова вимога»"
+  },
+  {
+    "de": "Genossenschaftsanteile",
+    "uk": "паї в житловому кооперативі",
+    "en": "cooperative shares"
+  },
+  {
+    "de": "Pfleger",
+    "uk": "піклувальник (Pfleger)",
+    "en": "curator (Pfleger)",
+    "note": "перевірити"
+  },
+  {
+    "de": "Betreuer",
+    "uk": "опікун (Betreuer)",
+    "en": "legal guardian (Betreuer)",
+    "note": "перевірити"
+  },
+  {
+    "de": "Mietzuschuss",
+    "uk": "дотація на оренду (Mietzuschuss)",
+    "en": "rent subsidy (Mietzuschuss)",
+    "note": "перевірити"
+  },
+  {
+    "de": "Lastenzuschuss",
+    "uk": "дотація на витрати (Lastenzuschuss)",
+    "en": "owner's costs subsidy (Lastenzuschuss)",
+    "note": "перевірити"
+  },
+  {
+    "de": "Bürgeramt",
+    "uk": "відділ обслуговування громадян (Bürgeramt)",
+    "en": "citizens' office (Bürgeramt)"
+  },
+  {
+    "de": "Heim",
+    "uk": "заклад проживання (Heim)",
+    "en": "residential home (Heim)",
+    "note": "заклад проживання (Heim), коли йдеться про установу; «дім» у розмовному «Ihr Heim»; у складних словах (Altenheim, Pflegeheim, Wohnheim) — без дужок: «заклад проживання для літніх людей»"
+  },
+  {
+    "de": "Unterstützung",
+    "uk": "допомога",
+    "en": "assistance",
+    "note": "загальна допомога, не фінансова програма; для Förderung — «підтримка»"
+  },
+  {
+    "de": "Hilfe",
+    "uk": "допомога",
+    "en": "help"
+  },
+  {
+    "de": "Anspruch",
+    "uk": "право (на виплату)",
+    "en": "entitlement",
+    "note": "«Anspruch auf X haben» → «мати право на X»"
+  },
+  {
+    "de": "Voraussetzungen",
+    "uk": "умови",
+    "en": "requirements"
+  },
+  {
+    "de": "Gemeinde",
+    "uk": "громада",
+    "en": "municipality"
+  },
+  {
+    "de": "Einkommen",
+    "uk": "дохід",
+    "en": "income"
+  },
+  {
+    "de": "Einkommensgrenze",
+    "uk": "межа доходу",
+    "en": "income limit"
+  },
+  {
+    "de": "Vermieter",
+    "uk": "орендодавець (жін.: орендодавиця)",
+    "en": "landlord"
+  },
+  {
+    "de": "Mieter",
+    "uk": "орендар",
+    "en": "tenant"
+  },
+  {
+    "de": "Untermieter",
+    "uk": "піднаймач",
+    "en": "subtenant"
+  },
+  {
+    "de": "Eigentümer",
+    "uk": "власник",
+    "en": "owner"
+  },
+  {
+    "de": "Eigenheim",
+    "uk": "власний будинок",
+    "en": "owner-occupied house",
+    "note": "у синонімах: Einfamilienhaus"
+  },
+  {
+    "de": "Eigentumswohnung",
+    "uk": "квартира у власності",
+    "en": "owner-occupied apartment"
+  },
+  {
+    "de": "Wohnung",
+    "uk": "житло / квартира",
+    "en": "home / flat",
+    "note": "за замовчуванням «житло»; у темі Rundfunkbeitrag — «квартира» (внесок за квартиру)"
+  },
+  {
+    "de": "Wohnraum",
+    "uk": "житло",
+    "en": "housing / living space"
+  },
+  {
+    "de": "Wohnsitz",
+    "uk": "місце проживання",
+    "en": "place of residence"
+  },
+  {
+    "de": "Hauptwohnsitz",
+    "uk": "основне місце проживання (Hauptwohnsitz)",
+    "en": "main residence (Hauptwohnsitz)"
+  },
+  {
+    "de": "Nebenwohnung",
+    "uk": "додаткове житло (Nebenwohnung)",
+    "en": "secondary residence (Nebenwohnung)",
+    "note": "як у вже перекладеному Rundfunkbeitrag"
+  },
+  {
+    "de": "Zweitwohnung",
+    "uk": "друге житло (Zweitwohnung)",
+    "en": "second home (Zweitwohnung)"
+  },
+  {
+    "de": "Ummeldung",
+    "uk": "перереєстрація (Ummeldung)",
+    "en": "re-registration (Ummeldung)",
+    "note": "із синонімів: реєстрація нової адреси при переїзді"
+  },
+  {
+    "de": "Meldebestätigung",
+    "uk": "підтвердження реєстрації (Meldebestätigung)",
+    "en": "registration confirmation (Meldebestätigung)"
+  },
+  {
+    "de": "Meldeschein",
+    "uk": "анкета реєстрації (Meldeschein)",
+    "en": "registration form (Meldeschein)",
+    "note": "перевірити"
+  },
+  {
+    "de": "Einzug",
+    "uk": "заселення",
+    "en": "moving in"
+  },
+  {
+    "de": "Umzug",
+    "uk": "переїзд",
+    "en": "move"
+  },
+  {
+    "de": "Beitragspflicht",
+    "uk": "обов'язок сплачувати внесок (Beitragspflicht)",
+    "en": "obligation to pay the contribution (Beitragspflicht)"
+  },
+  {
+    "de": "GEZ",
+    "uk": "GEZ",
+    "en": "GEZ",
+    "note": "стара назва Beitragsservice (Gebühreneinzugszentrale); Rundfunkgebühr — стара назва Rundfunkbeitrag. Можна написати «раніше GEZ» лише якщо це є в синонімах послуги"
+  },
+  {
+    "de": "Gebühr",
+    "uk": "збір",
+    "en": "fee"
+  },
+  {
+    "de": "Beitrag",
+    "uk": "внесок",
+    "en": "contribution"
+  },
+  {
+    "de": "Befreiung",
+    "uk": "звільнення (від внеску)",
+    "en": "exemption"
+  },
+  {
+    "de": "Ermäßigung",
+    "uk": "зменшення (внеску)",
+    "en": "reduction"
+  },
+  {
+    "de": "Sozialtarif",
+    "uk": "соціальний тариф (Sozialtarif)",
+    "en": "social tariff (Sozialtarif)",
+    "note": "перевірити"
+  },
+  {
+    "de": "Sozialleistungen",
+    "uk": "соціальні виплати",
+    "en": "social benefits"
+  },
+  {
+    "de": "Grundsicherung",
+    "uk": "базове забезпечення (Grundsicherung)",
+    "en": "basic income support (Grundsicherung)"
+  },
+  {
+    "de": "Grundsicherung für Arbeitsuchende",
+    "uk": "базове забезпечення для осіб, що шукають роботу",
+    "en": "basic income support for jobseekers",
+    "note": "система, в межах якої виплачується Grundsicherungsgeld (раніше Bürgergeld)"
+  },
+  {
+    "de": "Bürgergeld",
+    "uk": "Bürgergeld (з 1 липня 2026 — Grundsicherungsgeld)",
+    "en": "Bürgergeld (replaced by Grundsicherungsgeld on 1 July 2026)",
+    "note": "у PVOG-тексті ще стара назва; перекладаємо вірно джерелу й додаємо нову назву в дужках. Jobcenter можуть вживати стару назву до кінця 2026"
+  },
+  {
+    "de": "Einmalige Leistungen",
+    "uk": "одноразові виплати (Einmalige Leistungen)",
+    "en": "one-off benefits (Einmalige Leistungen)",
+    "note": "із синонімів: Erstausstattung, Sonderbedarf, орто-взуття"
+  },
+  {
+    "de": "Sonderbedarf",
+    "uk": "особлива потреба (Sonderbedarf)",
+    "en": "special need (Sonderbedarf)",
+    "note": "Множина Sonderbedarfe в EN: \"special needs (Sonderbedarfe)\""
+  },
+  {
+    "de": "Erstausstattung",
+    "uk": "перше облаштування (Erstausstattung)",
+    "en": "initial equipment (Erstausstattung)",
+    "note": "із синонімів: меблі, одяг, побутова техніка, вагітність і народження"
+  },
+  {
+    "de": "Zuschuss",
+    "uk": "дотація",
+    "en": "subsidy"
+  },
+  {
+    "de": "Leistungen",
+    "uk": "виплати / послуги",
+    "en": "benefits / services",
+    "note": "соціальні Leistungen → «виплати»; послуга порталу (Verwaltungsleistung) → «послуга»"
+  },
+  {
+    "de": "Maßnahmen",
+    "uk": "заходи",
+    "en": "measures"
+  },
+  {
+    "de": "Unterlagen",
+    "uk": "документи",
+    "en": "documents"
+  },
+  {
+    "de": "Ablauf",
+    "uk": "порядок дій",
+    "en": "procedure"
+  },
+  {
+    "de": "Haushalt",
+    "uk": "домогосподарство",
+    "en": "household"
+  },
+  {
+    "de": "Behinderung",
+    "uk": "інвалідність",
+    "en": "disability",
+    "note": "«люди з інвалідністю»"
+  },
+  {
+    "de": "Abfall",
+    "uk": "відходи",
+    "en": "waste"
+  },
+  {
+    "de": "Verpackungsabfälle",
+    "uk": "пакувальні відходи",
+    "en": "packaging waste"
+  },
+  {
+    "de": "Grubenbild",
+    "uk": "гірничий план (Grubenbild)",
+    "en": "mine plan (Grubenbild)"
+  },
+  {
+    "de": "Grundsteuermessbetrag",
+    "uk": "базова сума земельного податку (Grundsteuermessbetrag)",
+    "en": "property tax base amount (Grundsteuermessbetrag)",
+    "note": "перевірити"
+  },
+  {
+    "de": "Wohnförderkonto",
+    "uk": "Wohnförderkonto (облік пенсійних накопичень, вкладених у власне житло)",
+    "en": "Wohnförderkonto (record of pension savings invested in owner-occupied housing)",
+    "note": "пояснення в дужках — лише при першій згадці в кожному тексті (name, teaser, description); далі просто Wohnförderkonto. Auflösung → «закриття»"
+  },
+  {
+    "de": "Übermittlungssperre",
+    "uk": "заборона передачі даних (Übermittlungssperre)",
+    "en": "data transmission block (Übermittlungssperre)",
+    "note": "перевірити"
+  },
+  {
+    "de": "Auskunftssperre",
+    "uk": "заборона надання відомостей (Auskunftssperre)",
+    "en": "information block (Auskunftssperre)",
+    "note": "перевірити"
+  },
+  {
+    "de": "Obdachlosigkeit",
+    "uk": "безпритульність",
+    "en": "homelessness"
+  },
+  {
+    "de": "Haushaltshilfe",
+    "uk": "домашня помічниця (Haushaltshilfe)",
+    "en": "domestic help (Haushaltshilfe)"
+  },
+  {
+    "de": "Minijob",
+    "uk": "Minijob (мініджоб)",
+    "en": "mini-job (Minijob)"
+  },
+  {
+    "de": "Geoblocking-Verordnung",
+    "uk": "регламент про геоблокування (Geoblocking-Verordnung)",
+    "en": "Geo-blocking Regulation (Geoblocking-Verordnung)"
+  },
+  {
+    "de": "Pflegeversicherung",
+    "uk": "страхування на випадок потреби в догляді (Pflegeversicherung)",
+    "en": "long-term care insurance (Pflegeversicherung)",
+    "note": "Pflege = догляд за людиною, яка не може сама впоратись із побутом; страховий випадок — потреба в догляді, а не сам догляд"
+  },
+  {
+    "de": "Mitgliedstaat",
+    "uk": "держава-член ЄС",
+    "en": "EU member state"
+  },
+  {
+    "de": "Gleichbehandlungsstelle",
+    "uk": "служба рівного ставлення (Gleichbehandlungsstelle)",
+    "en": "equal treatment office (Gleichbehandlungsstelle)",
+    "note": "перевірити"
+  },
+  {
+    "de": "Grundsicherungsgeld",
+    "uk": "Grundsicherungsgeld (раніше Bürgergeld)",
+    "en": "Grundsicherungsgeld (formerly Bürgergeld)",
+    "note": "нова назва з 1 липня 2026; не перекладати"
+  },
+  {
+    "de": "Pflegekasse",
+    "uk": "каса страхування на випадок потреби в догляді (Pflegekasse)",
+    "en": "long-term care insurance fund (Pflegekasse)",
+    "note": "діє при кожній Krankenkasse; німецька назва в дужках обов'язкова"
+  },
+  {
+    "de": "Pflegebedürftigkeit",
+    "uk": "потреба в догляді",
+    "en": "need for care"
+  },
+  {
+    "de": "Zulage",
+    "uk": "державна доплата",
+    "en": "state allowance (Zulage)",
+    "note": "не «надбавка»: у контексті Riester це доплата від держави до пенсійних накопичень"
+  },
+  {
+    "de": "Zentrale Zulagenstelle für Altersvermögen",
+    "uk": "Центральна служба державних доплат до пенсійних накопичень (Zentrale Zulagenstelle für Altersvermögen, ZfA)",
+    "en": "Central Office for Retirement Savings Allowances (Zentrale Zulagenstelle für Altersvermögen, ZfA)",
+    "note": "підрозділ Deutsche Rentenversicherung Bund; виплачує Riester-Zulage і веде Wohnförderkonto; офіційного українського відповідника немає"
+  },
+  {
+    "de": "Umbau",
+    "uk": "переобладнання",
+    "en": "conversion / adaptation",
+    "note": "контекст: пристосування житла до потреб людини, яка потребує догляду (Treppenlift, ширші двері), а не перебудова конструкцій"
+  },
+  {
+    "de": "Umbaumaßnahme",
+    "uk": "роботи з переобладнання",
+    "en": "conversion works"
+  },
+  {
+    "de": "Baumaßnahme",
+    "uk": "будівельні роботи",
+    "en": "construction work",
+    "note": "не «будівельний захід»; самостійне Maßnahme → «захід»"
+  },
+  {
+    "de": "Leichte Sprache",
+    "uk": "спрощена німецька (Leichte Sprache)",
+    "en": "Easy Read German (Leichte Sprache)",
+    "note": "німецький стандарт спрощених текстів, самі тексти німецькою. Підпис посилання: «Текст спрощеною німецькою (Leichte Sprache)»; не просто «легка мова»"
+  },
+  {
+    "de": "Haushaltsscheck",
+    "uk": "процедура «побутовий чек» (Haushaltsscheck)",
+    "en": "household cheque procedure (Haushaltsscheck)",
+    "note": "спрощена процедура для домашніх працівників; перевірити, чи зрозуміло"
+  },
+  {
+    "de": "Halbjahresscheck",
+    "uk": "піврічний чек (Halbjahresscheck)",
+    "en": "half-year cheque (Halbjahresscheck)"
+  },
+  {
+    "de": "Änderungsscheck",
+    "uk": "чек змін (Änderungsscheck)",
+    "en": "change cheque (Änderungsscheck)"
+  },
+  {
+    "de": "Haushaltsscheck-Rechner",
+    "uk": "калькулятор Haushaltsscheck",
+    "en": "Haushaltsscheck calculator"
+  },
+  {
+    "de": "Minijob-Zentrale",
+    "uk": "Центр мініджобів (Minijob-Zentrale)",
+    "en": "Minijob Centre (Minijob-Zentrale)"
+  },
+  {
+    "de": "geringfügige Beschäftigung",
+    "uk": "незначна зайнятість (geringfügige Beschäftigung)",
+    "en": "marginal employment (geringfügige Beschäftigung)"
+  },
+  {
+    "de": "Umlagen",
+    "uk": "внески роботодавця (Umlagen)",
+    "en": "employer levies (Umlagen)",
+    "note": "збори роботодавців, наприклад на випадок хвороби чи материнства; в описі не розшифровано; перевірити"
+  },
+  {
+    "de": "Arbeitsentgelt",
+    "uk": "заробітна плата",
+    "en": "pay"
+  },
+  {
+    "de": "Finanzamt",
+    "uk": "податкова інспекція (Finanzamt)",
+    "en": "tax office (Finanzamt)"
+  },
+  {
+    "de": "Räumungsklage",
+    "uk": "позов про виселення (Räumungsklage)",
+    "en": "eviction action (Räumungsklage)"
+  },
+  {
+    "de": "Zwangsräumung",
+    "uk": "примусове виселення (Zwangsräumung)",
+    "en": "forced eviction (Zwangsräumung)"
+  },
+  {
+    "de": "Wohnungslosigkeit",
+    "uk": "відсутність житла (Wohnungslosigkeit)",
+    "en": "homelessness (Wohnungslosigkeit)",
+    "note": "не плутати з Obdachlosigkeit («безпритульність»)"
+  },
+  {
+    "de": "Notunterkunft",
+    "uk": "тимчасовий притулок (Notunterkunft)",
+    "en": "emergency accommodation (Notunterkunft)"
+  },
+  {
+    "de": "Kaution",
+    "uk": "орендний депозит (Kaution)",
+    "en": "rental deposit (Kaution)",
+    "note": "не «застава»: це гроші, які орендар вносить орендодавцеві як забезпечення"
+  },
+  {
+    "de": "Sicherheitsleistung",
+    "uk": "забезпечення (Sicherheitsleistung)",
+    "en": "security (Sicherheitsleistung)",
+    "note": "часто синонім Kaution; перевірити за контекстом"
+  },
+  {
+    "de": "Maklerprovision",
+    "uk": "комісія рієлтора (Maklerprovision)",
+    "en": "estate agent's commission (Maklerprovision)"
+  },
+  {
+    "de": "Sozialamt",
+    "uk": "відділ соціальної допомоги (Sozialamt)",
+    "en": "social welfare office (Sozialamt)",
+    "note": "орган, що виплачує соціальну допомогу; не «соціальне відомство»"
+  },
+  {
+    "de": "Allgemeiner Sozialdienst",
+    "uk": "загальна соціальна служба (Allgemeiner Sozialdienst)",
+    "en": "general social service (Allgemeiner Sozialdienst)"
+  },
+  {
+    "de": "Sozialwohnung",
+    "uk": "соціальне житло (Sozialwohnung)",
+    "en": "social housing unit (Sozialwohnung)",
+    "note": "В EN у вкладених дужках: «subsidised home (social housing unit, Sozialwohnung)», без вкладених дужок."
+  },
+  {
+    "de": "Auflösung (Wohnförderkonto)",
+    "uk": "закриття",
+    "en": "closure",
+    "note": "Wohnförderkonto лишається німецькою («konto» → «закриття» читається природно); не «ліквідація» (звучить як ліквідація підприємства). Auflösungsbetrag → «сума закриття (Auflösungsbetrag)»"
+  },
+  {
+    "de": "Aufenthaltstitel",
+    "uk": "дозвіл на проживання (Aufenthaltstitel)",
+    "en": "residence permit (Aufenthaltstitel)"
+  },
+  {
+    "de": "Meldebescheinigung",
+    "uk": "довідка про реєстрацію (Meldebescheinigung)",
+    "en": "registration certificate (Meldebescheinigung)"
+  },
+  {
+    "de": "Zulassung",
+    "uk": "реєстрація транспортного засобу (Zulassung)",
+    "en": "vehicle registration (Zulassung)"
+  },
+  {
+    "de": "Familienzusammenführung",
+    "uk": "возз'єднання сім'ї (Familienzusammenführung)",
+    "en": "family reunification (Familienzusammenführung)"
+  },
+  {
+    "de": "Meldepflicht",
+    "uk": "обов'язок реєстрації (Meldepflicht)",
+    "en": "registration obligation (Meldepflicht)"
+  },
+  {
+    "de": "Bundesnetzagentur",
+    "uk": "Федеральне мережеве агентство (Bundesnetzagentur)",
+    "en": "Federal Network Agency (Bundesnetzagentur)",
+    "note": "BNetzA; перевірити"
+  },
+  {
+    "de": "familienhafte Mithilfe",
+    "uk": "допомога в межах сім'ї (familienhafte Mithilfe)",
+    "en": "help within the family (familienhafte Mithilfe)"
+  },
+  {
+    "de": "Arbeitslosengeld I",
+    "uk": "допомога по безробіттю I (Arbeitslosengeld I)",
+    "en": "unemployment benefit I (Arbeitslosengeld I)"
+  },
+  {
+    "de": "Arbeitslosengeld II",
+    "uk": "допомога по безробіттю II (Arbeitslosengeld II)",
+    "en": "unemployment benefit II (Arbeitslosengeld II)",
+    "note": "стара назва (до 2023 р., потім Bürgergeld, з 1.07.2026 Grundsicherungsgeld); у PVOG-тексті ще вживається; перекладаємо вірно джерелу Стара назва, лишаємо за джерелом; в EN: \"unemployment benefit II (Arbeitslosengeld II)\"."
+  },
+  {
+    "de": "Übergangsgeld",
+    "uk": "перехідна допомога (Übergangsgeld)",
+    "en": "transitional allowance (Übergangsgeld)",
+    "note": "перевірити"
+  },
+  {
+    "de": "Rundfunkbeitragspflicht",
+    "uk": "обов'язок сплачувати внесок за радіо- й телемовлення (Rundfunkbeitragspflicht)",
+    "en": "obligation to pay the broadcasting contribution (Rundfunkbeitragspflicht)"
+  },
+  {
+    "de": "Ferienwohnung",
+    "uk": "квартира для відпустки",
+    "en": "holiday flat"
+  },
+  {
+    "de": "Wohnwagen",
+    "uk": "кемпінговий причіп",
+    "en": "caravan",
+    "note": "правопис: «причіп» (род. відм. мн. «причепів»), не «причеп»"
+  },
+  {
+    "de": "Schwerbehindertenausweis",
+    "uk": "посвідчення особи з тяжкою інвалідністю (Schwerbehindertenausweis)",
+    "en": "severe disability card (Schwerbehindertenausweis)"
+  },
+  {
+    "de": "Merkzeichen",
+    "uk": "позначка (Merkzeichen)",
+    "en": "marker (Merkzeichen)",
+    "note": "позначка в посвідченні; «RF» в описі не розшифровується"
+  },
+  {
+    "de": "Wählergruppen",
+    "uk": "виборчі об'єднання",
+    "en": "voter associations",
+    "note": "не «виборчі групи»: це можна прочитати як групи виборців"
+  },
+  {
+    "de": "Träger von Wahlvorschlägen",
+    "uk": "суб'єкти, що висувають кандидатів",
+    "en": "bodies nominating candidates"
+  },
+  {
+    "de": "Mandatsträger",
+    "uk": "виборні представники",
+    "en": "elected representatives",
+    "note": "особи з виборним мандатом (депутати, радники)"
+  },
+  {
+    "de": "Bundesmeldegesetz",
+    "uk": "Федеральний закон про реєстрацію (Bundesmeldegesetz, BMG)",
+    "en": "Federal Registration Act (Bundesmeldegesetz, BMG)"
+  },
+  {
+    "de": "Widerspruch",
+    "uk": "заперечення",
+    "en": "objection"
+  },
+  {
+    "de": "öffentlich-rechtliche Religionsgesellschaft",
+    "uk": "публічно-правова релігійна організація",
+    "en": "public-law religious society"
+  },
+  {
+    "de": "Grundsteuer",
+    "uk": "земельний податок (Grundsteuer)",
+    "en": "land tax (Grundsteuer)"
+  },
+  {
+    "de": "Grundbesitz",
+    "uk": "нерухоме майно (Grundbesitz)",
+    "en": "real property (Grundbesitz)"
+  },
+  {
+    "de": "Einheitswert",
+    "uk": "єдина вартість (Einheitswert)",
+    "en": "standard value (Einheitswert)"
+  },
+  {
+    "de": "Steuermesszahl",
+    "uk": "коефіцієнт (Steuermesszahl)",
+    "en": "tax assessment rate (Steuermesszahl)",
+    "note": "v.T. = проміле (vom Tausend)"
+  },
+  {
+    "de": "Grundsteuermessbescheid",
+    "uk": "рішення про базову суму земельного податку (Grundsteuermessbescheid)",
+    "en": "property tax base amount notice (Grundsteuermessbescheid)"
+  },
+  {
+    "de": "Wohngeldbehörde",
+    "uk": "орган з питань житлової субсидії (Wohngeldbehörde)",
+    "en": "housing benefit authority (Wohngeldbehörde)"
+  },
+  {
+    "de": "Belegungsbindung",
+    "uk": "зобов'язання щодо заселення",
+    "en": "occupancy restriction (Belegungsbindung)"
+  },
+  {
+    "de": "Mietbindung",
+    "uk": "обмеження орендної плати (Mietbindung)",
+    "en": "rent restriction (Mietbindung)"
+  },
+  {
+    "de": "Nettokaltmiete",
+    "uk": "орендна плата без експлуатаційних витрат (Nettokaltmiete)",
+    "en": "net basic rent (Nettokaltmiete)"
+  },
+  {
+    "de": "Fördermietenstufe",
+    "uk": "ступінь орендної плати за підтримки (Fördermietenstufe)",
+    "en": "subsidised rent level (Fördermietenstufe)"
+  },
+  {
+    "de": "verbandsfreie Gemeinde",
+    "uk": "громада поза об'єднанням (verbandsfreie Gemeinde)",
+    "en": "municipality not part of an association (verbandsfreie Gemeinde)",
+    "note": "специфіка землі Рейнланд-Пфальц"
+  },
+  {
+    "de": "Verbandsgemeinde",
+    "uk": "об'єднана громада (Verbandsgemeinde)",
+    "en": "association of municipalities (Verbandsgemeinde)",
+    "note": "не плутати з українськими ОТГ; німецька назва в дужках обов'язкова"
+  },
+  {
+    "de": "kreisfreie Stadt",
+    "uk": "місто зі статусом самостійного округу (kreisfreie Stadt)",
+    "en": "independent city (kreisfreie Stadt)"
+  },
+  {
+    "de": "gemeinnützige Körperschaft",
+    "uk": "організація, що діє на загальну користь (gemeinnützige Körperschaft)",
+    "en": "non-profit body (gemeinnützige Körperschaft)",
+    "note": "не «неприбуткова організація»: податкове значення в Німеччині інше"
+  },
+  {
+    "de": "Belastung",
+    "uk": "витрати на власне житло",
+    "en": "costs of owner-occupied housing",
+    "note": "витрати власника (іпотека, утримання), узгоджено з Lastenzuschuss"
+  },
+  {
+    "de": "Hauptwohnung",
+    "uk": "основне місце проживання (Hauptwohnung)",
+    "en": "main residence (Hauptwohnung)",
+    "note": "Hauptwohnsitz теж «основне місце проживання»; німецьке слово в дужках розрізняє"
+  },
+  {
+    "de": "Bewilligungszeitraum",
+    "uk": "період призначення (Bewilligungszeitraum)",
+    "en": "approval period (Bewilligungszeitraum)"
+  },
+  {
+    "de": "Wiederholungsantrag",
+    "uk": "повторна заява (Wiederholungsantrag)",
+    "en": "repeat application (Wiederholungsantrag)"
+  },
+  {
+    "de": "Weiterleistung",
+    "uk": "продовження виплати",
+    "en": "continuation of payment"
+  },
+  {
+    "de": "Eingliederungshilfe",
+    "uk": "допомога з інтеграції (Eingliederungshilfe)",
+    "en": "integration assistance (Eingliederungshilfe)",
+    "note": "соціальне право, допомога людям з інвалідністю"
+  },
+  {
+    "de": "besondere Wohnformen",
+    "uk": "особливі форми проживання",
+    "en": "special forms of housing"
+  },
+  {
+    "de": "Grundsicherung im Alter",
+    "uk": "базове забезпечення в старості (Grundsicherung im Alter)",
+    "en": "basic income support in old age (Grundsicherung im Alter)"
+  },
+  {
+    "de": "Erwerbsminderung",
+    "uk": "знижена працездатність (Erwerbsminderung)",
+    "en": "reduced earning capacity (Erwerbsminderung)"
+  },
+  {
+    "de": "Hilfe zum Lebensunterhalt",
+    "uk": "допомога на проживання (Hilfe zum Lebensunterhalt)",
+    "en": "assistance with living costs (Hilfe zum Lebensunterhalt)"
+  },
+  {
+    "de": "Transferleistung",
+    "uk": "трансфертна виплата (Transferleistung)",
+    "en": "transfer benefit (Transferleistung)"
+  },
+  {
+    "de": "Kosten der Unterkunft",
+    "uk": "витрати на житло",
+    "en": "housing costs"
+  },
+  {
+    "de": "Sozialleistungsträger",
+    "uk": "орган, що надає соціальні виплати",
+    "en": "social benefits authority"
+  },
+  {
+    "de": "Duale Systeme",
+    "uk": "дуальні системи (Duale Systeme)",
+    "en": "dual systems (Duale Systeme)",
+    "note": "німецька система утилізації упаковки; відповідника немає"
+  },
+  {
+    "de": "Gelber Sack",
+    "uk": "жовтий мішок (Gelber Sack)",
+    "en": "yellow bag (Gelber Sack)"
+  },
+  {
+    "de": "Leichtverpackungen",
+    "uk": "легка упаковка",
+    "en": "lightweight packaging"
+  },
+  {
+    "de": "Verpackungsgesetz",
+    "uk": "Закон про упаковку (Verpackungsgesetz)",
+    "en": "Packaging Act (Verpackungsgesetz)"
+  },
+  {
+    "de": "Verkaufsverpackungen",
+    "uk": "торгова упаковка",
+    "en": "sales packaging"
+  },
+  {
+    "de": "Wertstoffsammelplatz",
+    "uk": "майданчик збору вторинної сировини",
+    "en": "recycling centre (Wertstoffsammelplatz)"
+  },
+  {
+    "de": "Bergschaden",
+    "uk": "гірнича шкода (Bergschaden)",
+    "en": "mining damage (Bergschaden)"
+  },
+  {
+    "de": "Bergbaubetrieb",
+    "uk": "гірниче підприємство",
+    "en": "mining operation"
+  },
+  {
+    "de": "Einwirkungsbereich",
+    "uk": "зона впливу",
+    "en": "area of influence"
+  },
+  {
+    "de": "Immission",
+    "uk": "шкідливі впливи (Immissionen)",
+    "en": "harmful environmental effects (Immissionen)",
+    "note": "шум, пил, вібрація; не «імісії»"
+  },
+  {
+    "de": "rissliche Darstellung",
+    "uk": "креслення",
+    "en": "technical drawings"
+  },
+  {
+    "de": "Sorgeberechtigter",
+    "uk": "особа, яка має право на опіку (Sorgeberechtigter)",
+    "en": "person with parental custody (Sorgeberechtigter)",
+    "note": "не «опікун»: за ним закріплено Betreuer; зазвичай батьки"
+  },
+  {
+    "de": "Kfz-Umschreibung",
+    "uk": "переоформлення транспортного засобу (Kfz-Umschreibung)",
+    "en": "vehicle re-registration (Kfz-Umschreibung)",
+    "note": "зміна даних у реєстрації авто, не Ummeldung"
+  },
+  {
+    "de": "Anmeldeformular",
+    "uk": "анкета для реєстрації",
+    "en": "registration form"
+  },
+  {
+    "de": "Zulassungsstelle",
+    "uk": "відділ реєстрації транспортних засобів (Zulassungsstelle)",
+    "en": "vehicle registration office (Zulassungsstelle)"
+  },
+  {
+    "de": "KFZ-Schein",
+    "uk": "свідоцтво про реєстрацію транспортного засобу (KFZ-Schein)",
+    "en": "vehicle registration certificate (KFZ-Schein)"
+  },
+  {
+    "de": "Personalausweis",
+    "uk": "посвідчення особи (Personalausweis)",
+    "en": "identity card (Personalausweis)"
+  },
+  {
+    "de": "Bundesdruckerei",
+    "uk": "Федеральна друкарня (Bundesdruckerei)",
+    "en": "Federal Printing Office (Bundesdruckerei)"
+  },
+  {
+    "de": "Abfallvermeidung",
+    "uk": "запобігання відходам (Abfallvermeidung)",
+    "en": "waste prevention (Abfallvermeidung)"
+  },
+  {
+    "de": "Abfallhierarchie",
+    "uk": "ієрархія відходів (Abfallhierarchie)",
+    "en": "waste hierarchy (Abfallhierarchie)"
+  },
+  {
+    "de": "Wiederverwendung",
+    "uk": "повторне використання (Wiederverwendung)",
+    "en": "reuse (Wiederverwendung)"
+  },
+  {
+    "de": "Verwertung",
+    "uk": "переробка",
+    "en": "recovery (Verwertung)",
+    "note": "про відходи"
+  },
+  {
+    "de": "Beseitigung",
+    "uk": "видалення",
+    "en": "disposal (Beseitigung)",
+    "note": "про відходи"
+  },
+  {
+    "de": "dinglich Nutzungsberechtigte",
+    "uk": "особи з речовим правом користування (dinglich Nutzungsberechtigte)",
+    "en": "persons with a right in rem to use the property (dinglich Nutzungsberechtigte)"
+  },
+  {
+    "de": "Tilgungszuschuss",
+    "uk": "дотація на погашення кредиту (Tilgungszuschuss)",
+    "en": "repayment grant (Tilgungszuschuss)"
+  },
+  {
+    "de": "Einliegerwohnung",
+    "uk": "окрема квартира в будинку (Einliegerwohnung)",
+    "en": "self-contained flat within a house (Einliegerwohnung)"
+  },
+  {
+    "de": "Landesbank",
+    "uk": "Земельний банк",
+    "en": "state bank (Landesbank)"
+  },
+  {
+    "de": "Aufenthalt",
+    "uk": "перебування",
+    "en": "stay in Germany",
+    "note": "назва ситуації; «Residence» не брати: плутається з Wohnsitz"
+  },
+  {
+    "de": "Fahrzeug",
+    "uk": "транспортний засіб",
+    "en": "vehicle"
+  },
+  {
+    "de": "Führerschein",
+    "uk": "посвідчення водія",
+    "en": "driving licence"
+  },
+  {
+    "de": "Einwanderung",
+    "uk": "імміграція",
+    "en": "immigration"
+  },
+  {
+    "de": "Asyl",
+    "uk": "притулок",
+    "en": "asylum"
+  },
+  {
+    "de": "Verlängerung",
+    "uk": "продовження",
+    "en": "extension"
+  },
+  {
+    "de": "Weiterbildung",
+    "uk": "підвищення кваліфікації",
+    "en": "further training"
+  },
+  {
+    "de": "kommunale Gebühren",
+    "uk": "місцеві збори",
+    "en": "municipal fees"
+  },
+  {
+    "de": "Partnerschaft",
+    "uk": "партнерство",
+    "en": "partnership"
+  },
+  {
+    "de": "Betreuung",
+    "uk": "догляд",
+    "en": "care"
+  },
+  {
+    "de": "Abfallentsorgung",
+    "uk": "утилізація відходів",
+    "en": "waste disposal"
+  },
+  {
+    "de": "Jobcenter",
+    "uk": "Jobcenter",
+    "en": "job centre (Jobcenter)",
+    "note": "у UK лишено без перекладу; в EN при першій згадці «job centre (Jobcenter)»"
+  },
+  {
+    "de": "Geoblocking",
+    "uk": "геоблокування (Geoblocking)",
+    "en": "geo-blocking (Geoblocking)"
+  },
+  {
+    "de": "Beschwerdeformular Geoblocking",
+    "uk": "форма скарги на геоблокування (Beschwerdeformular Geoblocking)",
+    "en": "geo-blocking complaint form (Beschwerdeformular Geoblocking)"
+  },
+  {
+    "de": "Endnutzer",
+    "uk": "кінцеві споживачі (бізнес)",
+    "en": "end-user businesses",
+    "note": "endnutzende Unternehmen"
+  },
+  {
+    "de": "Niederlassung",
+    "uk": "місце заснування",
+    "en": "place of establishment",
+    "note": "Ort der Niederlassung"
+  },
+  {
+    "de": "CPC-Netzwerk",
+    "uk": "мережа CPC (Consumer Protection Cooperation)",
+    "en": "CPC network (Consumer Protection Cooperation)"
+  },
+  {
+    "de": "Behördensuche",
+    "uk": "пошук органів влади",
+    "en": "search for authorities"
+  },
+  {
+    "de": "Aufenthaltsrecht",
+    "uk": "право на проживання",
+    "en": "right of residence"
+  },
+  {
+    "de": "Berufsqualifikationen",
+    "uk": "професійні кваліфікації",
+    "en": "professional qualifications"
+  },
+  {
+    "de": "Treppenlift",
+    "uk": "підйомник для сходів",
+    "en": "stairlift"
+  },
+  {
+    "de": "Pflegebedürftige",
+    "uk": "особи, що потребують догляду",
+    "en": "people in need of care"
+  },
+  {
+    "de": "bodengleiche Dusche",
+    "uk": "душ на рівні підлоги",
+    "en": "level-access shower"
+  },
+  {
+    "de": "haushaltsnahe Dienstleistungen",
+    "uk": "послуги, пов'язані з домогосподарством",
+    "en": "household-related services"
+  },
+  {
+    "de": "Sozialabgaben",
+    "uk": "соціальні внески",
+    "en": "social contributions"
+  },
+  {
+    "de": "pauschale Lohnsteuer",
+    "uk": "паушальний податок із заробітної плати",
+    "en": "flat-rate wage tax"
+  },
+  {
+    "de": "Steuerermäßigung",
+    "uk": "податкова знижка",
+    "en": "tax reduction"
+  },
+  {
+    "de": "Pauschsteuer",
+    "uk": "паушальний податок",
+    "en": "flat-rate tax"
+  },
+  {
+    "de": "gesetzliche Unfallversicherung",
+    "uk": "обов'язкове страхування від нещасних випадків",
+    "en": "statutory accident insurance"
+  },
+  {
+    "de": "Rentenversicherung",
+    "uk": "пенсійне страхування",
+    "en": "pension insurance"
+  },
+  {
+    "de": "Mietschulden",
+    "uk": "заборгованість з орендної плати",
+    "en": "rent arrears"
+  },
+  {
+    "de": "Mietvertrag",
+    "uk": "договір оренди",
+    "en": "tenancy agreement"
+  },
+  {
+    "de": "Selbsthilfe",
+    "uk": "самодопомога",
+    "en": "self-help"
+  },
+  {
+    "de": "ortsfest nutzen",
+    "uk": "використовувати на постійному місці",
+    "en": "use at a fixed location",
+    "note": "Wohnwagen, Ferienwohnung: переважно на одному місці"
+  },
+  {
+    "de": "Alters- und Ehejubiläen",
+    "uk": "ювілеї та річниці шлюбу",
+    "en": "milestone birthdays and wedding anniversaries",
+    "note": "Alters- = ювілейні дні народження"
+  },
+  {
+    "de": "Adressbuchverlage",
+    "uk": "видавці адресних книг",
+    "en": "address book publishers"
+  },
+  {
+    "de": "Parteien",
+    "uk": "політичні партії",
+    "en": "political parties"
+  },
+  {
+    "de": "Einwohnermelderegister",
+    "uk": "реєстр мешканців",
+    "en": "residents' register",
+    "note": "те саме, що Melderegister; в EN без дужок"
+  },
+  {
+    "de": "Flüchtling",
+    "uk": "біженець",
+    "en": "refugee"
+  },
+  {
+    "de": "Asylbegehrende",
+    "uk": "особи, що шукають притулку",
+    "en": "asylum seekers",
+    "note": "ширше за Asylbewerber"
+  },
+  {
+    "de": "Sonderprogramm",
+    "uk": "спеціальна програма",
+    "en": "special programme"
+  },
+  {
+    "de": "Investitions- und Strukturbank Rheinland-Pfalz",
+    "uk": "Інвестиційний і структурний банк Рейнланд-Пфальц (Investitions- und Strukturbank Rheinland-Pfalz, ISB)",
+    "en": "Investment and Structural Bank of Rhineland-Palatinate (Investitions- und Strukturbank Rheinland-Pfalz, ISB)"
+  },
+  {
+    "de": "soziale Mietwohnraumförderung",
+    "uk": "соціальна підтримка орендного житла (soziale Mietwohnraumförderung)",
+    "en": "social rental housing support (soziale Mietwohnraumförderung)"
+  },
+  {
+    "de": "Besetzungsrecht",
+    "uk": "право заселення (Besetzungsrecht)",
+    "en": "occupancy right (Besetzungsrecht)"
+  },
+  {
+    "de": "Betriebskosten",
+    "uk": "експлуатаційні витрати",
+    "en": "operating costs"
+  },
+  {
+    "de": "Gesamteinkommen",
+    "uk": "загальний дохід",
+    "en": "total income"
+  },
+  {
+    "de": "Wohneigentum",
+    "uk": "власне житло",
+    "en": "owner-occupied housing"
+  },
+  {
+    "de": "Grundsteuerbescheid",
+    "uk": "рішення про земельний податок (Grundsteuerbescheid)",
+    "en": "land tax notice (Grundsteuerbescheid)"
+  },
+  {
+    "de": "Einheitswertbescheid",
+    "uk": "рішення про єдину вартість (Einheitswertbescheid)",
+    "en": "standard value notice (Einheitswertbescheid)"
+  },
+  {
+    "de": "Steuermessbetrag",
+    "uk": "базова сума податку (Steuermessbetrag)",
+    "en": "tax base amount (Steuermessbetrag)"
+  },
+  {
+    "de": "Ersatzwirtschaftswert",
+    "uk": "замінна господарська вартість (Ersatzwirtschaftswert)",
+    "en": "substitute economic value (Ersatzwirtschaftswert)"
+  },
+  {
+    "de": "Bewertungsgesetz",
+    "uk": "Закон про оцінку майна (Bewertungsgesetz)",
+    "en": "Valuation Act (Bewertungsgesetz)"
+  },
+  {
+    "de": "Rechtsbehelfsfrist",
+    "uk": "строк оскарження (Rechtsbehelfsfrist)",
+    "en": "appeal period (Rechtsbehelfsfrist)"
+  },
+  {
+    "de": "Grundlagenbescheid",
+    "uk": "базове рішення",
+    "en": "basis notice"
+  },
+  {
+    "de": "Erhöhung",
+    "uk": "збільшення",
+    "en": "increase"
+  },
+  {
+    "de": "rückwirkend",
+    "uk": "зі зворотною силою",
+    "en": "retroactively"
+  },
+  {
+    "de": "Wohnort",
+    "uk": "місце проживання",
+    "en": "place of residence",
+    "note": "те саме, що Wohnsitz"
+  },
+  {
+    "de": "Personenschaden",
+    "uk": "шкода людям",
+    "en": "personal injury"
+  },
+  {
+    "de": "Sachschaden",
+    "uk": "майнова шкода",
+    "en": "property damage"
+  },
+  {
+    "de": "Bodenpressung",
+    "uk": "стискання ґрунту",
+    "en": "ground compression"
+  },
+  {
+    "de": "Zerrung des Bodens",
+    "uk": "розтягнення ґрунту",
+    "en": "stretching of the ground"
+  },
+  {
+    "de": "Erdriss",
+    "uk": "тріщина в землі",
+    "en": "ground fissure"
+  },
+  {
+    "de": "Wiederanstieg des Grundwassers",
+    "uk": "повторне підняття ґрунтових вод",
+    "en": "renewed rise of groundwater"
+  },
+  {
+    "de": "Sensibilität erzeugen",
+    "uk": "підвищувати усвідомленість",
+    "en": "raise awareness"
+  },
+  {
+    "de": "Kraftfahrzeug",
+    "uk": "автомобіль",
+    "en": "motor vehicle"
+  },
+  {
+    "de": "soziale Wohnraumförderung",
+    "uk": "соціальна підтримка житла (soziale Wohnraumförderung)",
+    "en": "social housing support (soziale Wohnraumförderung)"
+  },
+  {
+    "de": "Zuwendung",
+    "uk": "дотація",
+    "en": "grant"
+  },
+  {
+    "de": "Haushaltsmittel",
+    "uk": "бюджетні кошти",
+    "en": "budget funds"
+  },
+  {
+    "de": "Haushaltseinkommen",
+    "uk": "дохід домогосподарства",
+    "en": "household income"
+  },
+  {
+    "de": "dinglich Nutzungsberechtigter",
+    "uk": "особа з речовим правом користування",
+    "en": "holder of a right in rem to use the property"
+  }
+]

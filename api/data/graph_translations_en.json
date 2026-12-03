@@ -1,0 +1,56 @@
+[
+  {
+    "key": "situation.umzug-wohnen",
+    "entityType": "situation",
+    "name": "Moving & housing",
+    "description": "A person is planning a move, has just moved, is looking for a home or needs help with questions and problems relating to housing."
+  },
+  {
+    "key": "situation.aufenthalt",
+    "entityType": "situation",
+    "name": "Stay in Germany",
+    "description": "A person needs guidance on their residence status, immigration, residence permits (Aufenthaltstitel), asylum, extensions, legal requirements or long-term prospects in Germany."
+  },
+  {
+    "key": "situation.arbeit",
+    "entityType": "situation",
+    "name": "Work",
+    "description": "A person is looking for work, wants to establish themselves professionally, have their qualifications recognised, undertake further training or needs help with work-related questions."
+  },
+  {
+    "key": "situation.familie",
+    "entityType": "situation",
+    "name": "Family",
+    "description": "A person needs help with family matters, for example relating to a partnership, children, family reunification (Familienzusammenführung), care or changes within the family."
+  },
+  {
+    "key": "situation.fahrzeug",
+    "entityType": "situation",
+    "name": "Vehicle",
+    "description": "A person needs guidance on vehicles, driving licences, vehicle registration (Zulassung), re-registration (Ummeldung), import or other administrative matters relating to mobility."
+  },
+  {
+    "key": "category.meldung-wohnsitz",
+    "entityType": "category",
+    "name": "Registration & place of residence",
+    "description": "A person needs to register, deregister or change their place of residence, needs a registration certificate (Meldebescheinigung) or has questions about residents' registration matters."
+  },
+  {
+    "key": "category.wohngeld",
+    "entityType": "category",
+    "name": "Housing benefit (Wohngeld)",
+    "description": "A person needs guidance on housing benefit (Wohngeld), for example when applying for the first time, making a new application, continuation of payment, an increase or changes to their personal or financial situation."
+  },
+  {
+    "key": "category.rundfunkbeitrag",
+    "entityType": "category",
+    "name": "Broadcasting contribution (Rundfunkbeitrag)",
+    "description": "A person has questions about the broadcasting contribution (Rundfunkbeitrag) for private homes, for example about registration, deregistration, changes, exemption or reduction."
+  },
+  {
+    "key": "category.haushalt-weitere",
+    "entityType": "category",
+    "name": "Household & other",
+    "description": "A person needs guidance on other housing and household matters that do not fall under registration / place of residence, housing benefit or the broadcasting contribution, for example waste disposal, municipal fees, housing support (Wohnraumförderung), help with housing problems or other topics relating to housing."
+  }
+]
