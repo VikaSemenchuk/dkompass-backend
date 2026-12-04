@@ -1,5 +1,6 @@
 import { Router } from "express";
-import { Situation, Category, Service } from "#models";
+import { Situation, Category, Service, ServiceTranslation } from "#models";
+import { langQuerySchema } from "#schemas";
 
 export const catalogRoutes = Router();
 
@@ -19,6 +20,15 @@ catalogRoutes.get("/graph", async (_req, res) => {
 
 catalogRoutes.get("/services/:_id", async (req, res) => {
     const id = req.params._id
+     const parsed = langQuerySchema.safeParse(req.query);
+
+  if (!parsed.success) {
+    res.status(400).json({ error: "Invalid lang. Use de, en or uk." });
+    return;
+  }
+
+const {lang} = parsed.data
+
   const service = await Service.findById(id).lean();
 
   if (!service) {
@@ -26,5 +36,33 @@ catalogRoutes.get("/services/:_id", async (req, res) => {
     return;
   }
 
-  res.json(service);
+   if (lang === "de") {
+    res.json({ ...service, lang: "de", isAiTranslated: false });
+    return;
+  }
+
+   const translation = await ServiceTranslation.findOne({
+    serviceId: service._id,
+    lang,
+  }).lean();
+
+if (!translation) {
+  res.json({
+    ...service,
+    lang: "de",
+    isAiTranslated: false,
+    translationMissing: true,
+  });
+  return;
+}
+
+  res.json({
+    ...service,
+    name: translation.name,
+    teaser: translation.teaser,
+    description: translation.description,
+    simple: translation.simple,
+    lang,
+    isAiTranslated: true,
+  });
 });

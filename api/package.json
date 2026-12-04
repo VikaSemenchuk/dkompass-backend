@@ -11,6 +11,10 @@
     "#routes": {
       "development": "./src/routes/index.ts",
       "default": "./dist/routes/index.js"
+    },
+    "#schemas": {
+      "development": "./src/schemas/index.ts",
+      "default": "./dist/schemas/index.js"
     }
   },
   "scripts": {
