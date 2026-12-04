@@ -17,7 +17,8 @@
     "dev": "node --env-file=.env --watch --conditions development src/app.ts",
     "build": "tsc",
     "start": "node dist/app.js",
-    "seed": "node --env-file=.env --conditions development src/scripts/seed.ts"
+    "seed": "node --env-file=.env --conditions development src/scripts/seed.ts",
+    "seed:translations": "node --env-file=.env --conditions development src/scripts/seedTranslations.ts"
   },
   "keywords": [],
   "type": "module",
