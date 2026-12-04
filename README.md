@@ -39,12 +39,13 @@ Run from the `api/` folder.
 | --- | --- |
 | `npm run dev` | Start the API with auto-restart on changes |
 | `npm run seed` | Load the JSON files from `data/` into MongoDB |
+| `npm run seed:translations` | Load the translations from `data/` into MongoDB (run after `npm run seed`) |
 | `npm run build` | Compile TypeScript to `dist/` |
 | `npm start` | Run the compiled build |
 
 ### Data model
 
-Three collections, linked by references:
+Five collections, linked by references:
 
 ```
 situations  <──  categories  <──  services
@@ -56,6 +57,8 @@ situations  <──  categories  <──  services
 | `situations` | `key`, `name`, `description`, `intentExamples` | `key` is unique, e.g. `situation.umzug-wohnen` |
 | `categories` | `key`, `name`, `description`, `intentExamples`, `situationId` | `situationId` references `situations._id` |
 | `services` | `pvogId`, `name`, `teaser`, `description`, `details`, `categoryId`, `previousStep`, `mayBeRelevant`, `fetchedAt` | `pvogId` is the PVOG identifier (unique); `categoryId` references `categories._id` |
+| `servicetranslations` | `serviceId`, `lang`, `name`, `teaser`, `description`, `simple`, `translatedAt` | One document per service and language. `serviceId` references `services._id`. Unique index `{ serviceId, lang }` |
+| `graphtranslations` | `key`, `entityType`, `lang`, `name`, `description`, `translatedAt` | One document per situation or category and language. `entityType` is `situation` or `category`. Unique index `{ key, entityType, lang }` |
 
 Notes:
 
@@ -85,18 +88,72 @@ Expected output: `Seed done: 5 situations, 4 categories, 31 services`.
 
 The seed is safe to run repeatedly: documents are matched by `key` (situations, categories) or `pvogId` (services) and updated instead of duplicated. In the files, `id` becomes `key` or `pvogId`, and `parentId` becomes an `ObjectId` reference. New files with the same prefixes are picked up automatically.
 
+### Translations
+
+The German originals stay in `situations`, `categories` and `services` and are never changed. Translations (English `en`, Ukrainian `uk`) are stored in separate collections and are applied on top of the original in memory.
+
+The translations are made by AI, so the frontend must show a label "AI translation" when `isAiTranslated` is `true`.
+
+Source files in `api/data/`:
+
+| File | Content |
+| --- | --- |
+| `translations_uk.json`, `translations_en.json` | Services: `pvogId`, `name`, `teaser`, `description`, `simple` |
+| `graph_translations_uk.json`, `graph_translations_en.json` | Situations and categories: `key`, `entityType`, `name`, `description` |
+
+Load them after the main seed:
+
+```bash
+cd api
+npm run seed
+npm run seed:translations
+```
+
+Expected output: `Translations seed done: 62 service translations, 18 graph translations`. Entries with an unknown `pvogId` or `key` are skipped and listed in the console. The script is safe to run repeatedly (upsert).
+
+Translated: scenario "Umzug & Wohnen" (31 services) and its 9 graph elements.
+
 ### Endpoints
 
 Base path: `/api`.
 
 | Method | Path | Description |
 | --- | --- | --- |
-| `GET` | `/api/graph` | Whole tree: `{ situations, categories, services }`. Services are returned without `details` and `description`. |
+| `GET` | `/api/graph` | Whole tree: `{ lang, isAiTranslated, situations, categories, services }`. Services are returned without `details` and `description`. |
 | `GET` | `/api/services/:_id` | One full service by its MongoDB `_id`. Returns `404` with `{ "error": "Service not found" }` if it does not exist. |
 
 Relations in the responses: `category.situationId` equals `situation._id`, and `service.categoryId` equals `category._id` (ids are strings in JSON).
 
 `description` and `details` contain HTML from PVOG. Sanitize it on the frontend before rendering.
+
+#### Language parameter
+
+Both endpoints accept `?lang=de|en|uk`.
+
+| Value | Result |
+| --- | --- |
+| `de` or no parameter | German original |
+| `en`, `uk` | Original with translated fields applied on top |
+| anything else | `400` with `{ "error": "Invalid lang. Use de, en or uk." }` |
+
+Translated fields: `name`, `teaser`, `description` and `simple` (only for a single service). All other fields, including `details` and `fetchedAt`, stay as in the original. `details` is not translated yet and is always German.
+
+Response fields:
+
+| Field | Meaning |
+| --- | --- |
+| `lang` | Language actually returned (`de`, `en` or `uk`) |
+| `isAiTranslated` | `true` for `en` and `uk`, `false` for `de` |
+| `translationMissing` | `true` only when a translation was requested but does not exist, so the German original is returned |
+
+Fallback: if there is no translation, the German original is returned. In `/api/graph` the fallback works per item, so an element without a translation stays German while the rest is translated.
+
+Examples:
+
+```bash
+curl "http://localhost:5001/api/graph?lang=uk"
+curl "http://localhost:5001/api/services/<_id>?lang=en"
+```
 
 ### Project structure
 
@@ -108,6 +165,8 @@ api/
     db.ts            MongoDB connection
     models/          Mongoose models, imported through the #models alias
     routes/          Express routes, imported through the #routes alias
+    schemas/         zod schemas for validating requests, imported through the #schemas alias
     scripts/
-      seed.ts        database seeding script
+      seed.ts              database seeding script
+      seedTranslations.ts  translations seeding script
 ```
