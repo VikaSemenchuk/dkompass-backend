@@ -1,3 +1,4 @@
+import mongoose from "mongoose";
 import { Router } from "express";
 import {
   Situation,
@@ -9,6 +10,20 @@ import {
 import { langQuerySchema } from "#schemas";
 
 export const catalogRoutes = Router();
+
+function buildTeaserFallback(description?: unknown): string {
+  if (typeof description !== "string" || !description.trim()) return "";
+  const plain = description
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/gi, " ")
+    .replace(/&amp;/gi, "&")
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;/gi, "'")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (plain.length <= 200) return plain;
+  return `${plain.slice(0, 199).trimEnd()}…`;
+}
 
 catalogRoutes.get("/graph", async (req, res) => {
   const parsed = langQuerySchema.safeParse(req.query);
@@ -24,10 +39,26 @@ catalogRoutes.get("/graph", async (req, res) => {
     Category.find().lean(),
     Service.find(
       {},
-      { pvogId: 1, name: 1, teaser: 1, categoryId: 1, fetchedAt: 1 },
-      //   {},
+      {
+        pvogId: 1,
+        name: 1,
+        teaser: 1,
+        description: 1,
+        categoryId: 1,
+        previousStep: 1,
+        mayBeRelevant: 1,
+        fetchedAt: 1,
+      },
     ).lean(),
   ]);
+
+  const graphServices = services.map(({ description, teaser, ...rest }) => ({
+    ...rest,
+    teaser:
+      typeof teaser === "string" && teaser.trim()
+        ? teaser
+        : buildTeaserFallback(description),
+  }));
 
   if (lang === "de") {
     res.json({
@@ -35,7 +66,7 @@ catalogRoutes.get("/graph", async (req, res) => {
       isAiTranslated: false,
       situations,
       categories,
-      services,
+      services: graphServices,
     });
     return;
   }
@@ -52,7 +83,7 @@ catalogRoutes.get("/graph", async (req, res) => {
       translationMissing: true,
       situations,
       categories,
-      services,
+      services: graphServices,
     });
     return;
   }
@@ -75,15 +106,26 @@ catalogRoutes.get("/graph", async (req, res) => {
       const t = graphMap.get(`category:${c.key}`);
       return t ? { ...c, name: t.name, description: t.description } : c;
     }),
-    services: services.map((s) => {
+    services: graphServices.map((s) => {
       const t = serviceMap.get(String(s._id));
-      return t ? { ...s, name: t.name, teaser: t.teaser } : s;
+      return t
+        ? {
+            ...s,
+            name: t.name,
+            teaser: t.teaser?.trim() ? t.teaser : s.teaser,
+          }
+        : s;
     }),
   });
 });
 
 catalogRoutes.get("/services/:_id", async (req, res) => {
   const id = req.params._id;
+  if (!mongoose.isValidObjectId(id)) {
+    res.status(400).json({ error: "Invalid service id" });
+    return;
+  }
+
   const parsed = langQuerySchema.safeParse(req.query);
 
   if (!parsed.success) {
