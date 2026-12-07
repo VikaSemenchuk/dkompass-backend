@@ -52,6 +52,8 @@ try {
           teaser: item.teaser,
           description: item.description,
           simple: item.simple,
+          details: item.details ?? [],
+          onlineServiceLinks: item.onlineServiceLinks ?? [],
           translatedAt: new Date(),
         },
         { upsert: true },

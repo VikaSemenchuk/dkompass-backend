@@ -1356,5 +1356,296 @@
     "de": "dinglich Nutzungsberechtigter",
     "uk": "особа з речовим правом користування",
     "en": "holder of a right in rem to use the property"
+  },
+  {
+    "de": "Rundfunkbeitragskonto",
+    "uk": "рахунок для внеску за радіо- й телемовлення (Rundfunkbeitragskonto)",
+    "en": "broadcasting contribution account (Rundfunkbeitragskonto)"
+  },
+  {
+    "de": "Beitragsnummer",
+    "uk": "номер внеску (Beitragsnummer)",
+    "en": "contribution number (Beitragsnummer)"
+  },
+  {
+    "de": "Lastschrift",
+    "uk": "пряме списання з рахунку (Lastschrift)",
+    "en": "direct debit (Lastschrift)"
+  },
+  {
+    "de": "Überweisung",
+    "uk": "банківський переказ",
+    "en": "bank transfer"
+  },
+  {
+    "de": "Wohnungsgeberbestätigung",
+    "uk": "підтвердження від особи, що надає житло (Wohnungsgeberbestätigung)",
+    "en": "confirmation from the person providing the housing (Wohnungsgeberbestätigung)"
+  },
+  {
+    "de": "Zuordnungsmerkmal",
+    "uk": "код прив'язки (Zuordnungsmerkmal)",
+    "en": "assignment code"
+  },
+  {
+    "de": "Anmeldebestätigung",
+    "uk": "підтвердження реєстрації (Anmeldebestätigung)",
+    "en": "registration confirmation (Anmeldebestätigung)"
+  },
+  {
+    "de": "Obdachlosenbehörde",
+    "uk": "орган у справах безпритульних (Obdachlosenbehörde)",
+    "en": "homelessness authority (Obdachlosenbehörde)"
+  },
+  {
+    "de": "Frauenhaus",
+    "uk": "жіночий притулок",
+    "en": "women's refuge"
+  },
+  {
+    "de": "Wohngeldstelle",
+    "uk": "орган з питань житлової субсидії (Wohngeldstelle)",
+    "en": "housing benefit office (Wohngeldstelle)"
+  },
+  {
+    "de": "Asylbewerberleistungsgesetz",
+    "uk": "Закон про виплати особам, що шукають притулку (Asylbewerberleistungsgesetz)",
+    "en": "Asylum Seekers' Benefits Act (Asylbewerberleistungsgesetz)"
+  },
+  {
+    "de": "Sozialgeld",
+    "uk": "соціальна допомога (Sozialgeld)",
+    "en": "social benefit (Sozialgeld)"
+  },
+  {
+    "de": "Kurzarbeitergeld",
+    "uk": "допомога при скороченому робочому часі (Kurzarbeitergeld)",
+    "en": "short-time working allowance"
+  },
+  {
+    "de": "Krankengeld",
+    "uk": "допомога по хворобі (Krankengeld)",
+    "en": "sickness benefit (Krankengeld)"
+  },
+  {
+    "de": "Pflegegeld",
+    "uk": "допомога по догляду (Pflegegeld)",
+    "en": "care allowance (Pflegegeld)"
+  },
+  {
+    "de": "Immatrikulationsbescheinigung",
+    "uk": "довідка про зарахування до вишу (Immatrikulationsbescheinigung)",
+    "en": "certificate of enrolment"
+  },
+  {
+    "de": "Verdienstbescheinigung",
+    "uk": "довідка про заробіток (Verdienstbescheinigung)",
+    "en": "earnings certificate"
+  },
+  {
+    "de": "Vollmacht",
+    "uk": "довіреність",
+    "en": "power of attorney"
+  },
+  {
+    "de": "Vermieterbescheinigung",
+    "uk": "довідка орендодавця (Vermieterbescheinigung)",
+    "en": "landlord's certificate"
+  },
+  {
+    "de": "Fremdmittelbescheinigung",
+    "uk": "довідка про позикові кошти (Fremdmittelbescheinigung)",
+    "en": "certificate of borrowed funds"
+  },
+  {
+    "de": "Kapitaldienst",
+    "uk": "обслуговування кредиту (Kapitaldienst)",
+    "en": "debt service (Kapitaldienst)"
+  },
+  {
+    "de": "Erbbaurecht",
+    "uk": "право забудови чужої ділянки (Erbbaurecht)",
+    "en": "heritable building right (Erbbaurecht)",
+    "note": "довгострокове право будувати на чужій землі; «Erb-» не про спадщину"
+  },
+  {
+    "de": "Erbbauzins",
+    "uk": "плата за право забудови (Erbbauzins)",
+    "en": "ground rent (Erbbauzins)"
+  },
+  {
+    "de": "Werbungskosten",
+    "uk": "витрати на здобуття доходу (Werbungskosten)",
+    "en": "income-related expenses (Werbungskosten)"
+  },
+  {
+    "de": "Steuerbescheid",
+    "uk": "податкове рішення (Steuerbescheid)",
+    "en": "tax assessment notice (Steuerbescheid)"
+  },
+  {
+    "de": "Grundbuchauszug",
+    "uk": "виписка із земельної книги (Grundbuchauszug)",
+    "en": "land register extract"
+  },
+  {
+    "de": "Anfechtungsklage",
+    "uk": "позов про оскарження (Anfechtungsklage)",
+    "en": "action for annulment (Anfechtungsklage)"
+  },
+  {
+    "de": "Verpflichtungsklage",
+    "uk": "позов про зобов'язання (Verpflichtungsklage)",
+    "en": "action to compel an official act (Verpflichtungsklage)"
+  },
+  {
+    "de": "Lebenspartner",
+    "uk": "партнер за зареєстрованим партнерством",
+    "en": "civil partner"
+  },
+  {
+    "de": "Baukindergeld",
+    "uk": "субсидія Baukindergeld",
+    "en": "Baukindergeld"
+  },
+  {
+    "de": "Ordnungsamt",
+    "uk": "відділ громадського порядку (Ordnungsamt)",
+    "en": "public order office (Ordnungsamt)"
+  },
+  {
+    "de": "Polizei- und Ordnungsbehördengesetz",
+    "uk": "Закон про поліцію та органи громадського порядку (Polizei- und Ordnungsbehördengesetz, POG)",
+    "en": "Police and Public Order Authorities Act (Polizei- und Ordnungsbehördengesetz, POG)"
+  },
+  {
+    "de": "Obdachlosenunterkunft",
+    "uk": "притулок для безпритульних (Obdachlosenunterkunft)",
+    "en": "accommodation for homeless people (Obdachlosenunterkunft)"
+  },
+  {
+    "de": "Übernachtungsheim",
+    "uk": "нічліжний заклад (Übernachtungsheim)",
+    "en": "overnight shelter (Übernachtungsheim)"
+  },
+  {
+    "de": "Datenstelle der Rentenversicherung",
+    "uk": "Служба даних пенсійного страхування (Datenstelle der Rentenversicherung)",
+    "en": "pension insurance data office (Datenstelle der Rentenversicherung)"
+  },
+  {
+    "de": "Freistellungsauftrag",
+    "uk": "доручення про звільнення від оподаткування (Freistellungsauftrag)",
+    "en": "exemption order (Freistellungsauftrag)"
+  },
+  {
+    "de": "Bundeszentralamt für Steuern",
+    "uk": "Федеральне центральне податкове відомство (Bundeszentralamt für Steuern)",
+    "en": "Federal Central Tax Office (Bundeszentralamt für Steuern)"
+  },
+  {
+    "de": "Kapitalerträge",
+    "uk": "доходи від капіталу",
+    "en": "investment income"
+  },
+  {
+    "de": "Förderdarlehen",
+    "uk": "кредит на підтримку (Förderdarlehen)",
+    "en": "support loan (Förderdarlehen)"
+  },
+  {
+    "de": "Südwestrundfunk",
+    "uk": "Південно-Західна телерадіокомпанія (Südwestrundfunk)",
+    "en": "Südwestrundfunk"
+  },
+  {
+    "de": "Sozialhilfe",
+    "uk": "соціальна допомога (Sozialhilfe)",
+    "en": "social assistance (Sozialhilfe)"
+  },
+  {
+    "de": "Hundesteuer",
+    "uk": "податок на собак (Hundesteuer)",
+    "en": "dog tax (Hundesteuer)"
+  },
+  {
+    "de": "Bürgerbüro",
+    "uk": "відділ обслуговування громадян (Bürgerbüro)",
+    "en": "citizens' service office (Bürgerbüro)"
+  },
+  {
+    "de": "Abmeldebestätigung",
+    "uk": "підтвердження зняття з реєстрації (Abmeldebestätigung)",
+    "en": "deregistration confirmation (Abmeldebestätigung)"
+  },
+  {
+    "de": "Falschbeurkundung",
+    "uk": "внесення неправдивих відомостей в офіційні документи (Falschbeurkundung)",
+    "en": "making false entries in official records (Falschbeurkundung)"
+  },
+  {
+    "de": "Überlassungserklärung",
+    "uk": "заява про передачу житла (Überlassungserklärung)",
+    "en": "declaration of letting (Überlassungserklärung)"
+  },
+  {
+    "de": "Kostenmiete",
+    "uk": "орендна плата за витратним принципом (Kostenmiete)",
+    "en": "cost-based rent (Kostenmiete)"
+  },
+  {
+    "de": "Mietspiegel",
+    "uk": "місцева таблиця орендних ставок (Mietspiegel)",
+    "en": "rent index (Mietspiegel)"
+  },
+  {
+    "de": "Ausgleichszahlung",
+    "uk": "компенсаційна виплата",
+    "en": "compensation payment"
+  },
+  {
+    "de": "Förderstelle",
+    "uk": "орган підтримки (Förderstelle)",
+    "en": "support office (Förderstelle)"
+  },
+  {
+    "de": "Kreisverwaltung",
+    "uk": "окружна адміністрація (Kreisverwaltung)",
+    "en": "district administration (Kreisverwaltung)"
+  },
+  {
+    "de": "Bahnhofsmission",
+    "uk": "вокзальна місія (Bahnhofsmission)",
+    "en": "railway station mission (Bahnhofsmission)"
+  },
+  {
+    "de": "Kontaktladen",
+    "uk": "контактний центр (Kontaktladen)",
+    "en": "drop-in centre (Kontaktladen)"
+  },
+  {
+    "de": "Kältebus",
+    "uk": "автобус допомоги в холодну пору (Kältebus)",
+    "en": "cold weather bus (Kältebus)"
+  },
+  {
+    "de": "wohnumfeldverbessernde Maßnahmen",
+    "uk": "заходи з поліпшення житлового середовища (wohnumfeldverbessernde Maßnahmen)",
+    "en": "measures to improve the living environment (wohnumfeldverbessernde Maßnahmen)"
+  },
+  {
+    "de": "Weiterleistungsantrag",
+    "uk": "заява на продовження виплати (Weiterleistungsantrag)",
+    "en": "continuation application (Weiterleistungsantrag)"
+  },
+  {
+    "de": "Landesamt für Geologie und Bergbau",
+    "uk": "Земельне управління геології та гірництва (Landesamt für Geologie und Bergbau, LGB)",
+    "en": "State Office for Geology and Mining (Landesamt für Geologie und Bergbau)"
+  },
+  {
+    "de": "Bundesagentur für Arbeit",
+    "uk": "Федеральне агентство з питань праці (Bundesagentur für Arbeit, BA)",
+    "en": "Federal Employment Agency (Bundesagentur für Arbeit, BA)"
   }
 ]
