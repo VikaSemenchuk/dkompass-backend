@@ -7,6 +7,10 @@
     "#models": {
       "development": "./src/models/index.ts",
       "default": "./dist/models/index.js"
+    },
+    "#utils": {
+      "development": "./src/utils/index.ts",
+      "default": "./dist/utils/index.js"
     }
   },
   "scripts": {
