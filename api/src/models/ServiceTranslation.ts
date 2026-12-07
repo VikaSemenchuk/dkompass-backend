@@ -7,6 +7,8 @@ const serviceTranslationSchema = new Schema({
   teaser: String,
   description: String,
   simple: String,
+  details: [Schema.Types.Mixed],
+  onlineServiceLinks: [Schema.Types.Mixed],
   translatedAt: { type: Date, default: Date.now },
 });
 
