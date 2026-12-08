@@ -25,7 +25,7 @@ export async function sendVerificationEmail(user: {
     user.email,
     "Bestätigen Sie Ihre E-Mail-Adresse – DKompass",
     `<p>Willkommen bei DKompass! Öffnen Sie den Link und klicken Sie auf „Bestätigen“, um die Registrierung abzuschließen:</p>
-     <p><a href="${link}">${link}</a></p>
+     <p><a href="${link}">Bestätigen</a></p>
      <p>Der Link ist ${VERIFICATION_HOURS} Stunden gültig. Wenn Sie sich nicht registriert haben, ignorieren Sie diese E-Mail.</p>`,
   );
 }

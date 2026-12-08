@@ -3,7 +3,7 @@ import bcrypt from "bcryptjs";
 
 import type { CredentialType, VerifyEmailType } from "#schemas";
 import { EmailVerification, User } from "#models";
-import { HttpError } from "#errors";
+import { AuthError, HttpError } from "#errors";
 import {
   createToken,
   hashToken,
@@ -66,4 +66,29 @@ export const register: RequestHandler<unknown, {}, CredentialType> = async (
 
   await sendVerificationEmail(user);
   res.status(200).json(REGISTER_RESPONSE);
+};
+
+// ---------login---------
+
+export const login: RequestHandler<unknown, {}, CredentialType> = async (
+  req,
+  res,
+) => {
+  const { email, password } = req.body;
+  const user = await User.findOne({ email });
+
+  const passwordOk = user
+    ? await bcrypt.compare(password, user.passwordHash)
+    : false;
+
+  if (!user || !passwordOk) {
+    throw new AuthError(401, "Invalid email or password.");
+  }
+
+  if (!user.emailVerified) {
+    throw new AuthError(403, "Please verify your email address first.");
+  }
+
+  const { accessToken } = await createToken(user);
+  res.json({ accessToken });
 };
