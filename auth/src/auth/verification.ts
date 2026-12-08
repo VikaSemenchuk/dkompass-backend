@@ -27,7 +27,7 @@ export async function sendVerificationEmail(user: {
     renderEmail({
       title: "E-Mail-Adresse bestätigen",
       paragraphs: [
-        "Willkommen bei DKompass! Öffnen Sie den Link und klicken Sie auf „Bestätigen“, um die Registrierung abzuschließen.",
+        "Willkommen bei DKompass! Klicken Sie auf die Schaltfläche, um Ihre E-Mail-Adresse zu bestätigen und die Registrierung abzuschließen.",
       ],
       button: { label: "Bestätigen", url: link },
       footer: `Der Link ist ${VERIFICATION_HOURS} Stunden gültig. Wenn Sie sich nicht registriert haben, ignorieren Sie diese E-Mail.`,
