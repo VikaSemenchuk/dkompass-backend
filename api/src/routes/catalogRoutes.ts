@@ -9,6 +9,24 @@ import {
 } from "#models";
 import { langQuerySchema } from "#schemas";
 
+type DetailItem = { code?: string; text?: string; [key: string]: unknown };
+type LinkItem = { title?: string; uri?: string; [key: string]: unknown };
+
+function mergeDetails(original: DetailItem[] = [], translated: DetailItem[] = []) {
+  return original.map((detail) => {
+    const match = translated.find((item) => item.code === detail.code);
+    return match?.text ? { ...detail, text: match.text } : detail;
+  });
+}
+
+function mergeLinks(original: LinkItem[] = [], translated: LinkItem[] = []) {
+  if (original.length !== translated.length) return original;
+  return original.map((link, index) => ({
+    ...link,
+    title: translated[index]?.title || link.title,
+  }));
+}
+
 export const catalogRoutes = Router();
 
 function buildTeaserFallback(description?: unknown): string {
@@ -168,11 +186,11 @@ catalogRoutes.get("/services/:_id", async (req, res) => {
     teaser: translation.teaser,
     description: translation.description,
     simple: translation.simple,
-    // Use translated lists only if they exist, otherwise keep the German ones.
-    details: translation.details?.length ? translation.details : service.details,
-    onlineServiceLinks: translation.onlineServiceLinks?.length
-      ? translation.onlineServiceLinks
-      : service.onlineServiceLinks,
+    details: mergeDetails(service.details, translation.details),
+    onlineServiceLinks: mergeLinks(
+      service.onlineServiceLinks,
+      translation.onlineServiceLinks,
+    ),
     lang,
     isAiTranslated: true,
   });
