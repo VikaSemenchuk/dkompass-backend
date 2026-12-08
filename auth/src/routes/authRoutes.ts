@@ -1,10 +1,10 @@
 import { Router } from 'express';
+import { authLimiter, emailLimiter, validateBody } from '#middleware';
 import { credentialSchema, verifyEmailSchema } from '#schemas';
 import { login, register, verifyEmail } from '#controllers';
-import { validateBody } from '#middleware';
 
 export const authRoutes = Router()
 
-authRoutes.post("/verify-email", validateBody(verifyEmailSchema), verifyEmail);
-authRoutes.post("/register", validateBody(credentialSchema), register)
-authRoutes.post("/login", validateBody(credentialSchema), login);
+authRoutes.post("/register", emailLimiter, validateBody(credentialSchema), register)
+authRoutes.post("/verify-email", authLimiter, validateBody(verifyEmailSchema), verifyEmail);
+authRoutes.post("/login", authLimiter, validateBody(credentialSchema), login);
