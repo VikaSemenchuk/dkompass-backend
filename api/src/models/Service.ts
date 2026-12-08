@@ -7,6 +7,7 @@ const serviceSchema = new Schema(
     teaser: String,
     description: String,
     details: [Schema.Types.Mixed],
+    onlineServiceLinks: [Schema.Types.Mixed],
     categoryId: { type: Schema.Types.ObjectId, ref: "Category", required: true },
     previousStep: Schema.Types.Mixed,
     mayBeRelevant: [String],
