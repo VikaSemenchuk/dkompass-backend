@@ -168,6 +168,11 @@ catalogRoutes.get("/services/:_id", async (req, res) => {
     teaser: translation.teaser,
     description: translation.description,
     simple: translation.simple,
+    // Use translated lists only if they exist, otherwise keep the German ones.
+    details: translation.details?.length ? translation.details : service.details,
+    onlineServiceLinks: translation.onlineServiceLinks?.length
+      ? translation.onlineServiceLinks
+      : service.onlineServiceLinks,
     lang,
     isAiTranslated: true,
   });
