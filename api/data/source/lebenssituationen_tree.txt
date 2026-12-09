@@ -1,0 +1,161 @@
+├── Lebenslagen für Bürgerinnen und Bürger
+│   ├── Geburt
+│   │   ├── Vor der Geburt
+│   │   └── Nach der Geburt
+│   ├── Partnerschaft und Familie
+│   │   ├── Adoption und Pflegekinder
+│   │   ├── Kinderbetreuung
+│   │   ├── Eheschließung
+│   │   ├── Scheidung
+│   │   └── Trennung mit Kind
+│   ├── Schule, Ausbildung und Studium
+│   │   ├── Schule
+│   │   ├── Berufsausbildung
+│   │   └── Studium
+│   ├── Arbeit
+│   │   ├── Weiterbildung
+│   │   ├── Jobsuche und Arbeitslosigkeit
+│   │   ├── Anerkennung ausländischer Berufsqualifikationen
+│   │   └── Berufszulassungen und Berechtigungen
+│   ├── Bauen und Wohnen
+│   │   ├── Hausbau und Immobilienerwerb
+│   │   └── Wohnen und Umzug
+│   ├── Steuern und Abgaben
+│   │   ├── Steuererklärung
+│   │   ├── Einkommensteuer und Kirchensteuer
+│   │   ├── Sozialabgaben
+│   │   ├── Grundsteuer und Grunderwerbsteuer
+│   │   ├── Zweitwohnsteuer
+│   │   ├── Fahrzeugsteuern
+│   │   ├── Erbschaftsteuer und Schenkungsteuer
+│   │   └── Sonstige Steuern
+│   ├── Ausweise und Dokumente
+│   │   ├── Ausweise
+│   │   └── Urkunden und Bescheinigungen
+│   ├── Migration und Integration
+│   │   ├── Einwanderung
+│   │   ├── Asyl
+│   │   ├── Einbürgerung
+│   │   └── Integration
+│   ├── Mobilität und Fahrzeuge
+│   │   ├── Führerscheine
+│   │   └── Fahrzeugbesitz
+│   ├── Wahlen, Engagement und Beteiligung
+│   │   ├── Engagement und Beteiligung
+│   │   └── Wahlen
+│   ├── Hobby und Freizeit
+│   │   ├── Veranstaltungen und Feste
+│   │   ├── Fischen und Jagen
+│   │   └── Tierhaltung
+│   ├── Reisen und Auslandsaufenthalt
+│   │   ├── Reisen
+│   │   ├── Auslandsaufenthalt
+│   │   └── Auswanderung
+│   ├── Gesundheit und Vorsorge
+│   │   ├── Gesundheitsvorsorge
+│   │   ├── Krankheit
+│   │   ├── Behinderung
+│   │   └── Pflege
+│   ├── Sozialleistungen
+│   │   └── Existenzsicherung und staatliche Unterstützung
+│   ├── Recht und Verbraucherschutz
+│   │   ├── Außergerichtliche Verfahren und Streitschlichtung
+│   │   ├── Gerichtliche Verfahren, Anzeige und Klage
+│   │   ├── Verbraucherschutz
+│   │   └── Datenschutz, Auskünfte und Akteneinsicht
+│   ├── Notlagen und Opferhilfen
+│   │   ├── Katastrophenhilfe
+│   │   └── Hilfen für Geschädigte
+│   ├── Umwelt und Klima
+│   │   ├── Klima, Natur und Arten
+│   │   └── Wasser, Gewässer und Boden
+│   ├── Altersvorsorge und Ruhestand
+│   │   ├── Altersvorsorge
+│   │   └── Rente
+│   └── Sterbefall und Nachlass
+│       ├── Todesfall
+│       └── Erbschaft, Nachlass und Testament
+
+
+
+
+
+└── Geschäftslagen für Unternehmen
+    ├── Unternehmensstart und Gewerbezulassung
+    │   ├── Anmeldepflichten
+    │   ├── Befähigungs- und Sachkundenachweise
+    │   ├── Beratung und Netzwerke
+    │   ├── Erlaubnisse und Genehmigungen
+    │   └── Standortsuche und Standortwahl
+    ├── Register und Kataster
+    │   ├── Eintragung in Register
+    │   └── Auszüge aus Registern
+    ├── Arbeitgeber sein
+    │   ├── Personal finden
+    │   ├── Personal einstellen
+    │   ├── Aus-, Weiterbildung und Sachkunde
+    │   ├── Mitarbeiterbezogene Meldepflichten
+    │   ├── Arbeitssicherheit
+    │   ├── Schwangerschaft und Elternschaft
+    │   ├── Sonderregelungen der Arbeitszeit
+    │   └── Beendigung von Arbeitsverhältnissen
+    ├── Steuern und Abgaben
+    │   ├── Steuern und Abgaben für Mitarbeiter
+    │   └── Steuern und Abgaben für Betriebe
+    ├── Bauen und Immobilien
+    │   ├── Kauf, Miete und Pacht
+    │   ├── Standortsuche
+    │   ├── Erschließung und Infrastruktur
+    │   ├── Bauplanung
+    │   ├── Bauverfahren
+    │   └── Brandschutz und sonstige Auflagen
+    ├── Finanzierung und Förderung
+    │   ├── Finanzierungs- und Förderberatung
+    │   ├── Gründungsfinanzierung
+    │   ├── Finanzierung zur Krisenbewältigung
+    │   ├── Wirtschaftsförderung
+    │   ├── Infrastruktur-, Bau- und Wohnförderung
+    │   ├── Förderung von Energie und Klimaschutz
+    │   ├── Förderung von Kultur
+    │   ├── Förderung von Bildung und Forschung
+    │   └── Weitere Förderbereiche
+    ├── Auslandsgeschäft
+    │   ├── Grenzüberschreitende Tätigkeit
+    │   ├── Import und Export
+    │   └── Außenwirtschaftsförderung und -investitionen
+    ├── Ausschreibungen und öffentliche Aufträge
+    │   ├── Informationen zur öffentlichen Vergabe
+    │   ├── Elektronische Vergabeplattformen
+    │   └── EU-weite Ausschreibungen
+    ├── Statistik- und Berichtspflichten
+    │   ├── Statistische Auswertungen
+    │   └── Statistische Erhebungen und Meldepflichten
+    ├── Forschung und Entwicklung
+    │   ├── Erlaubnisse und Genehmigungen für Forschungsvorhaben
+    │   ├── Forschungs- und Entwicklungsnetzwerke
+    │   ├── Wissens- und Technologietransfer
+    │   └── Patente und geistiges Eigentum
+    ├── Logistik und Transport
+    │   ├── Fahrerlaubnis und Sachkenntnisse
+    │   ├── Transportgenehmigungen
+    │   └── An- und Abmelden von Fahrzeugen
+    ├── Anlagen, Waren und Stoffe
+    │   ├── Anlagenbetrieb und -prüfung
+    │   ├── Produkt- und Stoffzulassung
+    │   └── Prüfung und Nachweise für Sachkunde und Sicherheit
+    ├── Abfall und Umweltschutz
+    │   ├── Abfall, Schadstoffe und Emissionen
+    │   └── Tier-, Pflanzen- und Naturschutz
+    ├── Verbraucherschutz, Compliance und Recht
+    │   ├── Verbraucherschutz
+    │   ├── Beschwerden und Petitionen
+    │   ├── Gerichtliche Entscheidungen
+    │   ├── Mahnwesen
+    │   └── Rechtsmittel im Verwaltungsverfahren
+    ├── Veranstaltungen
+    │   ├── Messen, Straßenfeste und Sonderveranstaltungen
+    │   └── Sonderöffnungszeiten und -genehmigungen
+    └── Geschäftsauflösung und Unternehmensübergang
+        ├── Betriebsaufgabe und zeitweise Stilllegung
+        ├── Betriebsübernahme
+        └── Sanierung und Insolvenz

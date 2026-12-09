@@ -1,0 +1,32 @@
+[
+  {
+    "id": "category.fuehrerscheine",
+    "name": "Führerscheine",
+    "description": "Eine Person benötigt Orientierung zu Führerscheinen, etwa zur Erteilung, Verlängerung, Umschreibung oder zum Umtausch eines Führerscheins.",
+    "intentExamples": [
+      "Ich brauche einen Führerschein.",
+      "Ich möchte meinen Führerschein machen.",
+      "Ich möchte meinen ausländischen Führerschein umschreiben lassen.",
+      "Wie kann ich meinen Führerschein umtauschen?",
+      "Mein Führerschein ist abgelaufen.",
+      "Ich habe meinen Führerschein verloren.",
+      "Welche Fahrerlaubnis brauche ich für mein Fahrzeug?"
+    ],
+    "parentId": "situation.fahrzeug"
+  },
+  {
+    "id": "category.fahrzeugbesitz",
+    "name": "Fahrzeugbesitz",
+    "description": "Eine Person benötigt Orientierung zu Besitz, Kauf, Zulassung, Ummeldung, Abmeldung, Import oder Verkauf eines Fahrzeugs.",
+    "intentExamples": [
+      "Ich möchte ein Auto anmelden.",
+      "Ich muss mein Fahrzeug ummelden.",
+      "Ich möchte mein Auto abmelden.",
+      "Ich habe ein Fahrzeug gekauft.",
+      "Ich möchte ein Fahrzeug aus dem Ausland importieren.",
+      "Was muss ich beim Verkauf meines Autos beachten?",
+      "Welche Unterlagen brauche ich für die Zulassung meines Fahrzeugs?"
+    ],
+    "parentId": "situation.fahrzeug"
+  }
+]

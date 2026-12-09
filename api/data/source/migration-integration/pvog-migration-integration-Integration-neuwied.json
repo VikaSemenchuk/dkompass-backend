@@ -1,0 +1,2765 @@
+{
+  "facades": { "personalMatters": [] },
+  "serviceDescriptions": {
+    "content": [
+      {
+        "addressees": ["Bürger"],
+        "ars": ["000000000000"],
+        "arsFederalstate": ["00"],
+        "availableLanguages": ["de", "en"],
+        "description": "<p>Integrationskurse in Deutschland helfen Zugewanderten nicht nur dabei, die deutsche Sprache zu lernen, sondern auch mehr über die Geschichte, Kultur und Rechtsordnung zu erfahren.</p>\n\n<p>Sie können einen Fahrtkostenzuschuss für den Besuch eines Integrationskurses erhalten, wenn Ihre Wohnung mindestens 5 Kilometer vom Kursort entfernt liegt. Es ist zumutbar, dass Sie Strecken unter 5 Kilometer zu Fuß gehen. Wenn Sie gesundheitlich nicht in der Lage sind, den Fußweg zum Integrationskursträger, der kleiner als 5 Kilometer ist, zu Fuß zurückzulegen, können Sie durch Vorlage eines ärztlichen Attests einen Fahrtkostenzuschuss erhalten.</p>\n\n<p>Sie können den Fahrtkostenzuschuss erhalten, wenn Sie die Kosten für den Integrationskurs nicht selbst bezahlen müssen. Sie erhalten entweder einen festen Geldbetrag</p>\n\n<ul>\n\t<li>je Kursabschnitt oder</li>\n\t<li>pro Kurstag.</li>\n</ul>\n\n<p>Dies hängt im Wesentlichen davon ab, welches Verkehrsmittel Sie nutzen. &#xa0;</p>\n\n<p>Sie müssen Ihren Antrag rechtzeitig vor Kursbeginn stellen. Sie erhalten den Fahrtkostenzuschuss in der Regel ab dem Kursabschnitt, der nach Ihrem Antrag beginnt. Eine rückwirkende Auszahlung für die Zeit vor Ihrem Antrag ist grundsätzlich nicht möglich.</p>\n\n<p>Wenn Sie umziehen oder der Kursort wechselt, müssen Sie in der Regel einen neuen Antrag stellen. Sie müssen keinen neuen Antrag stellen, wenn folgende Bedingungen zutreffen:</p>\n\n<ul>\n\t<li>Sie beziehen eine kursabschnittsbezogene Fahrtkostenpauschale.</li>\n\t<li>Sie können nach dem Umzug das gleiche Ticket nutzen.</li>\n\t<li>Die Entfernung zum Kursort beträgt weiterhin mehr als 5 Kilometer.</li>\n</ul>\n\n<p>In diesem Fall teilen Sie lediglich dem Bundesamt für Migration und Flüchtlinge (BAMF) Ihre neue Adresse mit.</p>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie einen Integrationskurs besuchen, können Sie unter bestimmten Voraussetzungen einen Fahrtkostenzuschuss erhalten.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p>Integrationskurse in Deutschland helfen Zugewanderten nicht nur dabei, die deutsche Sprache zu lernen, sondern auch mehr über die Geschichte, Kultur und Rechtsordnung zu erfahren.</p>\n\n<p>Sie können einen Fahrtkostenzuschuss für den Besuch eines Integrationskurses erhalten, wenn Ihre Wohnung mindestens 5 Kilometer vom Kursort entfernt liegt. Es ist zumutbar, dass Sie Strecken unter 5 Kilometer zu Fuß gehen. Wenn Sie gesundheitlich nicht in der Lage sind, den Fußweg zum Integrationskursträger, der kleiner als 5 Kilometer ist, zu Fuß zurückzulegen, können Sie durch Vorlage eines ärztlichen Attests einen Fahrtkostenzuschuss erhalten.</p>\n\n<p>Sie können den Fahrtkostenzuschuss erhalten, wenn Sie die Kosten für den Integrationskurs nicht selbst bezahlen müssen. Sie erhalten entweder einen festen Geldbetrag</p>\n\n<ul>\n\t<li>je Kursabschnitt oder</li>\n\t<li>pro Kurstag.</li>\n</ul>\n\n<p>Dies hängt im Wesentlichen davon ab, welches Verkehrsmittel Sie nutzen. &#xa0;</p>\n\n<p>Sie müssen Ihren Antrag rechtzeitig vor Kursbeginn stellen. Sie erhalten den Fahrtkostenzuschuss in der Regel ab dem Kursabschnitt, der nach Ihrem Antrag beginnt. Eine rückwirkende Auszahlung für die Zeit vor Ihrem Antrag ist grundsätzlich nicht möglich.</p>\n\n<p>Wenn Sie umziehen oder der Kursort wechselt, müssen Sie in der Regel einen neuen Antrag stellen. Sie müssen keinen neuen Antrag stellen, wenn folgende Bedingungen zutreffen:</p>\n\n<ul>\n\t<li>Sie beziehen eine kursabschnittsbezogene Fahrtkostenpauschale.</li>\n\t<li>Sie können nach dem Umzug das gleiche Ticket nutzen.</li>\n\t<li>Die Entfernung zum Kursort beträgt weiterhin mehr als 5 Kilometer.</li>\n</ul>\n\n<p>In diesem Fall teilen Sie lediglich dem Bundesamt für Migration und Flüchtlinge (BAMF) Ihre neue Adresse mit.</p>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Sie können einen Fahrtkostenzuschuss beantragen, wenn Sie keinen Kostenbeitrag zum Integrationskurs zahlen müssen. Das ist der Fall, wenn Sie eine der folgenden Leistungen beziehen:\n\t<ul>\n\t\t<li>Grundsicherungsgeld für Arbeitssuchende (Leistungen nach SGB II)</li>\n\t\t<li>Sozialhilfe (Leistungen nach SGB XII)</li>\n\t\t<li>Leistungen nach dem Asylbewerberleistungsgesetz</li>\n\t\t<li>Leistungen der Arbeitsförderung (Leistungen nach SGB III)</li>\n\t</ul>\n\t</li>\n\t<li>Ihr Fußweg ist über 5 Kilometer lang. Sie können aber auch einen Fahrtkostenzuschuss bei einem Fußweg unter 5 Kilometer erhalten, wenn Sie den Fußweg vom Wohnort zum Kursort nicht zurücklegen können.</li>\n\t<li>Sie können unabhängig von der Art der Kostenbefreiung einen Fahrtkostenzuschuss beantragen, wenn Sie schwerbehindert sind.</li>\n</ul>",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Antrag auf Fahrtkostenzuschuss</li>\n\t<li>gegebenenfalls Nachweis zur Kostenbefreiung beziehungsweise Nachweis über den Bezug von\n\t<ul>\n\t\t<li>Grundsicherungsgeld (Leistungen nach SGB II),</li>\n\t\t<li>Sozialhilfe (Leistungen nach SGB XII),</li>\n\t\t<li>Leistungen nach dem Asylbewerberleistungsgesetz oder</li>\n\t\t<li>Leistungen der Arbeitsförderung (Leistungen nach SGB III).</li>\n\t</ul>\n\t</li>\n\t<li>gegebenenfalls ärztliches Attest, dass 5 Kilometer Fußweg nicht zumutbar sind</li>\n\t<li>gegebenenfalls Nachweis über bestehende Schwerbehinderung\n\t<ul>\n\t\t<li>Die Schwerbehinderung weisen Sie nach mit:\n\t\t<ul>\n\t\t\t<li>Schwerbehindertenausweis (Grad der Behinderung von mindestens 50 Prozent) oder</li>\n\t\t\t<li>vergleichbarem Nachweis, aus dem hervorgeht, dass die Beeinträchtigung als Schwerbehinderung einzustufen ist</li>\n\t\t</ul>\n\t\t</li>\n\t</ul>\n\t</li>\n\t<li>gegebenenfalls müssen Sie Unterlagen nachreichen, zum Beispiel\n\t<ul>\n\t\t<li>wenn Sie die zuständige Stelle dazu auffordert oder</li>\n\t\t<li>Sie die Änderung Ihrer Adresse mitteilen möchten. </li>\n\t</ul>\n\t</li>\n</ul>",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "98",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Es fallen keine Kosten an.</p>",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "97",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Sie müssen den Antrag rechtzeitig vor Kursbeginn stellen, um den Zuschuss zu erhalten.</p>",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen zu Integrationskursen auf der Internetseite des Bundesamts für Migration und Flüchtlinge (BAMF)",
+                "uri": "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/integrationskurse-node.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 4a Absatz 1 Verordnung über die Durchführung von Integrationskursen für Ausländer und Spätaussiedler (Integrationskursverordnung - IntV)",
+                "uri": "https://www.gesetze-im-internet.de/intv/__4a.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 9 Verordnung über die Durchführung von Integrationskursen für Ausländer und Spätaussiedler (Integrationskursverordnung - IntV)",
+                "uri": "https://www.gesetze-im-internet.de/intv/__9.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 9 Absatz 1 Gesetz über die Angelegenheiten der Vertriebenen und Flüchtlinge (Bundesvertriebenengesetz - BVFG)",
+                "uri": "https://www.gesetze-im-internet.de/bvfg/__9.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "Integrationskurse Fahrtkostenzuschuss Gewährung",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Fahrtkostenzuschuss für Integrationskurse beantragen",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "11",
+            "links": [],
+            "replace": false,
+            "text": "<p>Den Antrag auf Fahrtkostenzuschuss können Sie online über das Verwaltungsportal des Bundes oder schriftlich beim Bundesamt für Migration und Flüchtlinge (BAMF) beantragen. Ihren Antrag kann auch eine bevollmächtigte Stelle für Sie übermitteln.</p>\n\n<p>Online-Antragstellung</p>\n\n<ul>\n\t<li>Sie öffnen den Online-Antrag auf dem Bundesportal verwaltung.bund.de und melden sich an.</li>\n\t<li>Sie füllen den Antrag aus.</li>\n\t<li>Laden Sie die geforderten Unterlagen als Scan hoch.</li>\n\t<li>Senden Sie Ihren Antrag online ab.</li>\n\t<li>Die Regionalstelle des BAMF prüft Ihren Antrag und meldet sich bei Fragen oder fehlenden Unterlagen bei Ihnen.\n\t<ul>\n\t\t<li>Sie können fehlende Unterlagen online nachreichen.</li>\n\t</ul>\n\t</li>\n\t<li>Sie erhalten per Post oder digital einen Bescheid, dass Ihr Antrag bewilligt oder abgelehnt wurde.</li>\n</ul>\n\n<p>Schriftlicher Antrag</p>\n\n<ul>\n\t<li>Gehen Sie auf die Internetseite des Bundesamts für Migration und Flüchtlinge (BAMF) und öffnen Sie das Antragsformular.</li>\n\t<li>Sie können das Formular wahlweise\n\t<ul>\n\t\t<li>am Bildschirm ausfüllen oder</li>\n\t\t<li>es herunterladen und dann ausfüllen.</li>\n\t</ul>\n\t</li>\n\t<li>Drucken Sie das Formular aus und unterschreiben Sie es.</li>\n\t<li>Senden Sie das Formular mit den notwendigen Unterlagen per Post an Ihre zuständige Regionalstelle des BAMF.</li>\n\t<li>Die Regionalstelle des BAMF prüft Ihren Antrag und meldet sich bei Fragen oder fehlenden Unterlagen bei Ihnen.</li>\n\t<li>Sie erhalten per Post einen Bescheid, dass Ihr Antrag bewilligt oder abgelehnt wurde.</li>\n</ul>",
+            "title": "Verfahrensablauf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "25",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Widerspruch<br>\n\tWeitere Informationen, wie Sie Widerspruch einlegen können, können Sie dem Bescheid entnehmen.</li>\n\t<li>verwaltungsgerichtliche Klage</li>\n</ul>",
+            "title": "Rechtsbehelf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "95",
+            "details": [
+              {
+                "@type": "_module",
+                "filled": true,
+                "placeholder": false,
+                "additionalInformation": [],
+                "code": "95",
+                "links": [],
+                "replace": false,
+                "text": "3 - 30 Tage",
+                "title": "",
+                "xZufiCategory": "BEARBEITUNGSDAUER"
+              }
+            ],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "",
+            "title": "Bearbeitungsdauer",
+            "xZufiCategory": "BEARBEITUNGSDAUER"
+          }
+        ],
+        "externalLastUpdate": "2026-12-07T14:11:54.117Z",
+        "id": "B100019.LB.102854638",
+        "languageCode": "de",
+        "languageComplete": { "en": false },
+        "lastUpdate": "2026-12-08T00:55:14.680706779Z",
+        "leikakeys": ["99011030080000"],
+        "name": "Fahrtkostenzuschuss für Integrationskurse beantragen",
+        "onlineServiceLinks": [
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.122604778",
+            "levelOfConfidence": "20",
+            "replace": false,
+            "title": "Antrag: Fahrtkostenzuschuss für Integrationskurse",
+            "uri": "https://verwaltung.bund.de/leistungsbeantragung/102854638",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          },
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.122604779",
+            "levelOfConfidence": "20",
+            "replace": false,
+            "title": "Antrag: Fahrtkostenzuschuss für Integrationskurs mit Vollmacht beantragen",
+            "uri": "https://verwaltung.bund.de/leistungsbeantragung/de/leistung/78011005007001/herausgeber/LeiKa-AntrFahrtkoZuschVollm/region/000000000000",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          },
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.132662954",
+            "levelOfConfidence": "20",
+            "replace": false,
+            "title": "Nach dem Antrag: Unterlagen für Fahrtkostenzuschuss zum Integrationskurs nachreichen",
+            "uri": "https://verwaltung.bund.de/leistungsbeantragung/de/leistung/80003820060001/herausgeber/LeiKa-82AIkNachreichenUnterlagenBundID/region/000000000000",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          },
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.132662955",
+            "levelOfConfidence": "20",
+            "replace": false,
+            "title": "Nach dem Antrag: Unterlagen für Fahrtkostenzuschuss zum Integrationskurs als bevollmächtigte Stelle nachreichen",
+            "uri": "https://verwaltung.bund.de/leistungsbeantragung/de/leistung/80003820061000/herausgeber/LeiKa-82AIkNachreichenUnterlagenVollmacht/region/000000000000",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          }
+        ],
+        "organisationIds": [],
+        "sdgInformation": [
+          {
+            "id": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1_2_0000000",
+            "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+            "version": "2",
+            "code": "0000000",
+            "key": {
+              "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+              "version": "2",
+              "code": "0000000"
+            },
+            "comments": {},
+            "texts": { "de": "nicht SDG-relevant", "en": "not SDG relevant" },
+            "values": [{ "key": "EU-code", "locale": "de" }]
+          }
+        ],
+        "sourcePortals": [
+          {
+            "title": "Integrationskurse Fahrtkostenzuschuss Gewährung",
+            "uri": "https://fimportal.de/detail/L/99011030080000",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "bundesamt",
+          "fahrweg",
+          "Integrationskurse Fahrtkostenzuschuss Gewährung",
+          "BAMF",
+          "monatsticket",
+          "wohnung",
+          "fußweg",
+          "flüchtling",
+          "sprachkurs",
+          "kurstag",
+          "zuschuss",
+          "tarif",
+          "kursträger",
+          "integrationskurs",
+          "mindestentfernung",
+          "teilnahme",
+          "integrationskurse",
+          "schwerbehinderung",
+          "integrationskursverordnung",
+          "ÖPNV",
+          "sozialticket",
+          "ticket",
+          "fahrtkostenpauschale",
+          "gewähr währung",
+          "anschrift",
+          "preisstufe",
+          "entfernung",
+          "härtefall",
+          "pauschal",
+          "aufenthaltsgesetz",
+          "Fahrtkostenzuschuss für Integrationskurse beantragen",
+          "migration",
+          "kursort",
+          "tarifauskunft",
+          "verkehrsverbund",
+          "fahrtkosten",
+          "kostenbefreiung",
+          "fahrtkostenzuschuss",
+          "sprachschule",
+          "beantragen"
+        ],
+        "synonyms": [
+          "Härtefall",
+          "Fußweg",
+          "Integrationskursverordnung",
+          "BAMF",
+          "Pauschale",
+          "Integrationskurs",
+          "Zuschuss beantragen",
+          "Sozialticket",
+          "Bundesamt für Migration und Flüchtlinge",
+          "Aufenthaltsgesetz",
+          "Fahrtkostenpauschale",
+          "Anschrift",
+          "Preisstufe",
+          "Sprachschule",
+          "ÖPNV",
+          "Ticket",
+          "Sprachkurs",
+          "Entfernung Wohnung Kursort",
+          "Kursträger",
+          "Fahrtkostenzuschuss",
+          "Kostenbefreiung",
+          "Verkehrsverbund",
+          "Tarif",
+          "Schwerbehinderung",
+          "Monatsticket",
+          "Mindestentfernung",
+          "Fahrtkosten",
+          "Teilnahme",
+          "Kurstag",
+          "Tarifauskunft",
+          "Fahrweg"
+        ],
+        "teaser": "<p>Wenn Sie einen Integrationskurs besuchen, können Sie unter bestimmten Voraussetzungen einen Fahrtkostenzuschuss erhalten.</p>",
+        "timestamp": "2026-12-08T00:55:14.680706779Z",
+        "typing": [
+          {
+            "code": "1",
+            "name": "Regelungs- und Vollzugskompetenz auf Bundesebene",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      },
+      {
+        "addressees": ["Bürger"],
+        "ars": ["000000000000"],
+        "arsFederalstate": ["00"],
+        "availableLanguages": ["de", "en"],
+        "description": "<p>Das Bundesamt für Migration und Flüchtlinge (BAMF) ist eine obere deutsche Bundesbehörde und für die Rückerstattung des Kostenbeitrags von erfolgreich abgeschlossenen Integrationskursen zuständig.</p>\n\n<p>Voraussetzung ist, dass Ihr Integrationskurs kostenbeitragspflichtig war und Sie innerhalb der gesetzlichen Frist nach Ausstellung Ihrer ersten Teilnahmeberechtigung Ihr \"Zertifikat Integrationskurs\" erreicht haben.</p>\n\n<p>Die gesetzliche Frist beträgt für Teilnahmeberechtigungen, die vor dem 31.01.2023 ausgestellt wurden 2 Jahre. Wenn Ihre Teilnahmeberechtigung ab dem 01.02.2023 ausgestellt wurde, beträgt die gesetzliche Frist 2 Jahre bei Teilnahme an einem allgemeinen Integrationskurs und 3 Jahre bei Teilnahme an einem speziellen Integrationskurs nach § 13 Absatz 1 Integrationskursverordnung (IntV). Hierzu gehören zum Beispiel ein Alphabetisierungskurs, ein Zweitschriftlernkurs, ein Jugendintegrationskurs sowie ein Eltern- beziehungsweise ein Frauenintegrationskurs.</p>\n\n<p>Dafür müssen Sie den Sprach- und Orientierungskurs mit den Abschlusstests \"Deutsch-Test für Zuwanderer\" und \"Leben in Deutschland\" erfolgreich abschließen. Ihren Kostenbeitrag haben Sie an Ihren Kursanbieter gezahlt.</p>\n\n<p>Wenn Sie durchgängig kostenlos am Integrationskurs teilgenommen oder das \"Zertifikat Integrationskurs\" nicht erreicht haben, erhalten Sie keine Rückerstattung.</p>\n\n<p>Die Rückerstattung erfolgt anteilsmäßig, soweit Sie nicht während des ganzen Integrationskurses von den Kosten befreit waren.</p>\n\n<p>Ihren Antrag reichen Sie online oder schriftlich beim BAMF ein.</p>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie den Integrationskurs innerhalb von 2 beziehungsweise 3 Jahren erfolgreich abgeschlossen haben, können Sie unter bestimmten Voraussetzungen eine Rückerstattung von 50 Prozent Ihres Kostenbeitrags beantragen.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p>Das Bundesamt für Migration und Flüchtlinge (BAMF) ist eine obere deutsche Bundesbehörde und für die Rückerstattung des Kostenbeitrags von erfolgreich abgeschlossenen Integrationskursen zuständig.</p>\n\n<p>Voraussetzung ist, dass Ihr Integrationskurs kostenbeitragspflichtig war und Sie innerhalb der gesetzlichen Frist nach Ausstellung Ihrer ersten Teilnahmeberechtigung Ihr \"Zertifikat Integrationskurs\" erreicht haben.</p>\n\n<p>Die gesetzliche Frist beträgt für Teilnahmeberechtigungen, die vor dem 31.01.2023 ausgestellt wurden 2 Jahre. Wenn Ihre Teilnahmeberechtigung ab dem 01.02.2023 ausgestellt wurde, beträgt die gesetzliche Frist 2 Jahre bei Teilnahme an einem allgemeinen Integrationskurs und 3 Jahre bei Teilnahme an einem speziellen Integrationskurs nach § 13 Absatz 1 Integrationskursverordnung (IntV). Hierzu gehören zum Beispiel ein Alphabetisierungskurs, ein Zweitschriftlernkurs, ein Jugendintegrationskurs sowie ein Eltern- beziehungsweise ein Frauenintegrationskurs.</p>\n\n<p>Dafür müssen Sie den Sprach- und Orientierungskurs mit den Abschlusstests \"Deutsch-Test für Zuwanderer\" und \"Leben in Deutschland\" erfolgreich abschließen. Ihren Kostenbeitrag haben Sie an Ihren Kursanbieter gezahlt.</p>\n\n<p>Wenn Sie durchgängig kostenlos am Integrationskurs teilgenommen oder das \"Zertifikat Integrationskurs\" nicht erreicht haben, erhalten Sie keine Rückerstattung.</p>\n\n<p>Die Rückerstattung erfolgt anteilsmäßig, soweit Sie nicht während des ganzen Integrationskurses von den Kosten befreit waren.</p>\n\n<p>Ihren Antrag reichen Sie online oder schriftlich beim BAMF ein.</p>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "<p>Eine Rückerstattung können beantragen:</p>\n\n<ul>\n\t<li>Personen, die ihren Integrationskurs (Sprach- und Orientierungskurs und die jeweiligen Abschlusstests) innerhalb von 2 Jahren nach Ausstellung der erstmaligen Teilnahmeberechtigung erfolgreich abgeschlossen haben oder</li>\n\t<li>Personen, die ihren Integrationskurs (Sprach- und Orientierungskurs und die jeweiligen Abschlusstests) innerhalb von 3 Jahren nach Ausstellung der erstmaligen Teilnahmeberechtigung erfolgreich abgeschlossen haben, wenn die erstmalige Teilnahmeberechtigung ab dem 01.02.2023 ausgestellt wurde und an einem Integrationskurs für spezielle Zielgruppen nach § 13 Absatz 1 Integrationsverordnung (IntV) teilgenommen wurde.</li>\n</ul>\n\n<p>Weitere Voraussetzungen:</p>\n\n<ul>\n\t<li>die erfolgreiche Teilnahme am Integrationskurs (Sprach- und Orientierungskurs), bescheinigt durch das Bundesamt für Migration und Flüchtlinge (BAMF) mittels \"Zertifikat Integrationskurs\"</li>\n\t<li>Antragstellende (erfolgreiche Kursteilnehmende) müssen den Kostenbeitrag selbst gezahlt haben (keine Rückerstattung bei Kostenbefreiung)</li>\n</ul>",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Zertifikat Integrationskurs (als Kopie)</li>\n</ul>",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "98",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Es fallen keine Kosten an.</p>",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "97",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Wenn Ihre Teilnahmeberechtigung vor dem 31.01.2023 ausgestellt wurde gilt: Die gesetzliche Frist beträgt 2 Jahre nach erstmaliger Ausstellung der Teilnahmeberechtigung, unabhängig von der besuchten Kursart.</p>\n\n<p>Wenn Ihre Teilnahmeberechtigung ab dem 01.02.2023 ausgestellt wurde: Die gesetzliche Frist beträgt 2 Jahre, wenn Sie an einem allgemeinen Integrationskurs oder Intensivkurs (§ 13 Absatz 2 Integrationskursverordnung) teilgenommen haben.</p>\n\n<p>Die Frist beträgt 3 Jahre, wenn Sie an einem speziellen Integrationskurs (nach § 13 Absatz 1 Integrationskursverordnung) teilgenommen haben. Hierzu gehören zum Beispiel ein Alphabetisierungskurs, ein Zweitschriftlernkurs, ein Jugendintegrationskurs sowie ein Eltern- beziehungsweise ein Frauenintegrationskurs.</p>",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen zu Integrationskursen auf der Internetseite des Bundesamts für Migration und Flüchtlinge",
+                "uri": "https://www.bamf.de/DE/Themen/Integration/ZugewanderteTeilnehmende/Integrationskurse/integrationskurse-node.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen zu Kosten von Integrationskursen auf der Internetseite des Bundesamts für Migration und Flüchtlinge",
+                "uri": "https://www.bamf.de/SharedDocs/FAQ/DE/Integrationskurse/006-was-kostet-ein-integrationskurs.html?nn=282388"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 9 Absatz 6 der Verordnung über die Durchführung von Integrationskursen für Ausländer und Spätaussiedler (Integrationskursverordnung - IntV)",
+                "uri": "https://www.gesetze-im-internet.de/intv/__9.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 22 Absatz 2 der Verordnung über die Durchführung von Integrationskursen für Ausländer und Spätaussiedler (Integrationskursverordnung - IntV)",
+                "uri": "https://www.gesetze-im-internet.de/intv/__22.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "<p>Bundesamt für Migration und Flüchtlinge (BAMF)</p>",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "Rückerstattung des Kostenbeitrags (50 Prozent) Gewährung",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Rückerstattung des Kostenbeitrags (50 Prozent) für den Integrationskurs beantragen",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "11",
+            "links": [],
+            "replace": false,
+            "text": "<p>Den Antrag auf Rückerstattung können Sie online direkt über das Verwaltungsportal des Bundes oder schriftlich beim Bundesamt für Migration und Flüchtlinge (BAMF) beantragen.<br>\nOnlineverfahren:</p>\n\n<ul>\n\t<li>Füllen Sie den Online-Antrag auf Rückerstattung des Kostenbeitrags für den Integrationskurs aus.</li>\n\t<li>Laden Sie die erforderlichen Nachweise hoch.</li>\n\t<li>Senden Sie Ihren Antrag ab.\n\t<ul>\n\t\t<li>Hinweis: Sie benötigen für den Online-Antrag die Online-Ausweisfunktion Ihres Personalausweises mit PIN oder Ihren elektronischen Aufenthaltstitel mit PIN oder Ihr Softwarezertifikat der Steuerverwaltung (ELSTER).</li>\n\t</ul>\n\t</li>\n\t<li>Das BAMF prüft Ihren Antrag und meldet sich gegebenenfalls bei Fragen oder fehlenden Unterlagen bei Ihnen.</li>\n\t<li>Sie erhalten einen Bescheid über die Bewilligung oder Ablehnung Ihres Antrags.</li>\n\t<li>Bei positiver Bewilligung erhalten Sie die Rückerstattung auf das von Ihnen angegebene Konto.</li>\n</ul>\n\n<p>Schriftlich per Post:</p>\n\n<ul>\n\t<li>Sie können das Formular auf der Internetseite des BAMF oder über das Bundesportal ausfüllen und ausdrucken oder herunterladen, ausdrucken und handschriftlich ausfüllen.</li>\n\t<li>Unterschreiben Sie das vollständig ausgefüllte Formular.</li>\n\t<li>Fügen Sie Ihrem Formular die erforderlichen Nachweise bei.</li>\n\t<li>Senden Sie das Formular an die für Sie zuständige Regionalstelle des BAMF.</li>\n\t<li>Das BAMF prüft Ihren Antrag und meldet sich bei Fragen oder fehlenden Unterlagen bei Ihnen.</li>\n\t<li>Sie erhalten einen Bescheid, dass Ihr Antrag bewilligt oder abgelehnt wurde.</li>\n\t<li>Bei positiver Bewilligung erhalten Sie die Rückerstattung auf das von Ihnen angegebene Konto.</li>\n</ul>\n\n",
+            "title": "Verfahrensablauf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "25",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Widerspruch</li>\n\t<li>Klage vor dem Verwaltungsgericht</li>\n</ul>",
+            "title": "Rechtsbehelf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "95",
+            "details": [
+              {
+                "@type": "_module",
+                "filled": true,
+                "placeholder": false,
+                "additionalInformation": [],
+                "code": "95",
+                "links": [],
+                "replace": false,
+                "text": "2 - 4 Wochen",
+                "title": "",
+                "xZufiCategory": "BEARBEITUNGSDAUER"
+              }
+            ],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "",
+            "title": "Bearbeitungsdauer",
+            "xZufiCategory": "BEARBEITUNGSDAUER"
+          }
+        ],
+        "externalLastUpdate": "2025-09-08T15:01:58.338Z",
+        "id": "B100019.LB.102854640",
+        "languageCode": "de",
+        "languageComplete": { "en": false },
+        "lastUpdate": "2026-12-08T00:55:14.849058819Z",
+        "leikakeys": ["99011031080000"],
+        "name": "Rückerstattung des Kostenbeitrags (50 Prozent) für den Integrationskurs beantragen",
+        "onlineServiceLinks": [
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.103404559",
+            "levelOfConfidence": "20",
+            "replace": false,
+            "title": "Rückerstattung des Kostenbeitrags (50 Prozent) für den Integrationskurs online beantragen",
+            "uri": "https://verwaltung.bund.de/leistungsbeantragung/DE/102854640",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          }
+        ],
+        "organisationIds": [],
+        "sdgInformation": [
+          {
+            "id": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1_2_1040400",
+            "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+            "version": "2",
+            "code": "1040400",
+            "key": {
+              "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+              "version": "2",
+              "code": "1040400"
+            },
+            "comments": {},
+            "texts": {
+              "de": "Anforderungen in Bezug auf Aufenthaltskarten für Unionsbürger und ihre Familienmitglieder, einschließlich Familienmitglieder, die keine Unionsbürger sind",
+              "en": "requirements for residence cards for Union citizens and their family members, including family members who are not Union citizens"
+            },
+            "values": [{ "key": "EU-code", "value": "D4", "locale": "de" }]
+          }
+        ],
+        "sourcePortals": [
+          {
+            "title": "Rückerstattung des Kostenbeitrags (50 Prozent) Gewährung",
+            "uri": "https://fimportal.de/detail/L/99011031080000",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "Rückerstattung des Kostenbeitrags (50 Prozent) für den Integrationskurs beantragen",
+          "deutschkurs",
+          "abschlusstest",
+          "niederlassungserlaubnis",
+          "kosten",
+          "BamF",
+          "rückerstatten",
+          "prozent",
+          "ausländer",
+          "arbeitserlaubnis",
+          "staatsangehörige",
+          "rückzahlung",
+          "kursträger",
+          "aufenthaltstitel",
+          "integrationskurs",
+          "ausländisch",
+          "integrationsbedürftigkeit",
+          "kostenbeitrags",
+          "neuzuwanderung",
+          "bleibeperspektive",
+          "deutschtest",
+          "gedulden",
+          "gewähr währung",
+          "deutschprüfung",
+          "Rückerstattung des Kostenbeitrags (50 Prozent) Gewährung",
+          "duldung",
+          "einbürgerung",
+          "EU-Bürger",
+          "unionsbürger",
+          "beantragen"
+        ],
+        "synonyms": [
+          "Ausländische Staatsangehörige",
+          "Bleibeperspektive",
+          "Kursträger Integrationskurs",
+          "Abschlusstest",
+          "BamF",
+          "Geduldete",
+          "Rückzahlung Integrationskurs",
+          "Deutschprüfung",
+          "Unionsbürger",
+          "Integrationskurs",
+          "Duldung",
+          "Kosten Integrationskurs",
+          "Arbeitserlaubnis",
+          "Einbürgerung",
+          "B1",
+          "Deutschkurs",
+          "Niederlassungserlaubnis",
+          "Aufenthaltstitel",
+          "Neuzuwanderung",
+          "Ausländer",
+          "EU-Bürger",
+          "Deutschtest",
+          "Integrationsbedürftigkeit"
+        ],
+        "teaser": "<p>Wenn Sie den Integrationskurs innerhalb von 2 beziehungsweise 3 Jahren erfolgreich abgeschlossen haben, können Sie unter bestimmten Voraussetzungen eine Rückerstattung von 50 Prozent Ihres Kostenbeitrags beantragen.</p>",
+        "timestamp": "2026-12-08T00:55:14.849058819Z",
+        "typing": [
+          {
+            "code": "1",
+            "name": "Regelungs- und Vollzugskompetenz auf Bundesebene",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      },
+      {
+        "addressees": ["Bürger", "Unternehmen"],
+        "ars": ["000000000000"],
+        "arsFederalstate": ["00"],
+        "availableLanguages": ["de", "en"],
+        "description": "<p>Die Förderung zur Umsetzung einer Multiplikatorenschulung richtet sich an alle Vereine und Organisationen der Integrationsarbeit, in denen Ehrenamtliche tätig sind.</p>\n\n<p>Einen Schwerpunkt setzt das Bundesamt für Migration und Flüchtlinge (BAMF) auf die Unterstützung von Migrantenorganisationen,</p>\n\n<ul>\n\t<li>die selbst Integrationsmaßnahmen durchführen möchten und</li>\n\t<li>den Wunsch nach Weiterqualifizierung haben.</li>\n</ul>\n\n<p>Geförderte Multiplikatorenschulungen sind zum Beispiel:</p>\n\n<ul>\n\t<li>Schulungen zu Vereins und Projektmanagement,</li>\n\t<li>Schulungen zur Stärkung der interkulturellen, und Erziehungskompetenz von Eltern mit Migrationshintergrund,</li>\n\t<li>Fortbildungen zur Unterstützung der Erstorientierung sowie</li>\n\t<li>Lehrgänge zum Umgang mit Personen, die im Alltag Vorurteile gegen Migrantinnen und Migranten äußern.</li>\n</ul>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Das Bundesamt für Migration und Flüchtlinge (BAMF) fördert ein- und mehrtägige Multiplikatorenschulungen, um das ehrenamtliche Engagement von Menschen mit und ohne Migrationshintergrund zu unterstützen.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p>Die Förderung zur Umsetzung einer Multiplikatorenschulung richtet sich an alle Vereine und Organisationen der Integrationsarbeit, in denen Ehrenamtliche tätig sind.</p>\n\n<p>Einen Schwerpunkt setzt das Bundesamt für Migration und Flüchtlinge (BAMF) auf die Unterstützung von Migrantenorganisationen,</p>\n\n<ul>\n\t<li>die selbst Integrationsmaßnahmen durchführen möchten und</li>\n\t<li>den Wunsch nach Weiterqualifizierung haben.</li>\n</ul>\n\n<p>Geförderte Multiplikatorenschulungen sind zum Beispiel:</p>\n\n<ul>\n\t<li>Schulungen zu Vereins und Projektmanagement,</li>\n\t<li>Schulungen zur Stärkung der interkulturellen, und Erziehungskompetenz von Eltern mit Migrationshintergrund,</li>\n\t<li>Fortbildungen zur Unterstützung der Erstorientierung sowie</li>\n\t<li>Lehrgänge zum Umgang mit Personen, die im Alltag Vorurteile gegen Migrantinnen und Migranten äußern.</li>\n</ul>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Sie sind eine juristische Person, zum Beispiel ein Verein oder eine gemeinnützige Organisation.</li>\n\t<li>Sie können einen Vereins- oder Handelsregisterauszug nachweisen.</li>\n\t<li>Sie haben über eine ordnungsgemäße Geschäftsführung, die Sie zum Beispiel durch eine Eigenerklärung und Bestätigung des Finanzamts nachweisen können.&#xa0;</li>\n\t<li>Sie können Ihre Gemeinnützigkeit nachweisen, zum Beispiel über einen Freistellungsbescheid des Finanzamts.</li>\n\t<li>Dem BAMF müssen ausreichend Haushaltsmittel für eine Förderung zur Verfügung stehen.</li>\n</ul>",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>rechtskräftiger Antrag gemäß jeweiliger Ausschreibung</li>\n\t<li>Maßnahmenbeschreibung</li>\n\t<li>Finanzierungsplan</li>\n\t<li>Unbedenklichkeitsbescheinigung in Steuersachen</li>\n\t<li>Freistellungsbescheid</li>\n\t<li>Erklärung über das Nichtvorliegen einer Insolvenz</li>\n\t<li>Erklärung über das Nichtvorliegen eines staatsanwaltschaftlichen Ermittlungsverfahrens</li>\n\t<li>Erklärung über die ordnungsgemäße Abführung von Sozialabgaben und Steuern</li>\n\t<li>Auszug aus dem Vereins- oder Handelsregister</li>\n\t<li>Satzung des Vereins oder der (g)GmbH, beziehungsweise Geschäftsordnung</li>\n</ul>",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "98",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Es fallen keine Kosten an.</p>",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "97",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Die Fristen sind in der jeweils aktuellen Ausschreibung genannt und können variieren. Die Ausschreibungen werden in der Regel im 1. Quartal eines Jahres veröffentlicht.</p>",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "16",
+            "links": [],
+            "replace": false,
+            "text": "<p>Es gibt 2025 voraussichtlich keine Ausschreibung.</p>",
+            "title": "Hinweise (Besonderheiten)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen zur Förderung einer Multiplikatorenschulung auf der Internetseite des \"Bundesprogramms Gesellschaftlicher Zusammenhalt – Vor Ort. Vernetzt. Verbunden.\"",
+                "uri": "https://www.bgz-vorort.de"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Internetseite des Bundesamts für Migration und Flüchtlinge (BAMF)",
+                "uri": "https://www.bamf.de"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 7, 23, 24 Bundeshaushaltsordnung (BHO)",
+                "uri": "https://www.gesetze-im-internet.de/bho/"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Allgemeine Verwaltungsvorschriften zur Bundeshaushaltsordnung (VV-BHO)",
+                "uri": "https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_14032001_DokNr20110981762.htm"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Richtlinie zur Förderung von Maßnahmen zur gesellschaftlichen und sozialen Integration von Zugewanderten",
+                "uri": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMI/gesellschaftl-sozialen-integration-von-zuwanderern.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "<p>Bundesamt für Migration und Flüchtlinge (BAMF)</p>",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "Multiplikatorenschulungen für Akteure der Integrationsarbeit Gewährung",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Multiplikatorenschulungen im Bereich Integration beantragen",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "11",
+            "links": [],
+            "replace": false,
+            "text": "<p>Ihren Antrag auf Zuwendung zur Umsetzung einer Multiplikatorenschulung können Sie elektronisch über das Portal \"easy-Online\" beim Bundesamt für Migration und Flüchtlinge (BAMF) stellen.</p>\n\n<ul>\n\t<li>Erkundigen Sie sich auf der Internetseite des Bundesportals und auf der Internetseite des BAMF über die Voraussetzungen einer Förderung.</li>\n\t<li>Sofern eine Ausschreibungsfrist läuft, können Sie auf dem Portal \"easy-Online\" einen Antrag stellen.</li>\n\t<li>Rufen Sie das Internetportal \"easy-Online\" auf. Dort werden Sie Schritt für Schritt durch den Prozess geführt.</li>\n\t<li>Füllen Sie den Antrag aus und schicken Sie ihn ab.</li>\n\t<li>Wenn Sie nicht über das D-Trust-Zertifikat verfügen, müssen Sie den Antrag zusätzlich zur elektronischen Abgabe\n\t<ul>\n\t\t<li>ausdrucken,</li>\n\t\t<li>unterschreiben und</li>\n\t\t<li>zusammen mit den weiteren Antragsunterlagen an das BAMF senden.</li>\n\t</ul>\n\t</li>\n\t<li>Nach Eingang des Antrags beim BAMF erhalten Sie eine Eingangsbestätigung.</li>\n\t<li>Die zuständige Sachbearbeitung im BAMF setzt sich nach Sichtung Ihres Antrags mit Ihnen in Verbindung, um eventuelle Rückfragen zu klären.</li>\n</ul>\n\n<p>Sie erhalten eine Entscheidung über Ihren Antrag.</p>",
+            "title": "Verfahrensablauf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "95",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Ausschreibungen finden jährlich statt. Der Förderung beginnt noch im gleichen Jahr.</p>",
+            "title": "Bearbeitungsdauer",
+            "xZufiCategory": "BEARBEITUNGSDAUER"
+          }
+        ],
+        "externalLastUpdate": "2025-09-08T23:20:12.444Z",
+        "id": "B100019.LB.102858419",
+        "languageCode": "de",
+        "languageComplete": { "en": false },
+        "lastUpdate": "2026-12-08T00:55:14.973309911Z",
+        "leikakeys": ["99148113080000"],
+        "name": "Multiplikatorenschulungen im Bereich Integration beantragen",
+        "onlineServiceLinks": [
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.108973736",
+            "levelOfConfidence": "30",
+            "replace": false,
+            "title": "Portal \"easy-Online\" - Elektronisches Formularsystem für Anträge, Angebote und Skizzen (für Antragstellung nach Aufforderung)",
+            "uri": "https://foerderportal.bund.de/easyonline",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          }
+        ],
+        "organisationIds": [],
+        "sdgInformation": [
+          {
+            "id": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1_2_0000000",
+            "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+            "version": "2",
+            "code": "0000000",
+            "key": {
+              "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+              "version": "2",
+              "code": "0000000"
+            },
+            "comments": {},
+            "texts": { "de": "nicht SDG-relevant", "en": "not SDG relevant" },
+            "values": [{ "key": "EU-code", "locale": "de" }]
+          }
+        ],
+        "sourcePortals": [
+          {
+            "title": "Multiplikatorenschulungen für Akteure der Integrationsarbeit Gewährung",
+            "uri": "https://fimportal.de/detail/L/99148113080000",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "multiplikatorenschulung",
+          "engagement",
+          "BAMF",
+          "integrationsarbeit",
+          "bürgerschaftliches",
+          "projektförderung",
+          "schulung",
+          "integrationsmaßnahme",
+          "akteur",
+          "vereinen",
+          "ehrenamt",
+          "Multiplikatorenschulungen für Akteure der Integrationsarbeit Gewährung",
+          "antrag",
+          "integrationsprojekte",
+          "multiplikator",
+          "sozial",
+          "gewähr währung",
+          "multiplikatorenschulungen",
+          "bereich",
+          "zuwendung",
+          "vereinsarbeit",
+          "Multiplikatorenschulungen im Bereich Integration beantragen",
+          "integration",
+          "gesellschaftlich",
+          "vorstandsarbeit",
+          "multiplikatorinnen",
+          "beantragen"
+        ],
+        "synonyms": [
+          "Schulungen",
+          "Integration",
+          "soziale und gesellschaftliche Integration",
+          "Multiplikatorinnen",
+          "BAMF Integration",
+          "Vorstandsarbeit",
+          "Vereinsarbeit",
+          "Projektförderung",
+          "Bürgerschaftliches Engagement",
+          "BAMF Integrationsprojekte",
+          "Antrag auf Zuwendung zur Projektförderung",
+          "Multiplikatorenschulung",
+          "Multiplikatoren",
+          "Ehrenamt",
+          "Vereine",
+          "Zuwendung",
+          "Integrationsmaßnahme"
+        ],
+        "teaser": "<p>Das Bundesamt für Migration und Flüchtlinge (BAMF) fördert ein- und mehrtägige Multiplikatorenschulungen, um das ehrenamtliche Engagement von Menschen mit und ohne Migrationshintergrund zu unterstützen.</p>",
+        "timestamp": "2026-12-08T00:55:14.973309911Z",
+        "typing": [
+          {
+            "code": "1",
+            "name": "Regelungs- und Vollzugskompetenz auf Bundesebene",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      },
+      {
+        "addressees": ["Bürger", "Unternehmen"],
+        "ars": ["000000000000"],
+        "arsFederalstate": ["00"],
+        "availableLanguages": ["de", "en"],
+        "description": "<p>Projekte im Rahmen des Bundesprogramms \"Gesellschaftlicher Zusammenhalt – Vor Ort. Vernetzt. Verbunden\" sollen</p>\n\n<ul>\n\t<li>die gegenseitigen Akzeptanz verbessern,&#xa0;</li>\n\t<li>den gesellschaftlichen Zusammenhalts stärken sowie&#xa0;</li>\n\t<li>das interkulturelle Zusammenleben fördern.&#xa0;</li>\n</ul>\n\n<p>Dabei ist auch die Aufnahmegesellschaft Zielgruppe der Projektförderung, insbesondere mit Blick auf den Themenbereich interkulturelle Öffnung.<br>\nDas Bundesprogramm hat folgende Ziele:</p>\n\n<ul>\n\t<li>Stärkung der Kompetenzen von Zugewanderten,&#xa0;</li>\n\t<li>gleichberechtigte Teilhabe von Zugewanderten am gesellschaftlichen und politischen Leben und&#xa0;</li>\n\t<li>Verbesserung der gegenseitigen Akzeptanz von Zugewanderten und Einheimischen.</li>\n</ul>\n\n<p>Mit einer Förderung des Bundesamts für Migration und Flüchtlinge (BAMF) können Sie als Verein, Verband, gemeinnützige Organisation oder Kommune ein Integrationsprojekt für eine Laufzeit von bis zu 3 Jahren durchführen. Damit das BAMF prüfen kann, ob für Sie eine Förderung in Frage kommt, müssen Sie eine Interessenbekundung gemäß den Anforderungen der jeweils aktuellen Ausschreibung einreichen.</p>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie als Verband oder Verein die Integration von Zugewanderten im Zuge des Bundesprogramms \"Gesellschaftlicher Zusammenhalt – Vor Ort. Vernetzt. Verbunden\" fördern möchten, können Sie eine Zuwendung zur Projektförderung beim BAMF beantragen.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p>Projekte im Rahmen des Bundesprogramms \"Gesellschaftlicher Zusammenhalt – Vor Ort. Vernetzt. Verbunden\" sollen</p>\n\n<ul>\n\t<li>die gegenseitigen Akzeptanz verbessern,&#xa0;</li>\n\t<li>den gesellschaftlichen Zusammenhalts stärken sowie&#xa0;</li>\n\t<li>das interkulturelle Zusammenleben fördern.&#xa0;</li>\n</ul>\n\n<p>Dabei ist auch die Aufnahmegesellschaft Zielgruppe der Projektförderung, insbesondere mit Blick auf den Themenbereich interkulturelle Öffnung.<br>\nDas Bundesprogramm hat folgende Ziele:</p>\n\n<ul>\n\t<li>Stärkung der Kompetenzen von Zugewanderten,&#xa0;</li>\n\t<li>gleichberechtigte Teilhabe von Zugewanderten am gesellschaftlichen und politischen Leben und&#xa0;</li>\n\t<li>Verbesserung der gegenseitigen Akzeptanz von Zugewanderten und Einheimischen.</li>\n</ul>\n\n<p>Mit einer Förderung des Bundesamts für Migration und Flüchtlinge (BAMF) können Sie als Verein, Verband, gemeinnützige Organisation oder Kommune ein Integrationsprojekt für eine Laufzeit von bis zu 3 Jahren durchführen. Damit das BAMF prüfen kann, ob für Sie eine Förderung in Frage kommt, müssen Sie eine Interessenbekundung gemäß den Anforderungen der jeweils aktuellen Ausschreibung einreichen.</p>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Sie sind gemeinnützige juristische Personen, zum Beispiel ein Verein oder eine gemeinnützige Organisation.</li>\n\t<li>Sie können dies durch einen Vereins- oder Handelsregisterauszug nachweisen.&#xa0;</li>\n\t<li>Sie haben eine ordnungsgemäße Geschäftsführung, die Sie zum Beispiel durch Eigenerklärungen und Bestätigungen des Finanzamts nachweisen können.&#xa0;</li>\n\t<li>Sie können Ihre Gemeinnützigkeit nachweisen, zum Beispiel über einen Freistellungsbescheid des zuständigen Finanzamts.</li>\n\t<li>Dem BAMF müssen ausreichend Haushaltsmittel für eine Förderung zur Verfügung stehen.</li>\n</ul>",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "<p>Für Interessenbekundungen:</p>\n\n<ul>\n\t<li>Titelblatt</li>\n\t<li>Projektskizze</li>\n\t<li>Finanzierungsplan</li>\n</ul>\n\n<p>Für formelle Anträge:</p>\n\n<ul>\n\t<li>Vorhabenbeschreibung</li>\n\t<li>Finanzierungsplan</li>\n\t<li>rechtskräftiger Antrag gemäß jeweiliger Ausschreibung</li>\n\t<li>Finanzierungsplan</li>\n\t<li>Unbedenklichkeitsbescheinigung in Steuersachen</li>\n\t<li>Freistellungsbescheid, wenn zutreffend</li>\n\t<li>Erklärung über das Nichtvorliegen einer Insolvenz</li>\n\t<li>Erklärung über das Nichtvorliegen eines staatsanwaltschaftlichen Ermittlungsverfahrens</li>\n\t<li>Erklärung über die ordnungsgemäße Abführung von Sozialabgaben und Steuern</li>\n\t<li>Auszug aus dem Vereins oder Handelsregister</li>\n\t<li>Satzung des Vereins oder der (g)GmbH, beziehungsweise Geschäftsordnung</li>\n</ul>",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "98",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Es fallen keine Kosten an.</p>",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "97",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Die Fristen sind in der aktuellen Ausschreibung genannt und können variieren. Die Ausschreibungen werden in der Regel im 1. Quartal eines Jahres veröffentlicht.</p>",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen zum \"Bundesprogramm Gesellschaftlicher Zusammenhalt – Vor Ort. Vernetzt. Verbunden.“ auf der Internetseite des Bundesamts für Migration und Flüchtlinge (BAMF)",
+                "uri": "https://www.bgz-vorort.de"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§§ 7, 23, 44 Bundeshaushaltsordnung (BHO)",
+                "uri": "https://www.gesetze-im-internet.de/bho/"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Richtlinie zur Förderung von Maßnahmen zur gesellschaftlichen und sozialen Integration von Zugewanderten im Rahmen des Bundesprogramms \"Gesellschaftlicher Zusammenhalt – Vor Ort. Vernetzt. Verbunden.\"",
+                "uri": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Bund/BMI/gesellschaftl-sozialen-integration-von-zuwanderern.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "<p>Bundesamt für Migration und Flüchtlinge (BAMF)</p>",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "Gemeinwesenorientierte Integrationsprojekte Gewährung",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Förderung aus dem Bundesprogramm \"Gesellschaftlicher Zusammenhalt – Vor Ort. Vernetzt. Verbunden\" beantragen",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "11",
+            "links": [],
+            "replace": false,
+            "text": "<p>Ihren Antrag auf Zuwendung für die Durchführung eines Projekts im Rahmen des Bundesprogramms \"Gesellschaftlicher Zusammenhalt – Vor Ort. Vernetzt. Verbunden.\" können Sie elektronisch über das Portal \"easy-Online\" beim Bundesamt für Migration und Flüchtlinge (BAMF) stellen.</p>\n\n<ul>\n\t<li>Erkundigen Sie sich auf der der Internetseite des Bundesportals oder auf der Internetseite des BAMF über die Voraussetzungen einer Förderung.</li>\n\t<li>Sofern aktuell eine Ausschreibungsfrist läuft, können Sie eine Interessenbekundung für die Durchführung eines Projekts einreichen.</li>\n\t<li>Bei positiver Entscheidung können Sie über das Portal \"easy-Online\" einen formellen Antrag für die Förderung stellen.</li>\n\t<li>Rufen Sie das Internetportal \"easy-Online\" auf. Dort werden Sie Schritt für Schritt durch den Prozess geführt.</li>\n\t<li>Füllen Sie den Antrag aus und schicken Sie ihn ab.</li>\n\t<li>Wenn Sie nicht über das D-Trust-Zertifikat verfügen, müssen Sie den Antrag zusätzlich zur elektronischen Abgabe\n\t<ul>\n\t\t<li>ausdrucken,</li>\n\t\t<li>unterschreiben und</li>\n\t\t<li>zusammen mit den weiteren Antragsunterlagen an das BAMF senden.</li>\n\t</ul>\n\t</li>\n\t<li>Nach Eingang des Antrags beim BAMF erhalten Sie eine Eingangsbestätigung.</li>\n\t<li>Die zuständige Sachbearbeitung im BAMF setzt sich nach Sichtung Ihres Antrags mit Ihnen in Verbindung, um eventuelle Rückfragen zu klären.</li>\n</ul>\n\n<p>Sie erhalten eine Entscheidung über Ihren Antrag.</p>",
+            "title": "Verfahrensablauf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "95",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Jährliche Ausschreibung, Förderbeginn zu Beginn des nächsten Jahres</p>",
+            "title": "Bearbeitungsdauer",
+            "xZufiCategory": "BEARBEITUNGSDAUER"
+          }
+        ],
+        "externalLastUpdate": "2025-09-08T23:20:18.493Z",
+        "id": "B100019.LB.102858421",
+        "languageCode": "de",
+        "languageComplete": { "en": false },
+        "lastUpdate": "2026-12-08T00:55:15.168701484Z",
+        "leikakeys": ["99148114080000"],
+        "name": "Förderung aus dem Bundesprogramm \"Gesellschaftlicher Zusammenhalt – Vor Ort. Vernetzt. Verbunden\" beantragen",
+        "onlineServiceLinks": [
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.108973736",
+            "levelOfConfidence": "30",
+            "replace": false,
+            "title": "Portal \"easy-Online\" - Elektronisches Formularsystem für Anträge, Angebote und Skizzen (für Antragstellung nach Aufforderung)",
+            "uri": "https://foerderportal.bund.de/easyonline",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          }
+        ],
+        "organisationIds": [],
+        "sdgInformation": [
+          {
+            "id": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1_2_0000000",
+            "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+            "version": "2",
+            "code": "0000000",
+            "key": {
+              "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+              "version": "2",
+              "code": "0000000"
+            },
+            "comments": {},
+            "texts": { "de": "nicht SDG-relevant", "en": "not SDG relevant" },
+            "values": [{ "key": "EU-code", "locale": "de" }]
+          }
+        ],
+        "sourcePortals": [
+          {
+            "title": "Gemeinwesenorientierte Integrationsprojekte Gewährung",
+            "uri": "https://fimportal.de/detail/L/99148114080000",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "bundesprogramm",
+          "projekt",
+          "begegnungsprojekte",
+          "sozial",
+          "BAMF",
+          "gewähr währung",
+          "zusammenhalt",
+          "Gemeinwesenorientierte Integrationsprojekte Gewährung",
+          "multiplikatorenschulungen",
+          "förderung",
+          "vernetzen",
+          "zuwendung",
+          "gemeinwesenorientierte",
+          "ort",
+          "verbunden",
+          "projektförderung",
+          "integrationsmaßnahme",
+          "integration",
+          "gesellschaftlich",
+          "antrag",
+          "integrationsprojekte",
+          "Förderung aus dem Bundesprogramm \"Gesellschaftlicher Zusammenhalt – Vor Ort. Vernetzt. Verbunden\" beantragen",
+          "beantragen"
+        ],
+        "synonyms": [
+          "Projektförderung",
+          "Integration",
+          "BAMF Integrationsprojekte",
+          "Begegnungsprojekte",
+          "Antrag auf Zuwendung zur Projektförderung",
+          "Multiplikatorenschulungen",
+          "Integrationsprojekte",
+          "soziale und gesellschaftliche Integration",
+          "BAMF Integration",
+          "Zuwendung",
+          "Integrationsmaßnahme",
+          "gemeinwesenorientierte Projekte"
+        ],
+        "teaser": "<p>Wenn Sie als Verband oder Verein die Integration von Zugewanderten im Zuge des Bundesprogramms \"Gesellschaftlicher Zusammenhalt – Vor Ort. Vernetzt. Verbunden\" fördern möchten, können Sie eine Zuwendung zur Projektförderung beim BAMF beantragen.</p>",
+        "timestamp": "2026-12-08T00:55:15.168701484Z",
+        "typing": [
+          {
+            "code": "1",
+            "name": "Regelungs- und Vollzugskompetenz auf Bundesebene",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      },
+      {
+        "addressees": ["Unternehmen"],
+        "ars": ["000000000000"],
+        "arsFederalstate": ["00"],
+        "availableLanguages": ["de"],
+        "description": "<p>Das Bundesministerium für Arbeit und Soziales (BMAS) fördert mithilfe des Europäischen Sozialfonds Plus (ESF Plus) Kommunen insbesondere bei der sozialen Integration von jungen Männern mit Migrationshintergrund und Nichterwerbstätige im Alter von 18 bis 35 Jahren sowie beim Zugang in den Arbeitsmarkt und zu einschlägigen Unterstützungs- und Sozialleistungen. Diese Zielgruppe stellt viele deutsche Kommunen mit einem hohen Migrantenanteil vor besondere Herausforderungen.</p>\n\n<p>Die Förderung erfolgt durch das ESF Plus-Bundesprogramm \"Win-Win\". Das Programm \"Win-Win\" fördert neue innovative Lösungskonzepte und Maßnahmen zur Verbesserung der Arbeitsmarktchancen von jungen Männern mit Migrationshintergrund. Dies geschieht durch die Bildung von neuen sozialen Beziehungen oder Kooperationen zwischen öffentlichen, zivilgesellschaftlichen und privaten Organisationen. Soziale Innovationen sollen zudem auf andere Kommunen oder in andere soziale Kontexte übertragen werden.</p>\n\n<p>Art und Umfang</p>\n\n<p>Sie erhalten die Förderung als eine der Organisationen in dem neuen Kooperationsverbund. Sie wird als Zuschuss in der Regel für 4 Jahre ausgezahlt. Die Höhe der Förderung beträgt bis zu 95 % der Gesamtausgaben der Vorhaben. Sie müssen sich selbst mit mindestens 5 % der Gesamtausgaben beteiligen.</p>\n\n<p>Die Bewilligung der Anträge erfolgt durch die Deutsche Rentenversicherung Knappschaft-Bahn-See (DRV KBS). Die DRV KBS hat dabei die Aufgaben,</p>\n\n<ul>\n\t<li>die Antragstellenden zu informieren und fördertechnisch zu beraten,</li>\n\t<li>Anträge zu prüfen,</li>\n\t<li>Zuwendungen zu bewilligen und auszuzahlen sowie</li>\n\t<li>Vorhaben zu prüfen.</li>\n</ul>\n\n<p>Sie haben keinen Anspruch auf eine Förderung.</p>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie sozial-innovative Lösungen und Maßnahmen für junge Männer mit Schwierigkeiten beim Zugang zu Bildung, Beschäftigung und Sozialleistungen im Alter von 18 bis 35 Jahren anbieten möchten, können Sie unter bestimmten Voraussetzungen eine Förderung beantragen.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p>Das Bundesministerium für Arbeit und Soziales (BMAS) fördert mithilfe des Europäischen Sozialfonds Plus (ESF Plus) Kommunen insbesondere bei der sozialen Integration von jungen Männern mit Migrationshintergrund und Nichterwerbstätige im Alter von 18 bis 35 Jahren sowie beim Zugang in den Arbeitsmarkt und zu einschlägigen Unterstützungs- und Sozialleistungen. Diese Zielgruppe stellt viele deutsche Kommunen mit einem hohen Migrantenanteil vor besondere Herausforderungen.</p>\n\n<p>Die Förderung erfolgt durch das ESF Plus-Bundesprogramm \"Win-Win\". Das Programm \"Win-Win\" fördert neue innovative Lösungskonzepte und Maßnahmen zur Verbesserung der Arbeitsmarktchancen von jungen Männern mit Migrationshintergrund. Dies geschieht durch die Bildung von neuen sozialen Beziehungen oder Kooperationen zwischen öffentlichen, zivilgesellschaftlichen und privaten Organisationen. Soziale Innovationen sollen zudem auf andere Kommunen oder in andere soziale Kontexte übertragen werden.</p>\n\n<p>Art und Umfang</p>\n\n<p>Sie erhalten die Förderung als eine der Organisationen in dem neuen Kooperationsverbund. Sie wird als Zuschuss in der Regel für 4 Jahre ausgezahlt. Die Höhe der Förderung beträgt bis zu 95 % der Gesamtausgaben der Vorhaben. Sie müssen sich selbst mit mindestens 5 % der Gesamtausgaben beteiligen.</p>\n\n<p>Die Bewilligung der Anträge erfolgt durch die Deutsche Rentenversicherung Knappschaft-Bahn-See (DRV KBS). Die DRV KBS hat dabei die Aufgaben,</p>\n\n<ul>\n\t<li>die Antragstellenden zu informieren und fördertechnisch zu beraten,</li>\n\t<li>Anträge zu prüfen,</li>\n\t<li>Zuwendungen zu bewilligen und auszuzahlen sowie</li>\n\t<li>Vorhaben zu prüfen.</li>\n</ul>\n\n<p>Sie haben keinen Anspruch auf eine Förderung.</p>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "<p>Sie können einen Antrag stellen</p>\n\n<ul>\n\t<li>als juristische Person des privaten und öffentlichen Rechts,</li>\n\t<li>als rechtsfähige Personengesellschaft, beispielsweise als\n\t<ul>\n\t\t<li>Kommune,</li>\n\t\t<li>Träger der freien Wohlfahrtspflege,</li>\n\t\t<li>sonstiger gemeinnütziger Träger,</li>\n\t\t<li>Forschungsinstitut,</li>\n\t\t<li>Verband oder</li>\n\t\t<li>Unternehmen.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p>Beachten Sie folgende Voraussetzungen:</p>\n\n<ul>\n\t<li>finanzielle Eigenbeteiligung von 5 Prozent der Gesamtausgaben eins Vorhabens.</li>\n\t<li>Bildung eines neuen Kooperationsverbunds bestehend aus öffentlichen, zivilgesellschaftlichen und privaten Organisationen.&#xa0;</li>\n</ul>\n\n<p>Natürliche Personen sind von der Förderung ausgeschlossen.</p>",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "<p>Für die Interessenbekundung ist ein Vorhabenkonzept, dass im Förderportal Z-EU-S zur Verfügung gestellt wird, mit Angaben zu folgenden Punkten einzureichen:</p>\n\n<ul>\n\t<li>Fachliche und administrative Qualifikation des Antragstellenden</li>\n\t<li>Soziale Problemlagen und Handlungsbedarf für die Zielgruppe</li>\n\t<li>Beteiligtenanalyse vor Ort und Bildung eines neuen Kooperationsverbunds</li>\n\t<li>Zielsetzung und sozial-innovativer Lösungsansatz des Vorhabens</li>\n\t<li>Einbindung und Verstetigung von Vorhaben in die kommunale Integrationsstrategie bzw. in kommunale Strukturen und Transfer von sozialen Innovationen</li>\n\t<li>Zielwerte des Vorhabens</li>\n\t<li>Beitrag zur Umsetzung der bereichsübergreifenden Grundsätze (ehemals Querschnittsziele)</li>\n\t<li>Arbeits- und Zeitplan</li>\n\t<li>Finanzierungsplan</li>\n</ul>\n\n<p>Im Falle einer Förderung müssen Sie unter anderem folgende Unterlagen einreichen:</p>\n\n<ul>\n\t<li>Kofinanzierungsbestätigung,</li>\n\t<li>Kooperationsvereinbarungen,</li>\n\t<li>Stellenbeschreibungen,</li>\n\t<li>Banknachweis.</li>\n</ul>",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "14",
+            "links": [],
+            "replace": false,
+            "text": "<p>Formulare vorhanden: Nein</p>\n\n<p>Schriftform erforderlich: Ja</p>\n\n<p>Formlose Antragsstellung möglich: Nein</p>\n\n<p>Persönliches Erscheinen nötig: Nein</p>",
+            "title": "Formulare",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "98",
+            "details": [
+              {
+                "@type": "_module",
+                "filled": true,
+                "placeholder": false,
+                "additionalInformation": [
+                  { "textKey": "Vorkasse", "textValue": "Nein" }
+                ],
+                "code": "98",
+                "links": [],
+                "replace": false,
+                "text": "Für die Interessenbekundung und Antragstellung fallen keine Kosten an.",
+                "title": "Gebühr: kostenfrei",
+                "xZufiCategory": "KOSTEN"
+              }
+            ],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "97",
+            "details": [
+              {
+                "@type": "_module",
+                "filled": true,
+                "placeholder": false,
+                "additionalInformation": [],
+                "code": "97",
+                "links": [],
+                "replace": false,
+                "text": "6 - 8 Wochen",
+                "title": "Antragsfrist",
+                "xZufiCategory": "FRIST"
+              }
+            ],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "16",
+            "links": [],
+            "replace": false,
+            "text": "<p>Die Schriftform können Sie durch die im Förderportal Z-EU-S zugelassene elektronische Form der qualifizierten elektronischen Signatur (QES) oder des elektronischen Identitätsnachweises (eID) ersetzen.</p>\n\n<p>Bitte nutzen Sie vorrangig die elektronische Form.&#xa0;</p>\n\n<p>Nur in Ausnahmefällen können Sie die Nachreichung der Unterschrift auf postalischem Wege beantragen.</p>\n\n<p>In solch einem Ausnahmefall müssen Sie die elektronisch erfassten und in Z-EU-S eingereichten Formulare nach der elektronischen Einreichung herunterladen. Anschließend müssen Sie die Formulare handschriftlich unterschreiben und postalisch einreichen. Achten Sie dabei auf die gültigen Fristen.</p>",
+            "title": "Hinweise (Besonderheiten)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen zum ESF und zum Auswahlverfahren auf der Internetseite des Europäischen Sozialfonds für Deutschland",
+                "uri": "https://www.esf.de"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen zum ESF auf der Internetseite des Bundesministeriums für Arbeit und Soziales (BMAS)",
+                "uri": "https://www.bmas.de/DE/Europa-und-die-Welt/Europaeische-Fonds/Europaeischer-Sozialfonds/europaeischer-sozialfonds.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen zum ESF Plus-Programm \"Win-Win\" auf der Internetseite des Europäischen Sozialfonds für Deutschland",
+                "uri": "https://www.esf.de/portal/DE/ESF-Plus-2021-2027/Foerderprogramme/bmbf/integration_durch_bildung.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Artikel 4 Absatz 1 Buchstabe h) Verordnung (EU) Nummer 2021/1057",
+                "uri": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32021R1057"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Verordnung (EU) Nummer 2021/1060",
+                "uri": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32021R1060"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 23 Bundeshaushaltsordnung (BHO)",
+                "uri": "https://www.gesetze-im-internet.de/bho/__23.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 44 Bundeshaushaltsordnung (BHO) Absatz 1",
+                "uri": "https://www.gesetze-im-internet.de/bho/__44.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "in Verbindung mit Allgemeine Verwaltungsvorschriften (VV) Nummer 4 zu § 44 Bundeshaushaltsordnung (BHO)",
+                "uri": "https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_14032001_DokNr20110981762.htm"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "<p>Fachreferat EF 2 \"ESF-Programmumsetzung, EHAP Verwaltungs-behörde, Digitale Transformation\" im Bundesministerium für Arbeit und Soziales (BMAS)</p>",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "ESF Plus-Bundesprogramm \"Win-Win - Passgenaue Integration insbesondere von Migranten in klein- und mittelständische (Migranten-, Sozial) Unternehmen\" Bewilligung",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Förderung aus dem ESF Plus-Programm „Win-Win - Durch Kooperation zur Integration“ beantragen",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "11",
+            "links": [],
+            "replace": false,
+            "text": "<p>Das Förderverfahren für das ESF Plus-Programm \"Win-Win\" ist zweistufig. Im 1. Schritt reichen Sie eine Interessenbekundung ein. Im 2. Schritt werden die ausgewählten Projektträger zur Antragstellung aufgefordert.</p>\n\n<p>Zu Schritt 1:</p>\n\n<ul>\n\t<li>Interessenbekundungen reichen Sie über den Online-Dienst Förderportal Z-EU-S elektronisch ein. Beachten Sie die gesondert bekanntgegebenen Fristen.</li>\n\t<li>Ein unabhängiges Gutachterinstitut bewertet die eingereichten Interessenbekundungen. Die Auswahl erfolgt anhand definierter Auswahlkriterien und Gewichtungen. Dazu zählen\n\t<ul>\n\t\t<li>Aspekte der Eignung und Finanzierung,</li>\n\t\t<li>Bildung und Kooperation eines neuen Kooperationsverbunds,</li>\n\t\t<li>Qualität des Projektkonzepts,</li>\n\t\t<li>Qualität des Arbeits- und Zeitplans,</li>\n\t\t<li>Verstetigung und Transfer von sozialen Innovationen und die</li>\n\t\t<li>Wirtschaftlichkeit des Vorhabens. &#xa0;</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p>Zu Schritt 2:</p>\n\n<ul>\n\t<li>Wenn Ihr Projekt in der 1. Stufe positiv bewertetet wird, dann werden Sie aufgefordert, einen formellen, schriftlichen Förderantrag über Förderportal Z-EU-S zu stellen.</li>\n</ul>\n\n<p>Wenn Ihr Vorhaben bewilligt wird, gelten die für Zuwendungen üblichen Regelungen, ergänzt um spezielle Regelungen zur Förderung des Bundes aus Mitteln des Europäischen Sozialfonds 2021-2027.</p>",
+            "title": "Verfahrensablauf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "25",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Gegen Entscheidungen im Rahmen des Bewilligungsprozesses (Zuwendungsbescheid, Schlussbescheid) können Sie über das Förderportal<br>\n\tZ-EU-S Widerspruch einreichen.</li>\n\t<li>Gegen Entscheidungen im Rahmen des Interessensbekundungsverfahrens – sofern diese von einer obersten Bundesbehörde erlassen wurden – ist auch ein direktes Klageverfahren zulässig</li>\n</ul>",
+            "title": "Rechtsbehelf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "95",
+            "details": [
+              {
+                "@type": "_module",
+                "filled": true,
+                "placeholder": false,
+                "additionalInformation": [],
+                "code": "95",
+                "links": [],
+                "replace": false,
+                "text": "9 - 12 Monate",
+                "title": "Die Bearbeitungsdauer ist abhängig von der Anzahl der eingereichten Interessenbekundungen und der ausgewählten Vorhaben. Sie kann bis zu 12 Monate (nach Vorliegen der vollständigen Antragsunterlagen) betragen.",
+                "xZufiCategory": "BEARBEITUNGSDAUER"
+              }
+            ],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "",
+            "title": "Bearbeitungsdauer",
+            "xZufiCategory": "BEARBEITUNGSDAUER"
+          }
+        ],
+        "externalLastUpdate": "2025-02-26T12:18:05.837Z",
+        "id": "B100019.LB.103963657",
+        "languageCode": "de",
+        "languageComplete": {},
+        "lastUpdate": "2026-12-08T00:56:03.594732700Z",
+        "leikakeys": ["99400053017000"],
+        "name": "Förderung aus dem ESF Plus-Programm „Win-Win - Durch Kooperation zur Integration“ beantragen",
+        "onlineServiceLinks": [
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.104096507",
+            "levelOfConfidence": "30",
+            "replace": false,
+            "title": "Förderportal Z-EU-S",
+            "uri": "https://www.foerderportal-zeus.de/",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          }
+        ],
+        "organisationIds": [],
+        "sdgInformation": [
+          {
+            "id": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1_2_0000000",
+            "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+            "version": "2",
+            "code": "0000000",
+            "key": {
+              "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+              "version": "2",
+              "code": "0000000"
+            },
+            "comments": {},
+            "texts": { "de": "nicht SDG-relevant", "en": "not SDG relevant" },
+            "values": [{ "key": "EU-code", "locale": "de" }]
+          }
+        ],
+        "sourcePortals": [
+          {
+            "title": "ESF Plus-Bundesprogramm \"Win-Win - Passgenaue Integration insbesondere von Migranten in klein- und mittelständische (Migranten-, Sozial) Unternehmen\" Bewilligung",
+            "uri": "https://fimportal.de/detail/L/99400053017000",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "Förderung aus dem ESF Plus-Programm „Win-Win - Durch Kooperation zur Integration“ beantragen",
+          "europäisch",
+          "insbesondere",
+          "förderrichtlinie",
+          "förderung",
+          "kooperation",
+          "bewilligung",
+          "bild",
+          "ESF Plus-Bundesprogramm \"Win-Win - Passgenaue Integration insbesondere von Migranten in klein- und mittelständische (Migranten-, Sozial) Unternehmen\" Bewilligung",
+          "migrationshintergrund",
+          "langzeitarbeitslosen",
+          "ESF",
+          "migranten",
+          "inklusion",
+          "passgenaue",
+          "innovation",
+          "Plus-Programm",
+          "sozial",
+          "migranten-",
+          "Win-Win",
+          "unternehmen",
+          "kooperationsverbünden",
+          "nichterwerbstätigen",
+          "klein-",
+          "person",
+          "mittelständisch",
+          "integration",
+          "Plus-Bundesprogramm",
+          "sozialfonds",
+          "programm",
+          "beantragen"
+        ],
+        "synonyms": [
+          "Integration von Nichterwerbstätigen",
+          "Personen mit Migrationshintergrund",
+          "Soziale Integration und Inklusion",
+          "ESF Programm Win-Win",
+          "soziale Innovationen",
+          "Förderrichtlinie Win-Win",
+          "ESF",
+          "Europäischer Sozialfonds",
+          "Bildung von Kooperationsverbünden",
+          "Integration von Langzeitarbeitslosen"
+        ],
+        "teaser": "<p>Wenn Sie sozial-innovative Lösungen und Maßnahmen für junge Männer mit Schwierigkeiten beim Zugang zu Bildung, Beschäftigung und Sozialleistungen im Alter von 18 bis 35 Jahren anbieten möchten, können Sie unter bestimmten Voraussetzungen eine Förderung beantragen.</p>",
+        "timestamp": "2026-12-08T00:56:03.594732700Z",
+        "typing": [
+          {
+            "code": "1",
+            "name": "Regelungs- und Vollzugskompetenz auf Bundesebene",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      },
+      {
+        "addressees": ["Bürger", "Unternehmen"],
+        "ars": ["000000000000"],
+        "arsFederalstate": ["00"],
+        "availableLanguages": ["de", "en"],
+        "description": "<p>Geförderte Modellprojekte werden in der Regel wissenschaftlich begleitet und ausgewertet. Die gesammelten Erkenntnisse liefern Auskunft, ob die in den Modellprojekten erprobten Methoden und Konzepte ihre Ziele erreichen und inwieweit diese ihre Wirkung für die Integrationsarbeit entfalten. Die&#xa0;Modellprojekte werden in der Regel für eine Laufzeit von 3 Jahren als Anschubfinanzierung gefördert.</p>\n\n<p>Es werden nur Projekte gefördert,</p>\n\n<ul>\n\t<li>die in den Zuständigkeitsbereich des Bundes fallen und</li>\n\t<li>die nicht bereits andere Förderungen erhalten.</li>\n</ul>\n\n<p>Nicht förderfähig sind folgende Maßnahmen:</p>\n\n<ul>\n\t<li>Maßnahmen, die zum Zuständigkeitsbereich der Länder oder Kommunen gehören, beispielsweise Kindergärten, Kindertagesstätten und Schulen betreffen,</li>\n\t<li>Maßnahmen, die die berufliche Integration betreffen,</li>\n\t<li>Maßnahmen zur Sprachförderung,</li>\n\t<li>Maßnahmen zur individuellen Integrationsplanung, beispielsweise Beratung und Betreuung nach Methode des Case-Managements, wie von der Migrationsberatung durchgeführt,</li>\n\t<li>sozialpädagogische Begleitung,</li>\n\t<li>wissenschaftliche Forschungsprojekte,</li>\n\t<li>Maßnahmen im Ausland,</li>\n\t<li>Maßnahmen, die hauptsächlich sportliche Betätigung zum Ziel haben,</li>\n\t<li>Maßnahmen aus dem Bereich der Gesundheitsvorsorge,</li>\n\t<li>Baumaßnahmen;</li>\n</ul>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie ein Modellprojekt im Bereich Integration durchführen möchten, können Sie beim Bundesamt für Migration und Flüchtlinge (BAMF) eine Zuwendung zur Projektförderung beantragen.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p>Geförderte Modellprojekte werden in der Regel wissenschaftlich begleitet und ausgewertet. Die gesammelten Erkenntnisse liefern Auskunft, ob die in den Modellprojekten erprobten Methoden und Konzepte ihre Ziele erreichen und inwieweit diese ihre Wirkung für die Integrationsarbeit entfalten. Die&#xa0;Modellprojekte werden in der Regel für eine Laufzeit von 3 Jahren als Anschubfinanzierung gefördert.</p>\n\n<p>Es werden nur Projekte gefördert,</p>\n\n<ul>\n\t<li>die in den Zuständigkeitsbereich des Bundes fallen und</li>\n\t<li>die nicht bereits andere Förderungen erhalten.</li>\n</ul>\n\n<p>Nicht förderfähig sind folgende Maßnahmen:</p>\n\n<ul>\n\t<li>Maßnahmen, die zum Zuständigkeitsbereich der Länder oder Kommunen gehören, beispielsweise Kindergärten, Kindertagesstätten und Schulen betreffen,</li>\n\t<li>Maßnahmen, die die berufliche Integration betreffen,</li>\n\t<li>Maßnahmen zur Sprachförderung,</li>\n\t<li>Maßnahmen zur individuellen Integrationsplanung, beispielsweise Beratung und Betreuung nach Methode des Case-Managements, wie von der Migrationsberatung durchgeführt,</li>\n\t<li>sozialpädagogische Begleitung,</li>\n\t<li>wissenschaftliche Forschungsprojekte,</li>\n\t<li>Maßnahmen im Ausland,</li>\n\t<li>Maßnahmen, die hauptsächlich sportliche Betätigung zum Ziel haben,</li>\n\t<li>Maßnahmen aus dem Bereich der Gesundheitsvorsorge,</li>\n\t<li>Baumaßnahmen;</li>\n</ul>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Sie sind eine juristische Person, zum Beispiel ein Verein oder eine gemeinnützige Organisation.</li>\n\t<li>Sie können einen Vereins- oder Handelsregisterauszug nachweisen.&#xa0;</li>\n\t<li>Sie haben eine ordnungsgemäße Geschäftsführung, die Sie zum Beispiel durch Eigenerklärungen und Bestätigungen des Finanzamts nachweisen können.</li>\n\t<li>Dem BAMF müssen ausreichend Haushaltsmittel für eine Förderung zur Verfügung stehen.</li>\n</ul>",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "<p>Für Interessenbekundungen:</p>\n\n<ul>\n\t<li>Projektskizze</li>\n\t<li>Finanzierungsplan</li>\n</ul>\n\n<p>Für formelle Anträge nach Förderentscheidung:</p>\n\n<ul>\n\t<li>Projektskizze</li>\n\t<li>Finanzierungsplan</li>\n\t<li>rechtskräftiger Antrag gemäß jeweiliger Ausschreibung</li>\n\t<li>Finanzierungsplan</li>\n\t<li>Unbedenklichkeitsbescheinigung in Steuersachen</li>\n\t<li>Freistellungsbescheid, wenn zutreffend</li>\n\t<li>Erklärung über das Nichtvorliegen einer Insolvenz</li>\n\t<li>Erklärung über das Nichtvorliegen eines staatsanwaltschaftlichen Ermittlungsverfahrens</li>\n\t<li>Erklärung über die ordnungsgemäße Abführung von Sozialabgaben und Steuern</li>\n\t<li>Auszug aus dem Vereins oder Handelsregister</li>\n\t<li>Satzung des Vereins oder der (g)GmbH, beziehungsweise Geschäftsordnung</li>\n</ul>",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "98",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Es fallen keine Kosten an.</p>",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "97",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Es gibt keine Frist.</p>",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "16",
+            "links": [],
+            "replace": false,
+            "text": "<p>Es gibt 2025 voraussichtlich keine Ausschreibung.</p>",
+            "title": "Hinweise (Besonderheiten)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen auf der Internetseite des Bundesamts für Migration und Flüchtlinge (BAMF)",
+                "uri": "https://www.bamf.de/DE/Themen/Integration/TraegerLehrFachkraefte/TraegerProjektfoerderung/Modellprojekte/modellprojekte-node.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§§ 7, 23, 44 der Bundeshaushaltsordnung (BHO)",
+                "uri": "https://www.gesetze-im-internet.de/bho/"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Allgemeine Verwaltungsvorschriften zur Bundeshaushaltsordnung (VV-BHO)",
+                "uri": "https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_14032001_DokNr20110981762.htm"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "<p>Bundesamt für Migration und Flüchtlinge (BAMF)</p>",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "Integrationsförderprojekte: Modellprojekte Gewährung",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Modellprojekte im Bereich Integration beantragen",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "11",
+            "links": [],
+            "replace": false,
+            "text": "<p>Ihren Antrag auf Zuwendung zur Umsetzung von Modellprojekten können Sie elektronisch über das Portal \"easy-Online\" beim Bundesamt für Migration und Flüchtlinge (BAMF) stellen.</p>\n\n<ul>\n\t<li>Erkundigen Sie sich auf der Internetseite des Bundesportals und auf der Internetseite des BAMF über die Voraussetzungen einer Förderung.</li>\n\t<li>Reichen Sie initiativ eine Interessenbekundung für die Durchführung Ihres Projekts ein.</li>\n\t<li>Bei positiver Entscheidung können Sie über das Portal \"easy-Online\" einen formellen Antrag für die Förderung stellen.</li>\n\t<li>Rufen Sie das Internetportal \"easy-Online\" auf. Dort werden Sie Schritt für Schritt durch den Prozess geführt.</li>\n\t<li>Füllen Sie den Antrag aus und schicken Sie ihn ab.</li>\n\t<li>Wenn Sie nicht über das D-Trust-Zertifikat verfügen, müssen Sie den Antrag zusätzlich zur elektronischen Abgabe\n\t<ul>\n\t\t<li>ausdrucken,</li>\n\t\t<li>unterschreiben und</li>\n\t\t<li>zusammen mit den weiteren Antragsunterlagen an das BAMF senden.</li>\n\t</ul>\n\t</li>\n\t<li>Nach Eingang des Antrags beim BAMF erhalten Sie eine Eingangsbestätigung.</li>\n\t<li>Die zuständige Sachbearbeitung im Bundesamt setzt sich nach Sichtung Ihres Antrags mit Ihnen in Verbindung, um eventuelle Rückfragen zu klären.</li>\n</ul>\n\n<p>Sie erhalten eine Entscheidung über Ihren Antrag.</p>",
+            "title": "Verfahrensablauf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "95",
+            "details": [
+              {
+                "@type": "_module",
+                "filled": true,
+                "placeholder": false,
+                "additionalInformation": [],
+                "code": "95",
+                "links": [],
+                "replace": false,
+                "text": "1 - 2 Monate",
+                "title": "",
+                "xZufiCategory": "BEARBEITUNGSDAUER"
+              }
+            ],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "",
+            "title": "Bearbeitungsdauer",
+            "xZufiCategory": "BEARBEITUNGSDAUER"
+          }
+        ],
+        "externalLastUpdate": "2025-09-09T00:46:34.196Z",
+        "id": "B100019.LB.104107127",
+        "languageCode": "de",
+        "languageComplete": { "en": false },
+        "lastUpdate": "2026-12-08T00:56:12.070271071Z",
+        "leikakeys": ["99400107080000"],
+        "name": "Modellprojekte im Bereich Integration beantragen",
+        "onlineServiceLinks": [
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.108973736",
+            "levelOfConfidence": "30",
+            "replace": false,
+            "title": "Portal \"easy-Online\" - Elektronisches Formularsystem für Anträge, Angebote und Skizzen (für Antragstellung nach Aufforderung)",
+            "uri": "https://foerderportal.bund.de/easyonline",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          }
+        ],
+        "organisationIds": [],
+        "sdgInformation": [
+          {
+            "id": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1_2_0000000",
+            "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+            "version": "2",
+            "code": "0000000",
+            "key": {
+              "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+              "version": "2",
+              "code": "0000000"
+            },
+            "comments": {},
+            "texts": { "de": "nicht SDG-relevant", "en": "not SDG relevant" },
+            "values": [{ "key": "EU-code", "locale": "de" }]
+          }
+        ],
+        "sourcePortals": [
+          {
+            "title": "Integrationsförderprojekte: Modellprojekte Gewährung",
+            "uri": "https://fimportal.de/detail/L/99400107080000",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "sozial",
+          "modellprojekte",
+          "BAMF",
+          "innovativ",
+          "gewähr währung",
+          "Modellprojekte im Bereich Integration beantragen",
+          "integrationsarbeit",
+          "bereich",
+          "zuwendung",
+          "ansätze",
+          "projektförderung",
+          "integrationsmaßnahme",
+          "integration",
+          "weiterentwicklung",
+          "gesellschaftlich",
+          "integrationsförderprojekte",
+          "integrationsprojekte",
+          "Integrationsförderprojekte: Modellprojekte Gewährung",
+          "beantragen"
+        ],
+        "synonyms": [
+          "Projektförderung",
+          "innovative Ansätze",
+          "Integration",
+          "BAMF Integrationsprojekte",
+          "Weiterentwicklung der Integrationsarbeit",
+          "Integrationsprojekte",
+          "soziale und gesellschaftliche Integration",
+          "BAMF Integration",
+          "Zuwendung",
+          "Integrationsmaßnahme",
+          "Modellprojekte"
+        ],
+        "teaser": "<p>Wenn Sie ein Modellprojekt im Bereich Integration durchführen möchten, können Sie beim Bundesamt für Migration und Flüchtlinge (BAMF) eine Zuwendung zur Projektförderung beantragen.</p>",
+        "timestamp": "2026-12-08T00:56:12.070271071Z",
+        "typing": [
+          {
+            "code": "1",
+            "name": "Regelungs- und Vollzugskompetenz auf Bundesebene",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      },
+      {
+        "addressees": [],
+        "ars": ["070000000000"],
+        "arsFederalstate": ["07"],
+        "availableLanguages": ["de", "en"],
+        "description": "<p>Die Jugendmigrationsdienste haben als Angebot der Jugendsozialarbeit in erster Linie die Aufgabe, junge Menschen mit Migrationshintergrund bei dem &#xa0;Übergang in die Schule, die Ausbildung oder den Beruf &#xa0;zu beraten und zu begleiten. Alle Mitarbeiter und Mitarbeiterinnen des Dienstes sind entsprechend geschult und orientieren sich am Integrationsförderplan. Sie gehen auf die individuellen Bedürfnisse eines jeden Anfragenden bzw. einer jeden Anfragenden ein und unterstützen sie hinsichtlich ihrer beruflichen und schulischen Zukunft sowie in ihrer sozialen Integration.</p>\n\n<p>Ratsuchende sollten sich direkt an die JMD-Beratungsstellen wenden. Weitere Informationen dazu finden Sie hier:</p>\n\n<p>Über den JMD:&#xa0;<a href=\"https://urldefense.com/v3/__https://www.jugendmigrationsdienste.de/ueber-jmd/ueber-uns__;!!OrxsNty6D4my!8fmsAjVdcS4-EcQMG530Pmw6GXiUuZ3-Zw15B-2j2WgPAcS36bOEaisRhi7aKAZADrbV1gJwe4TmPtibirPPGQ$\">https://www.jugendmigrationsdienste.de/ueber-jmd/ueber-uns</a>&#xa0;&#xa0;</p>\n\n<p>JMD-Beratungsstellen finden:&#xa0;<a href=\"https://urldefense.com/v3/__https://www.jugendmigrationsdienste.de/ueber-jmd/jmd-finden__;!!OrxsNty6D4my!8fmsAjVdcS4-EcQMG530Pmw6GXiUuZ3-Zw15B-2j2WgPAcS36bOEaisRhi7aKAZADrbV1gJwe4TmPti4AUxc5g$\">https://www.jugendmigrationsdienste.de/ueber-jmd/jmd-finden</a></p>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Sie sind nach Deutschland migriert und zwischen 12 und 27 Jahre alt? Sie benötigen Unterstützung bei Ihrer beruflichen, schulischen oder sozialen Eingliederung? Dann hilft Ihnen das Servicebüro für Jugendmigrationsdienste bei Ihren individuellen Fragen weiter.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Kontaktstellen Jugendmigrationsdienste RLP",
+                "uri": "https://urldefense.com/v3/__https:/www.jugendmigrationsdienste.de/meinen-jmd-vor-ort-finden*state=7&district=0&group=0&constituency=0&showfilter=1&rc=0&mhc=0__;Iw!!OrxsNty6D4my!8fmsAjVdcS4-EcQMG530Pmw6GXiUuZ3-Zw15B-2j2WgPAcS36bOEaisRhi7aKAZADrbV1gJwe4TmPthMN3fzaQ$"
+              }
+            ],
+            "replace": false,
+            "text": "<p>Ratsuchende sollten sich direkt an die JMD-Beratungsstellen wenden. Weitere Informationen dazu finden Sie hier:</p>\n\n<p>Über den JMD:&#xa0;<a href=\"https://urldefense.com/v3/__https://www.jugendmigrationsdienste.de/ueber-jmd/ueber-uns__;!!OrxsNty6D4my!8fmsAjVdcS4-EcQMG530Pmw6GXiUuZ3-Zw15B-2j2WgPAcS36bOEaisRhi7aKAZADrbV1gJwe4TmPtibirPPGQ$\">https://www.jugendmigrationsdienste.de/ueber-jmd/ueber-uns</a>&#xa0;&#xa0;</p>\n\n<p>JMD-Beratungsstellen finden:&#xa0;<a href=\"https://urldefense.com/v3/__https://www.jugendmigrationsdienste.de/ueber-jmd/jmd-finden__;!!OrxsNty6D4my!8fmsAjVdcS4-EcQMG530Pmw6GXiUuZ3-Zw15B-2j2WgPAcS36bOEaisRhi7aKAZADrbV1gJwe4TmPti4AUxc5g$\">https://www.jugendmigrationsdienste.de/ueber-jmd/jmd-finde</a></p>",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p>Die Jugendmigrationsdienste haben als Angebot der Jugendsozialarbeit in erster Linie die Aufgabe, junge Menschen mit Migrationshintergrund bei dem &#xa0;Übergang in die Schule, die Ausbildung oder den Beruf &#xa0;zu beraten und zu begleiten. Alle Mitarbeiter und Mitarbeiterinnen des Dienstes sind entsprechend geschult und orientieren sich am Integrationsförderplan. Sie gehen auf die individuellen Bedürfnisse eines jeden Anfragenden bzw. einer jeden Anfragenden ein und unterstützen sie hinsichtlich ihrer beruflichen und schulischen Zukunft sowie in ihrer sozialen Integration.</p>\n\n<p>Ratsuchende sollten sich direkt an die JMD-Beratungsstellen wenden. Weitere Informationen dazu finden Sie hier:</p>\n\n<p>Über den JMD:&#xa0;<a href=\"https://urldefense.com/v3/__https://www.jugendmigrationsdienste.de/ueber-jmd/ueber-uns__;!!OrxsNty6D4my!8fmsAjVdcS4-EcQMG530Pmw6GXiUuZ3-Zw15B-2j2WgPAcS36bOEaisRhi7aKAZADrbV1gJwe4TmPtibirPPGQ$\">https://www.jugendmigrationsdienste.de/ueber-jmd/ueber-uns</a>&#xa0;&#xa0;</p>\n\n<p>JMD-Beratungsstellen finden:&#xa0;<a href=\"https://urldefense.com/v3/__https://www.jugendmigrationsdienste.de/ueber-jmd/jmd-finden__;!!OrxsNty6D4my!8fmsAjVdcS4-EcQMG530Pmw6GXiUuZ3-Zw15B-2j2WgPAcS36bOEaisRhi7aKAZADrbV1gJwe4TmPti4AUxc5g$\">https://www.jugendmigrationsdienste.de/ueber-jmd/jmd-finden</a></p>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "<p>Beraten werden Jugendliche und junge Erwachsene im Alter von 12 und 27 Jahren.</p>",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "<p>Es werden ggf. Unterlagen benötigt. Bitte erkundigen Sie sich bei Ihrer zuständigen Stelle.</p>",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "98",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "97",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "16",
+            "links": [],
+            "replace": false,
+            "text": "<p>Die Organisationen</p>\n\n<ul>\n\t<li>Arbeiterwohlfahrt (AWO),</li>\n\t<li>Bundesarbeitsgemeinschaft Evangelische Jugendsozialarbeit (BAG EJSA),</li>\n\t<li>&#xa0;Bundesarbeitsgemeinschaft Katholische Jugendsozialarbeit (BAG KJS),</li>\n\t<li>&#xa0;Internationaler Bund (IB),</li>\n\t<li>Deutsches Rotes Kreuz (DRK) und</li>\n\t<li>Der PARITÄTISCHE Gesamtverband</li>\n</ul>\n\n<p>und ihre jeweiligen Mitgliedsorganisationen beraten mit den Jugendmigrationsdiensten (JMD) zum Thema Integration junger Menschen mit Migrationshintergrund.</p>",
+            "title": "Hinweise (Besonderheiten)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Richtlinie über die Gewährung von Zuschüssen und Leistungen zur Förderung der Kinder- und Jugendhilfe durch den Kinder- und Jugendplan des Bundes (KJP)",
+                "uri": "https://urldefense.com/v3/__https:/www.bmfsfj.de/resource/blob/111964/2f7ae557daa0d2d8fe78f8a3f9569f21/richtlinien-kjp-2017-data.pdf__;!!OrxsNty6D4my!8fmsAjVdcS4-EcQMG530Pmw6GXiUuZ3-Zw15B-2j2WgPAcS36bOEaisRhi7aKAZADrbV1gJwe4TmPtj1KU9sNQ$"
+              }
+            ],
+            "replace": false,
+            "text": "<p>Der „Kinder- und Jugendplan des Bundes“ (KJP) ist die Rechtsgrundlage der Jugendmigrationsdienste. Weitere Informationen finden Sie unter folgendem Link:</p>",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "Sonderrufnummern Einrichtung zum Thema Jugendmigration",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Jugendmigration Kontaktstellen",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "BEMERKUNG",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Grundsätze des Jugendmigrationsdienstes (Fassung 2022)",
+                "uri": "https://www.jugendmigrationsdienste.de/fileadmin/media/ueberJMD/JMD_Grundsaetze_01_04_22.pdf"
+              }
+            ],
+            "replace": false,
+            "title": "Bemerkungen",
+            "xZufiCategory": "TEXT_MODUL_INDIVIDUELL"
+          }
+        ],
+        "externalLastUpdate": "2026-01-31T23:09:54.204Z",
+        "id": "L100039.LB.197898001",
+        "languageCode": "de",
+        "languageComplete": { "en": false },
+        "lastUpdate": "2026-12-08T19:08:23.152330781Z",
+        "leikakeys": ["99146001153019"],
+        "name": "Jugendmigration Kontaktstellen",
+        "onlineServiceLinks": [],
+        "organisationIds": [],
+        "sdgInformation": [],
+        "sourcePortals": [
+          {
+            "title": "Jugendmigration Kontaktstellen",
+            "uri": "https://bus.rlp.de/portaldeeplink?tsa_leistung_id=197898001&tsa_sprache=de_DE",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "sozialarbeit",
+          "bürgertelefon",
+          "Sonderrufnummern Einrichtung zum Thema Jugendmigration",
+          "hotline",
+          "ausländer",
+          "hilfetelefon",
+          "einbürgerung",
+          "beratungstelefon",
+          "einrichtung",
+          "thema",
+          "Jugendmigration Kontaktstellen",
+          "sonderrufnummern",
+          "einwanderung",
+          "kontaktstellen",
+          "jugendmigration"
+        ],
+        "synonyms": [
+          "Bürgertelefon",
+          "Einwanderung",
+          "Beratungstelefon",
+          "Sozialarbeit",
+          "Ausländer",
+          "Hilfetelefon",
+          "Hotline",
+          "Einbürgerung"
+        ],
+        "teaser": "<p>Sie sind nach Deutschland migriert und zwischen 12 und 27 Jahre alt? Sie benötigen Unterstützung bei Ihrer beruflichen, schulischen oder sozialen Eingliederung? Dann hilft Ihnen das Servicebüro für Jugendmigrationsdienste bei Ihren individuellen Fragen weiter.</p>",
+        "timestamp": "2026-12-08T19:08:23.152330781Z",
+        "typing": [
+          {
+            "code": "7",
+            "name": "Service- und Sonderrufnummern mit Informationsbedarf in der Bevölkerung",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      },
+      {
+        "addressees": [],
+        "ars": ["070000000000"],
+        "arsFederalstate": ["07"],
+        "availableLanguages": ["de", "en"],
+        "description": "<p>Der frühzeitige Spracherwerb ist die zentrale Voraussetzung für eine erfolgreiche Integration von zugewanderten Menschen. </p>\n\n<p>Das Kurssystem „Sprachziel: Deutsch“ berücksichtigt die individuellen Bildungsbedarfe und Lerngeschwindigkeiten von zugewanderten Menschen. Es ergänzt die Integrationskurse des Bundesamt für Migration und Integration (BAMF).</p>\n\n<p>Als Kursträger können Sie eine finanzielle Förderung für die Durchführung von Landessprachkursen „Sprachziel: Deutsch“ beantragen. Sie können die Kurse als privater oder öffentlicher Trägern durchführen, etwa als</p>\n\n<ul>\n\t<li>nach dem Weiterbildungsgesetz anerkannte Volkshochschule,</li>\n\t<li>nach dem Weiterbildungsgesetz anerkannte Landesorganisation der Weiterbildung in freier Trägerschaft oder eine dieser angehörenden Einrichtung,</li>\n\t<li>andere Einrichtungen der Weiterbildung gemäß oder</li>\n\t<li>sonstiger Träger, der Sprachkurse für Erwachsene anbietet.</li>\n</ul>\n\n<p>Sie erhalten die Förderung als nicht rückzahlbaren Zuschuss zur Projektförderung im Wege einer Fehlbedarfsfinanzierung der zuwendungsfähigen Ausgaben.</p>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Sie möchten in Rheinland-Pfalz einen Landessprachkurs „Sprachziel: Deutsch“ anbieten? Wie und unter welchen Voraussetzungen Sie eine finanzielle Förderung beantragen können, erfahren Sie hier.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenden Sie sich an die Aufsichts- und Dienstleistungsdirektion (ADD) - Referat 24.</p>",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p>Der frühzeitige Spracherwerb ist die zentrale Voraussetzung für eine erfolgreiche Integration von zugewanderten Menschen. </p>\n\n<p>Das Kurssystem „Sprachziel: Deutsch“ berücksichtigt die individuellen Bildungsbedarfe und Lerngeschwindigkeiten von zugewanderten Menschen. Es ergänzt die Integrationskurse des Bundesamt für Migration und Integration (BAMF).</p>\n\n<p>Als Kursträger können Sie eine finanzielle Förderung für die Durchführung von Landessprachkursen „Sprachziel: Deutsch“ beantragen. Sie können die Kurse als privater oder öffentlicher Trägern durchführen, etwa als</p>\n\n<ul>\n\t<li>nach dem Weiterbildungsgesetz anerkannte Volkshochschule,</li>\n\t<li>nach dem Weiterbildungsgesetz anerkannte Landesorganisation der Weiterbildung in freier Trägerschaft oder eine dieser angehörenden Einrichtung,</li>\n\t<li>andere Einrichtungen der Weiterbildung gemäß oder</li>\n\t<li>sonstiger Träger, der Sprachkurse für Erwachsene anbietet.</li>\n</ul>\n\n<p>Sie erhalten die Förderung als nicht rückzahlbaren Zuschuss zur Projektförderung im Wege einer Fehlbedarfsfinanzierung der zuwendungsfähigen Ausgaben.</p>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Nachweis eines sozialversicherungspflichten Arbeitsverhältnisses bei Antragstellung (Pflichtangabe, wenn gegeben)</li>\n\t<li>Formular: Eigenerklärung des Antragstellers (Pflichtangabe)</li>\n\t<li>Formular: Anwesenheitsliste (Muster)</li>\n\t<li>Formular: Dokumentationsblatt „Anlage zum Sachbericht des Verwendungsnachweises“</li>\n\t<li>Gegebenenfalls weitere erforderliche Dokumente erfahren Sie von der Bewilligungsbehörde.</li>\n</ul>",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "98",
+            "details": [
+              {
+                "@type": "_module",
+                "filled": true,
+                "placeholder": false,
+                "additionalInformation": [
+                  { "textKey": "Vorkasse", "textValue": "Nein" }
+                ],
+                "code": "98",
+                "links": [],
+                "replace": false,
+                "text": "Es fallen keine Gebühren an.",
+                "title": "Gebühr: kostenfrei",
+                "xZufiCategory": "KOSTEN"
+              }
+            ],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "97",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Beantragen Sie die Förderung ab 01.11. des laufenden Jahres bis zum 15.01. des Folgejahres, in dem der Kurs durchgeführt werden soll.</p>\n\n<p>Sie können die Förderung auch im laufenden Jahr beantragen, wenn in der betroffenen Region bisher kein Sprachkurs bewilligt wurde oder ein unvorhersehbarer zusätzlicher Bedarf entstanden ist.</p>\n\n<p>Starten Sie Ihren Landessprachkurs „Sprachziel: Deutsch“ am 01. März eines Jahres. Die Landessprachkurse sollen in der Regel bis zum 31.12. desselben Jahres beendet sein.</p>\n\n<p>Teilen Sie Änderungen rechtzeitig der ADD mit.</p>",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "16",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie bei der Antragsstellung falsche oder teilweise falsche Angaben machen, kann Ihr Antrag ausgeschlossen werden.</p>\n\n<p>Wenn Sie Änderungen nicht oder nicht rechtzeitig mitteilen, müssen Sie bereits ausgezahlte Gelder gegebenenfalls zurückzahlen.</p>",
+            "title": "Hinweise (Besonderheiten)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Sprachbildung - Ministerium des Innern und für Sport des Landes Rheinland-Pfalz",
+                "uri": "https://mdi.rlp.de/themen/integration/sprachbildung"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Landeskurse: \"Sprachziel Deutsch\" . Aufsichts- und Dienstleistungsdirektion",
+                "uri": "https://add.rlp.de/themen/foerderprogramm/foerderungen-im-sozialen-bereich/integrations-und-migrationsfoerderung/landeskurse-sprachziel-deutsch"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Landeshaushaltsordnung Rheinhland-Pfalz (LHO RLP)",
+                "uri": "https://www.landesrecht.rlp.de/bsrp/document/jlr-NNLRP00005CA6NN00000000003"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Förderkriterien der Landeskurse „Sprachziel: Deutsch“",
+                "uri": "https://add.rlp.de/fileadmin/add/Abteilung_2/Referat_24/Sprachziel_Deutsch/Foerderkriterien_2026.pdf"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Konzept „Sprachziel: Deutsch, Sprechen – Lernen – Ankommen“",
+                "uri": "https://add.rlp.de/fileadmin/add/Abteilung_2/Referat_24/Sprachziel_Deutsch/Konzept_2026_Landeskurse__Sprachziel__Deutsch__Stand_04_2026.pdf"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "Förderung für Deutschkurse für Erwachsene mit Migrationshintergrund Bewilligung",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Förderung für Deutschkurse für Erwachsene mit Migrationshintergrund für Anbieter beantragen",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "11",
+            "links": [],
+            "replace": false,
+            "text": "<p>Sie können die Förderung für die Durchführung eines Landessprachkurses „Sprachziel: Deutsch“ schriftlich oder online beantragen.</p>\n\n<p>Wenn Sie die Zuwendung schriftlich beantragen möchten:</p>\n\n<ul>\n\t<li>Sie füllen das Formular „Antrag 2027 auf Förderung eines Landessprachkurses „Sprachziel: Deutsch“ für Erwachsene mit Migrationshintergrund“ aus.</li>\n\t<li>Sie reichen das ausgefüllte Formular bei der Aufsichts und Dienstleistungsdirektion (ADD) – Referat 24 ein</li>\n\t<li>Die ADD prüft Ihren Antrag. Bei Bedarf fordert sie weitere Unterlagen oder Auskünfte von Ihnen an.</li>\n\t<li>Die ADD entscheidet über Ihren Antrag.</li>\n\t<li>Sie erhalten einen vorläufigen Zwischenbescheid. </li>\n\t<li>Sie teilen den Beginn und das Ende des Landessprachkurses mit dem Vordruck „Beginnmitteilung“ der ADD mit. Wenn Ihr Kurs nicht bis zum 30.11. des laufenden Jahres endet, teilen Sie der ADD eine vorläufige Prognose über den Vordruck „Prognose“ mit.</li>\n\t<li>Sie erhalten einen Teil der Zuwendung. Dieser Teil entspricht in der Regel 50% der bewilligten Zuwendung.</li>\n\t<li>Sie reichen bei der ADD einen Verwendungsnachweis ein.</li>\n\t<li>Sie reichen den OnlineFragebogen bei der evaluierenden Stelle ein.</li>\n\t<li>Die ADD prüft den Verwendungsnachweis. Falls erforderlich korrigiert sie die bewilligte Zuwendungshöhe.</li>\n\t<li>Sie erhalten gegebenenfalls die noch ausstehende Zuwendung.</li>\n\t<li>Gegebenenfalls müssen Sie zu viel erhaltene Zuwendung zuzüglich Zinsen zurückzahlen.</li>\n</ul>\n\n<p>Wenn Sie die Zuwendung online beantragen möchten:</p>\n\n<ul>\n\t<li>Sie gehen auf das OnlinePortal des LDI. </li>\n\t<li>Sie füllen das OnlineAntragsformular aus und reichen es ein.</li>\n\t<li>Die weiteren Verfahrensschritte entsprechen dem schriftlichen Verfahren.</li>\n</ul>",
+            "title": "Verfahrensablauf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "25",
+            "links": [],
+            "replace": false,
+            "text": "<p>Widerspruch</p>",
+            "title": "Rechtsbehelf",
+            "xZufiCategory": "TEXT_MODUL"
+          }
+        ],
+        "externalLastUpdate": "2026-11-30T19:32:55.290Z",
+        "id": "L100039.LB.367163986",
+        "languageCode": "de",
+        "languageComplete": { "en": false },
+        "lastUpdate": "2026-12-08T01:07:11.803408652Z",
+        "leikakeys": ["99400356017000"],
+        "name": "Förderung für Deutschkurse für Erwachsene mit Migrationshintergrund für Anbieter beantragen",
+        "onlineServiceLinks": [],
+        "organisationIds": [],
+        "sdgInformation": [],
+        "sourcePortals": [
+          {
+            "title": "Förderung für Deutschkurse für Erwachsene mit Migrationshintergrund für Anbieter beantragen",
+            "uri": "https://bus.rlp.de/portaldeeplink?tsa_leistung_id=367163986&tsa_sprache=de_DE",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "anbieter",
+          "migrationshintergrund",
+          "erwachsen",
+          "Förderung für Deutschkurse für Erwachsene mit Migrationshintergrund Bewilligung",
+          "deutschkurse",
+          "förderung",
+          "Förderung für Deutschkurse für Erwachsene mit Migrationshintergrund für Anbieter beantragen",
+          "bewilligung",
+          "beantragen"
+        ],
+        "synonyms": [],
+        "teaser": "<p>Sie möchten in Rheinland-Pfalz einen Landessprachkurs „Sprachziel: Deutsch“ anbieten? Wie und unter welchen Voraussetzungen Sie eine finanzielle Förderung beantragen können, erfahren Sie hier.</p>",
+        "timestamp": "2026-12-08T01:07:11.803408652Z",
+        "typing": [
+          {
+            "code": "4",
+            "name": "Regelungskompetenz auf Landesebene",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      }
+    ],
+    "empty": false,
+    "first": true,
+    "last": true,
+    "numberOfElements": 8,
+    "pageable": {
+      "unpaged": false,
+      "pageNumber": 0,
+      "paged": true,
+      "pageSize": 100,
+      "offset": 0,
+      "sort": { "sorted": false, "unsorted": true, "empty": true }
+    },
+    "totalElements": 8,
+    "totalPages": 1
+  }
+}

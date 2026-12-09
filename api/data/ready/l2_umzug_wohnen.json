@@ -1,0 +1,60 @@
+[
+  {
+    "id": "category.meldung-wohnsitz",
+    "name": "Meldung & Wohnsitz",
+    "description": "Eine Person muss ihren Wohnsitz anmelden, abmelden oder ändern, benötigt eine Meldebescheinigung oder hat Fragen zu melderechtlichen Angelegenheiten.",
+    "intentExamples": [
+      "Ich bin gerade umgezogen und muss mich anmelden.",
+      "Wie melde ich meinen neuen Wohnsitz an?",
+      "Ich möchte meinen Wohnsitz abmelden.",
+      "Ich muss meine Adresse ändern.",
+      "Ich brauche eine Meldebescheinigung.",
+      "Wie melde ich eine Zweitwohnung an oder ab?",
+      "Welche Behörde muss ich nach meinem Umzug informieren?"
+    ],
+    "parentId": "situation.umzug-wohnen"
+  },
+  {
+    "id": "category.wohngeld",
+    "name": "Wohngeld",
+    "description": "Eine Person benötigt Orientierung zu Wohngeld, etwa bei der erstmaligen Beantragung, einem neuen Antrag, der Weiterleistung, einer Erhöhung oder bei Änderungen ihrer persönlichen oder finanziellen Situation.",
+    "intentExamples": [
+      "Ich möchte Wohngeld beantragen.",
+      "Wie kann ich Wohngeld bekommen?",
+      "Ich möchte meinen Wohngeldantrag verlängern.",
+      "Mein Einkommen oder meine Miete hat sich geändert.",
+      "Ich möchte eine Erhöhung meines Wohngeldes beantragen.",
+      "Was muss ich tun, damit mein Wohngeld weitergezahlt wird?"
+    ],
+    "parentId": "situation.umzug-wohnen"
+  },
+  {
+    "id": "category.rundfunkbeitrag",
+    "name": "Rundfunkbeitrag",
+    "description": "Eine Person hat Fragen zum Rundfunkbeitrag im privaten Wohnbereich, beispielsweise zur Anmeldung, Abmeldung, Änderung, Befreiung oder Ermäßigung.",
+    "intentExamples": [
+      "Ich muss mich für den Rundfunkbeitrag anmelden.",
+      "Ich bin umgezogen. Muss ich meinen Rundfunkbeitrag ändern?",
+      "Wie kann ich den Rundfunkbeitrag abmelden?",
+      "Ich möchte eine Befreiung vom Rundfunkbeitrag beantragen.",
+      "Kann ich eine Ermäßigung beim Rundfunkbeitrag bekommen?",
+      "Ich habe eine weitere Wohnung und weiß nicht, ob ich dafür zahlen muss."
+    ],
+    "parentId": "situation.umzug-wohnen"
+  },
+  {
+    "id": "category.haushalt-weitere",
+    "name": "Haushalt & Weitere",
+    "description": "Eine Person benötigt Orientierung zu weiteren wohn- und haushaltsbezogenen Angelegenheiten, die nicht zu Meldung / Wohnsitz, Wohngeld oder Rundfunkbeitrag gehören, beispielsweise Abfallentsorgung, kommunale Gebühren, Wohnraumförderung, Unterstützung bei Wohnproblemen oder sonstige Themen rund ums Wohnen.",
+    "intentExamples": [
+      "Wie entsorge ich meinen Müll in meiner neuen Stadt?",
+      "Wo kann ich alte Batterien oder andere Abfälle abgeben?",
+      "Ich brauche Unterstützung, weil ich meine Wohnung verlieren könnte.",
+      "Ich möchte einen Wohnberechtigungsschein beantragen.",
+      "Ich suche Informationen zur Wohnraumförderung.",
+      "Welche Gebühren muss ich für meine Wohnung oder mein Grundstück bezahlen?",
+      "Ich habe eine andere Frage rund um Haushalt und Wohnen."
+    ],
+    "parentId": "situation.umzug-wohnen"
+  }
+]

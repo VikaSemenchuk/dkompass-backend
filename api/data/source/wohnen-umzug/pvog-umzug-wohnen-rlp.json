@@ -1,0 +1,2393 @@
+{
+  "facades": { "personalMatters": [] },
+  "serviceDescriptions": {
+    "content": [
+      {
+        "addressees": ["Bürger"],
+        "ars": ["000000000000"],
+        "arsFederalstate": ["00"],
+        "availableLanguages": ["de", "en"],
+        "description": "<p>Wenn Ihnen kein oder nur ein geringes Einkommen oder Vermögen zur Verfügung steht, können Sie in besonderen Situationen Grundsicherungsgeld für einmalige Leistungen beantragen. Situationen, in denen Sie unter bestimmten Voraussetzungen einen Anspruch auf einmalige Leistungen haben, sind zum Beispiel, wenn Sie:</p>\n\n<ul>\n\t<li>ein Kind erwarten und daher neue Ausstattung und Kleidung benötigen</li>\n\t<li>Möbel oder Haushaltsgeräte erstmals oder nach einer Scheidung oder Trennung neu anschaffen müssen</li>\n\t<li>orthopädische Schuhe benötigen oder reparieren lassen müssen</li>\n\t<li>therapeutische Geräte oder Ausstattung reparieren lassen müssen</li>\n</ul>\n\n<p>In diesen und weiteren Fällen können Sie entweder eine Geld- oder Sachleistung, wie zum Beispiel Gutscheine, vom Jobcenter erhalten.</p>\n\n<p>Wenden Sie sich an Ihr regional zuständiges Jobcenter, bevor Sie einen Antrag stellen. In vielen Fällen verwendet das Jobcenter ein eigenes Antragsformular, manchmal genügt auch ein formloser Antrag mit einer Begründung.</p>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Ihnen in bestimmten Lebenssituationen das Geld für notwendige Anschaffungen fehlt, können Sie einmalige Leistungen beantragen.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Ihnen kein oder nur ein geringes Einkommen oder Vermögen zur Verfügung steht, können Sie in besonderen Situationen Grundsicherungsgeld für einmalige Leistungen beantragen. Situationen, in denen Sie unter bestimmten Voraussetzungen einen Anspruch auf einmalige Leistungen haben, sind zum Beispiel, wenn Sie:</p>\n\n<ul>\n\t<li>ein Kind erwarten und daher neue Ausstattung und Kleidung benötigen</li>\n\t<li>Möbel oder Haushaltsgeräte erstmals oder nach einer Scheidung oder Trennung neu anschaffen müssen</li>\n\t<li>orthopädische Schuhe benötigen oder reparieren lassen müssen</li>\n\t<li>therapeutische Geräte oder Ausstattung reparieren lassen müssen</li>\n</ul>\n\n<p>In diesen und weiteren Fällen können Sie entweder eine Geld- oder Sachleistung, wie zum Beispiel Gutscheine, vom Jobcenter erhalten.</p>\n\n<p>Wenden Sie sich an Ihr regional zuständiges Jobcenter, bevor Sie einen Antrag stellen. In vielen Fällen verwendet das Jobcenter ein eigenes Antragsformular, manchmal genügt auch ein formloser Antrag mit einer Begründung.</p>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Sie sind erwerbsfähig.</li>\n\t<li>Sie können Ihren Lebensunterhalt momentan und auch in den nächsten 6 Monaten wahrscheinlich nicht finanziell decken.</li>\n</ul>",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Personalausweis oder Reisepass</li>\n\t<li>Einkommensnachweise</li>\n\t<li>gegebenenfalls:\n\t<ul>\n\t\t<li>Nachweis über Vermögen</li>\n\t\t<li>Mietvertrag, Mietzahlungsnachweise oder Hausbelastungen</li>\n\t\t<li>Mutterpass oder ärztliche Bescheinigung über den Entbindungstermin</li>\n\t\t<li>Rechnung über das Hilfsmittel, aus der unter Berücksichtigung des Rezeptes der Eigenanteil ersichtlich ist</li>\n\t\t<li>Kostenvoranschläge</li>\n\t</ul>\n\t</li>\n\t<li>Bitte erfragen Sie bei Ihrem Jobcenter, welche Unterlagen Sie für Ihren Fall einreichen müssen.</li>\n</ul>",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "98",
+            "details": [
+              {
+                "@type": "_module",
+                "filled": true,
+                "placeholder": false,
+                "additionalInformation": [
+                  { "textKey": "Vorkasse", "textValue": "Nein" }
+                ],
+                "code": "98",
+                "links": [],
+                "replace": false,
+                "title": "Gebühr: kostenfrei",
+                "xZufiCategory": "KOSTEN"
+              }
+            ],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "97",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Stellen Sie den Antrag immer, bevor Sie die Anschaffungen tätigen, da Sie einmalige Leistungen nur erhalten, wenn der Bedarf noch nicht gedeckt ist.</p>",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Fachliche Weisungen zu § 24 SGB II, allerdings nur zu den orthopädischen Schuhen und therapeutischen Geräten",
+                "uri": "https://www.arbeitsagentur.de/datei/dok_ba014179.pdf"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen zu einmaligen Leistungen auf der Internetseite der Bundesagentur für Arbeit",
+                "uri": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/buergergeld/finanziell-absichern/einmalige-leistungen"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 24 Absatz 3 Satz 1 Sozialgesetzbuch Zweites Buch (SGB II)",
+                "uri": "https://www.gesetze-im-internet.de/sgb_2/__24.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Verordnung zur Zulassung von kommunalen Trägern als Träger der Grundsicherung für Arbeitsuchende (Kommunalträger-Zulassungsverordnung - KomtrZV)",
+                "uri": "https://www.gesetze-im-internet.de/komtrzv/BJNR234900004.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "<p>Bundesagentur für Arbeit (BA)</p>",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "Leistungen zur Sicherung des Lebensunterhalts - Einmalige Leistungen",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Einmalige Leistungen zur Sicherung des Lebensunterhalts für Sonderbedarfe beantragen",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "11",
+            "links": [],
+            "replace": false,
+            "text": "<p>Für einmalige Leistungen wenden Sie sich per Telefon oder persönlich vor Ort an Ihr zuständiges Jobcenter. Dort erhalten Sie weitere Auskünfte und ein Antragsformular, sofern Sie eines benötigen. Alternativ können Sie die Leistungen auch online mit dem digitalen Antrag auf Grundsicherungsgeld beantragen.</p>\n\n<ul>\n\t<li>Füllen Sie das Antragsformular aus oder schreiben Sie einen begründeten formlosen Antrag, je nach Vorgabe Ihres zuständigen Jobcenters.</li>\n\t<li>Schicken Sie den Antrag an das Jobcenter. Fügen Sie die vom Jobcenter angefragten notwendigen Unterlagen bei.</li>\n\t<li>Das Jobcenter prüft Ihren Antrag. Dabei können weitere Nachweise von Dritten, zum Beispiel Ihrer Vermieterin oder Ihrem Vermieter, erforderlich sein. Die Behörde trifft eine Einzelfallentscheidung.</li>\n\t<li>Anschließend erhalten Sie einen Bescheid vom Jobcenter.&#xa0;Der Antrag wird entweder:\n\t<ul>\n\t\t<li>bewilligt,</li>\n\t\t<li>teilweise bewilligt oder</li>\n\t\t<li>abgelehnt.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p>Das Jobcenter zahlt Ihnen den bewilligten Betrag aus oder sendet Ihnen die Sachleistung, wie zum Beispiel einen Gutschein, zu.</p>",
+            "title": "Verfahrensablauf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "25",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Widerspruch</li>\n\t<li>Eilverfahren vor dem Sozialgericht</li>\n\t<li>Klage vor dem Sozialgericht</li>\n</ul>",
+            "title": "Rechtsbehelf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "95",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Die Bearbeitung Ihres Antrags kann mehrere Wochen dauern.</p>",
+            "title": "Bearbeitungsdauer",
+            "xZufiCategory": "BEARBEITUNGSDAUER"
+          }
+        ],
+        "externalLastUpdate": "2026-08-17T08:06:58.811Z",
+        "id": "B100019.LB.102713899",
+        "languageCode": "de",
+        "languageComplete": { "en": false },
+        "lastUpdate": "2026-12-01T08:43:10.738426974Z",
+        "leikakeys": ["99107066017000"],
+        "name": "Einmalige Leistungen zur Sicherung des Lebensunterhalts für Sonderbedarfe beantragen",
+        "onlineServiceLinks": [
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.112706262",
+            "levelOfConfidence": "15",
+            "replace": false,
+            "title": "Grundsicherungsgeld: Einmalige Leistung online beantragen",
+            "uri": "https://www.arbeitsagentur.de/link/ozg2-014",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          }
+        ],
+        "organisationIds": [],
+        "sdgInformation": [
+          {
+            "id": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1_2_1020900",
+            "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+            "version": "2",
+            "code": "1020900",
+            "key": {
+              "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+              "version": "2",
+              "code": "1020900"
+            },
+            "comments": {},
+            "texts": {
+              "de": "Rechte und Pflichten im Bereich der sozialen Sicherheit in der Union, auch im Zusammenhang mit Renten",
+              "en": "social security rights and obligations in the Union including those related to getting pensions"
+            },
+            "values": [{ "key": "EU-code", "value": "B9", "locale": "de" }]
+          }
+        ],
+        "sourcePortals": [
+          {
+            "title": "Leistungen zur Sicherung des Lebensunterhalts - Einmalige Leistungen",
+            "uri": "https://fimportal.de/detail/L/99107066017000",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "erstausstattung",
+          "einmalig",
+          "wohnung",
+          "umzug",
+          "zuschuss",
+          "leistung",
+          "erbringung",
+          "räte",
+          "orthopädisch",
+          "sicherung",
+          "Einmalige Leistungen zur Sicherung des Lebensunterhalts für Sonderbedarfe beantragen",
+          "sonderbedarfe",
+          "abweichen",
+          "bürgergeld",
+          "beihilfe",
+          "sonderbedarf",
+          "arbeitsuchende",
+          "schuh",
+          "Leistungen zur Sicherung des Lebensunterhalts - Einmalige Leistungen",
+          "bedarfst",
+          "möbel",
+          "haushaltsgerät",
+          "geburt",
+          "grundsicherungsgeld",
+          "lebensunterhalt",
+          "therapeutisch",
+          "bekleidung",
+          "schwangerschaft",
+          "grundsicherung",
+          "beantragen"
+        ],
+        "synonyms": [
+          "Wohnung",
+          "Grundsicherungsgeld",
+          "Schwangerschaft",
+          "Einmalige Leistungen",
+          "Bekleidung",
+          "therapeutische Geräte",
+          "Erstausstattung",
+          "Möbel",
+          "einmaliger Bedarf",
+          "orthopädische Schuhe",
+          "Sonderbedarf",
+          "Grundsicherung für Arbeitsuchende",
+          "Haushaltsgeräte",
+          "Umzug",
+          "Bürgergeld",
+          "Geburt",
+          "abweichende Erbringung von Leistungen",
+          "Zuschuss",
+          "Beihilfe"
+        ],
+        "teaser": "<p>Wenn Ihnen in bestimmten Lebenssituationen das Geld für notwendige Anschaffungen fehlt, können Sie einmalige Leistungen beantragen.</p>",
+        "timestamp": "2026-12-01T08:43:10.738426974Z",
+        "typing": [
+          {
+            "code": "1",
+            "name": "Regelungs- und Vollzugskompetenz auf Bundesebene",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          },
+          {
+            "code": "2",
+            "name": "Regelungskompetenz auf Bundesebene (Bundesauftragsverwaltung)",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      },
+      {
+        "addressees": [],
+        "ars": ["000000000000"],
+        "arsFederalstate": ["00"],
+        "availableLanguages": ["de", "en"],
+        "description": "<p><strong>Meldepflicht</strong></p>\n\n<p>Personen, die sonst im Ausland wohnen und für einen <strong>nicht länger als 3 Monate</strong> dauernden Aufenthalt eine Wohnung beziehen, unterliegen <strong>nicht der allgemeinen Meldepflicht</strong>.</p>\n\n<p>Steht bei Bezug der Wohnung bereits fest, dass der Aufenthalt <strong>3 Monate überschreiten wird</strong>, muss sich die Person 2 Wochen nach dem Einzug bei der Meldebehörde <strong>anmelden</strong>.</p>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie von einem anderen Mitgliedsstaat nach Deutschland ziehen, finden Sie hier die wichtigsten Informationen zur Meldepflicht und den geltenden Fristen.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p><strong>Meldepflicht</strong></p>\n\n<p>Personen, die sonst im Ausland wohnen und für einen <strong>nicht länger als 3 Monate</strong> dauernden Aufenthalt eine Wohnung beziehen, unterliegen <strong>nicht der allgemeinen Meldepflicht</strong>.</p>\n\n<p>Steht bei Bezug der Wohnung bereits fest, dass der Aufenthalt <strong>3 Monate überschreiten wird</strong>, muss sich die Person 2 Wochen nach dem Einzug bei der Meldebehörde <strong>anmelden</strong>.</p>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "98",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "97",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Bundesmeldegesetz (BMG)",
+                "uri": "https://www.gesetze-im-internet.de/bmg/BJNR108410013.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Allgemeinen Verwaltungsvorschrift zur Durchführung des Bundesmeldegesetzes",
+                "uri": "https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_27092022_VII2201041418.htm"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen über den Unterstützungsdienst EURES-Deutschland: Arbeiten und Leben in Europa auf dem Bundesportal ",
+                "uri": "https://verwaltung.bund.de/leistungsverzeichnis/DE/hilfs-problemloesungsdienste/102837980"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen über den Unterstützungsdienst Gleichbehandlungsstelle EU - Arbeitnehmer (EU-GS) auf dem Bundesportal ",
+                "uri": "https://verwaltung.bund.de/leistungsverzeichnis/DE/lagen/1040000/sublagen/1040100/hilfs-problemloesungsdienste/103710701"
+              }
+            ],
+            "replace": false,
+            "text": "<p><strong>Zuständige Stellen sind Meldebehörde der Gemeinde oder Stadt.</strong></p>\n\n<p><strong>Weitere Informationen</strong></p>\n\n<ul>\n\t<li>§§ 27 Absatz 2, 17 Absatz 1 und 3, 23 <a href=\"https://www.gesetze-im-internet.de/bmg/BJNR108410013.html\">Bundesmeldegesetz (BMG)</a></li>\n\t<li>Nummern 17 und 23 der <a href=\"https://www.verwaltungsvorschriften-im-internet.de/bsvwvbund_27092022_VII2201041418.htm\">Allgemeinen Verwaltungsvorschrift zur Durchführung des Bundesmeldegesetzes </a>(BMGVwV)</li>\n</ul>\n\n<p>Diese Unterstützungsdienste unterstützen Sie bei der Ausübung Ihrer Rechte und Wahrnehmung Ihrer Pflichten im europäischen Binnenmarkt.</p>\n\n<ul>\n\t<li><a href=\"https://verwaltung.bund.de/leistungsverzeichnis/DE/hilfs-problemloesungsdienste/102837980\">EURES-Deutschland: Arbeiten und Leben in Europa</a></li>\n\t<li><a href=\"https://verwaltung.bund.de/leistungsverzeichnis/DE/lagen/1040000/sublagen/1040100/hilfs-problemloesungsdienste/103710701\">Gleichbehandlungsstelle EU-Arbeitnehmer (EU-GS)</a></li>\n</ul>",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "Vorübergehender oder dauerhafter Umzug in einen anderen Mitgliedstaat",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Vorübergehender oder dauerhafter Umzug in einen anderen Mitgliedstaat",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          }
+        ],
+        "externalLastUpdate": "2025-09-09T00:11:21.679Z",
+        "id": "B100019.LB.102837924",
+        "languageCode": "de",
+        "languageComplete": { "en": false },
+        "lastUpdate": "2026-12-01T00:59:06.306465745Z",
+        "leikakeys": ["99154020000000"],
+        "name": "Vorübergehender oder dauerhafter Umzug in einen anderen Mitgliedstaat",
+        "onlineServiceLinks": [],
+        "organisationIds": [],
+        "sdgInformation": [
+          {
+            "id": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1_2_1040100",
+            "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+            "version": "2",
+            "code": "1040100",
+            "key": {
+              "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+              "version": "2",
+              "code": "1040100"
+            },
+            "comments": {},
+            "texts": {
+              "de": "Vorübergehender oder dauerhafter Umzug in einen anderen Mitgliedstaat",
+              "en": "moving temporarily or permanently to another Member State"
+            },
+            "values": [{ "key": "EU-code", "value": "D1", "locale": "de" }]
+          }
+        ],
+        "sourcePortals": [
+          {
+            "title": "Vorübergehender oder dauerhafter Umzug in einen anderen Mitgliedstaat",
+            "uri": "https://fimportal.de/detail/L/99154020000000",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "meldepflicht",
+          "umzug",
+          "wohnsitz",
+          "EU-Mitgliedstaat",
+          "anmelden",
+          "Vorübergehender oder dauerhafter Umzug in einen anderen Mitgliedstaat",
+          "dauerhaft",
+          "mitgliedstaat",
+          "vorübergehen"
+        ],
+        "synonyms": [
+          "EU-Mitgliedstaat",
+          "Meldepflicht",
+          "Wohnsitz anmelden",
+          "Wohnsitz"
+        ],
+        "teaser": "<p>Wenn Sie von einem anderen Mitgliedsstaat nach Deutschland ziehen, finden Sie hier die wichtigsten Informationen zur Meldepflicht und den geltenden Fristen.</p>",
+        "timestamp": "2026-12-01T00:59:06.306465745Z",
+        "typing": [
+          {
+            "code": "11",
+            "name": "Informationen zu SDG allgemeine Rechte und Pflichten",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      },
+      {
+        "addressees": ["Bürger", "Unternehmen"],
+        "ars": ["000000000000"],
+        "arsFederalstate": ["00"],
+        "availableLanguages": ["de", "en"],
+        "description": "<p>Wenn es europäischen Kunden durch Anbieter, die innerhalb des Binnenmarkts der Europäischen Union (EU) tätig sind, nicht ermöglicht wird, grenzüberschreitend Waren oder Dienstleistungen zu erwerben, spricht man von Geoblocking. Gleiches ist der Fall, wenn die Waren oder Dienstleistungen nicht zu den gleichen Bedingungen wie für Inländer angeboten werden.</p>\n\n<p>So dürfen Anbieter zwar ihre Waren und Dienstleistungen für verschiedene Kundengruppen oder in verschiedenen Ländern auf verschiedenen Sprachen, zu unterschiedlichen Preisen und Konditionen anbieten, aber will ein Kunde aus einem anderen Land der EU über die inländische Internetseite des Anbieters bestellen, muss er das zu den gleichen Preisen und Konditionen können wie die Landesbewohner.</p>\n\n<p>Nach der Geoblocking-Verordnung sind somit Diskriminierungen gegenüber Kunden wegen</p>\n\n<ul>\n\t<li>Wohnsitz,</li>\n\t<li>Ort der Niederlassung oder</li>\n\t<li>Staatsangehörigkeit</li>\n</ul>\n\n<p>nicht erlaubt.</p>\n\n<p>Zu den Kunden zählen Verbraucher, welche</p>\n\n<ul>\n\t<li>die Staatsangehörigkeit eines EU-Landes besitzen oder</li>\n\t<li>ihren Wohnsitz in einem EU-Land haben und</li>\n</ul>\n\n<p>endnutzende Unternehmen, die</p>\n\n<ul>\n\t<li>in einem EU-Land niedergelassen sind und</li>\n\t<li>Dienstleistungen ausschließlich zur Endnutzung in Anspruch nehmen oder</li>\n\t<li>Waren zur Endnutzung erwerben.</li>\n</ul>\n\n<p>Die Geoblocking-Verordnung schützt Unternehmen, die Waren oder Dienstleistungen weiterverkaufen, umwandeln, verarbeiten, vermieten oder an Subunternehmer weitergeben, nicht.</p>\n\n<p>Zudem bestehen zahlreiche Ausnahmen. Diese betreffen sowohl bestimmte Arten von Dienstleistungen, als auch bestimmte Ungleichbehandlungen, zum Beispiel aufgrund sonstiger gesetzlicher Vorschriften.</p>\n\n<p>Bei einem Verstoß gegen die Vorschriften der Geoblocking-Verordnung kann die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen (BNetzA) gegen deutsche Anbieter Anordnungen erlassen oder Bußgelder verhängen.</p>\n\n<p>Gegenüber Anbietern im EU-Ausland kann die BNetzA im Rahmen des europäischen CPC-Netzwerks die zuständige nationale Behörde des betreffenden EU-Landes zum Erlassen von Maßnahmen auffordern.</p>\n\n<p>CPC bedeutet „Consumer Protection Cooperation“ und bezeichnet ein europäisches Behördennetzwerk, dessen Aufgabe es ist, Verbraucherrechte durchzusetzen.</p>\n\n<p>Eine Beschwerde bei einem Verstoß gegen die Geoblocking-Verordnung reichen Sie online über das „Beschwerdeformular Geoblocking“ auf der Internetseite der BNetzA ein.</p>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie sich über einen Anbieter wegen Verletzung der Vorschriften der Geoblocking-Verordnung beschweren wollen, können Sie eine Beschwerde bei der Bundesnetzagentur einreichen.</p>\n",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn es europäischen Kunden durch Anbieter, die innerhalb des Binnenmarkts der Europäischen Union (EU) tätig sind, nicht ermöglicht wird, grenzüberschreitend Waren oder Dienstleistungen zu erwerben, spricht man von Geoblocking. Gleiches ist der Fall, wenn die Waren oder Dienstleistungen nicht zu den gleichen Bedingungen wie für Inländer angeboten werden.</p>\n\n<p>So dürfen Anbieter zwar ihre Waren und Dienstleistungen für verschiedene Kundengruppen oder in verschiedenen Ländern auf verschiedenen Sprachen, zu unterschiedlichen Preisen und Konditionen anbieten, aber will ein Kunde aus einem anderen Land der EU über die inländische Internetseite des Anbieters bestellen, muss er das zu den gleichen Preisen und Konditionen können wie die Landesbewohner.</p>\n\n<p>Nach der Geoblocking-Verordnung sind somit Diskriminierungen gegenüber Kunden wegen</p>\n\n<ul>\n\t<li>Wohnsitz,</li>\n\t<li>Ort der Niederlassung oder</li>\n\t<li>Staatsangehörigkeit</li>\n</ul>\n\n<p>nicht erlaubt.</p>\n\n<p>Zu den Kunden zählen Verbraucher, welche</p>\n\n<ul>\n\t<li>die Staatsangehörigkeit eines EU-Landes besitzen oder</li>\n\t<li>ihren Wohnsitz in einem EU-Land haben und</li>\n</ul>\n\n<p>endnutzende Unternehmen, die</p>\n\n<ul>\n\t<li>in einem EU-Land niedergelassen sind und</li>\n\t<li>Dienstleistungen ausschließlich zur Endnutzung in Anspruch nehmen oder</li>\n\t<li>Waren zur Endnutzung erwerben.</li>\n</ul>\n\n<p>Die Geoblocking-Verordnung schützt Unternehmen, die Waren oder Dienstleistungen weiterverkaufen, umwandeln, verarbeiten, vermieten oder an Subunternehmer weitergeben, nicht.</p>\n\n<p>Zudem bestehen zahlreiche Ausnahmen. Diese betreffen sowohl bestimmte Arten von Dienstleistungen, als auch bestimmte Ungleichbehandlungen, zum Beispiel aufgrund sonstiger gesetzlicher Vorschriften.</p>\n\n<p>Bei einem Verstoß gegen die Vorschriften der Geoblocking-Verordnung kann die Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen (BNetzA) gegen deutsche Anbieter Anordnungen erlassen oder Bußgelder verhängen.</p>\n\n<p>Gegenüber Anbietern im EU-Ausland kann die BNetzA im Rahmen des europäischen CPC-Netzwerks die zuständige nationale Behörde des betreffenden EU-Landes zum Erlassen von Maßnahmen auffordern.</p>\n\n<p>CPC bedeutet „Consumer Protection Cooperation“ und bezeichnet ein europäisches Behördennetzwerk, dessen Aufgabe es ist, Verbraucherrechte durchzusetzen.</p>\n\n<p>Eine Beschwerde bei einem Verstoß gegen die Geoblocking-Verordnung reichen Sie online über das „Beschwerdeformular Geoblocking“ auf der Internetseite der BNetzA ein.</p>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "98",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Es fallen keine Kosten an.</p>",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "97",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Es gibt keine Frist.</p>",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "16",
+            "links": [],
+            "replace": false,
+            "text": "<p>Es gibt keine Hinweise oder Besonderheiten.</p>",
+            "title": "Hinweise (Besonderheiten)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen zum Geoblocking auf der Internetseite der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen",
+                "uri": "https://www.bundesnetzagentur.de/DE/Vportal/TK/Geoblocking/start.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Verordnung (EU) 2018/302 über Maßnahmen gegen ungerechtfertigtes Geoblocking und andere Formen der Diskriminierung aufgrund der Staatsangehörigkeit, des Wohnsitzes oder des Ortes der Niederlassung des Kunden innerhalb des Binnenmarkts (Geoblocking-Verordnung)",
+                "uri": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32018R0302"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 126 Absatz 7 Telekommunikationsgesetz (TKG)",
+                "uri": "https://www.gesetze-im-internet.de/tkg_2021/__126.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 116 Telekommunikationsgesetz (TKG)",
+                "uri": "https://www.gesetze-im-internet.de/tkg_2021/__116.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "<p>Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen (BNetzA)</p>",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "Beschwerdeverfahren Geoblocking Einleitung",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Beschwerde wegen Verletzung der Vorschriften der Geoblocking-Verordnung einreichen",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "11",
+            "links": [],
+            "replace": false,
+            "text": "<p>Ihre Beschwerde wird online über das „Beschwerdeformular Geoblocking“ auf der Internetseite der Bundesnetzagentur für Elektrizität, Gas, Telekommunikation, Post und Eisenbahnen (BNetzA) eingereicht.</p>\n\n<ul>\n\t<li>Rufen Sie das „Beschwerdeformular Geoblocking“ auf der Internetseite der BNetzA auf.</li>\n\t<li>Füllen Sie das Beschwerdeformular online aus.</li>\n\t<li>Klicken Sie auf „Absenden“, um Ihre Beschwerde an die BNetzA zu schicken.</li>\n\t<li>Sie erhalten per E-Mail eine Bestätigung, dass Ihre Beschwerde an die BNetzA verschickt wurde.</li>\n\t<li>Die BNetzA entscheidet nach Prüfung Ihrer Beschwerde über ihre Zulassung oder Zurückweisung.</li>\n\t<li>Die BNetzA teilt Ihnen das Ergebnis Ihrer Beschwerde per E-Mail mit.</li>\n</ul>",
+            "title": "Verfahrensablauf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "25",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Widerspruch</li>\n\t<li>Verwaltungsgerichtliche Klage<br>\n\t&#xa0;</li>\n</ul>",
+            "title": "Rechtsbehelf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "95",
+            "details": [
+              {
+                "@type": "_module",
+                "filled": true,
+                "placeholder": false,
+                "additionalInformation": [],
+                "code": "95",
+                "links": [],
+                "replace": false,
+                "text": "3 - 6 Monate",
+                "title": "",
+                "xZufiCategory": "BEARBEITUNGSDAUER"
+              }
+            ],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<ul>\n\t<li>für die Bestätigung des Eingangs der Beschwerde: unmittelbar nach Eingang</li>\n\t<li>Entscheidung über die Zulassung oder Zurückweisung der Beschwerde: in der Regel 3 Monate</li>\n\t<li>Mitteilung des Ergebnisses der Beschwerde: in der Regel 6 Monate</li>\n</ul>",
+            "title": "Bearbeitungsdauer",
+            "xZufiCategory": "BEARBEITUNGSDAUER"
+          }
+        ],
+        "externalLastUpdate": "2025-12-01T13:54:10.350Z",
+        "id": "B100019.LB.102998738",
+        "languageCode": "de",
+        "languageComplete": { "en": false },
+        "lastUpdate": "2026-12-01T00:59:30.617561586Z",
+        "leikakeys": ["99118052041000"],
+        "name": "Beschwerde wegen Verletzung der Vorschriften der Geoblocking-Verordnung einreichen",
+        "onlineServiceLinks": [
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de", "en"],
+            "executionNationalities": [],
+            "id": "B100019.OD.123808564",
+            "levelOfConfidence": "15",
+            "replace": false,
+            "title": "Beschwerdeformular Geoblocking",
+            "uri": "https://www.bundesnetzagentur.de/_tools/114/node.html",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          }
+        ],
+        "organisationIds": [],
+        "sdgInformation": [
+          {
+            "id": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1_2_0000000",
+            "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+            "version": "2",
+            "code": "0000000",
+            "key": {
+              "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+              "version": "2",
+              "code": "0000000"
+            },
+            "comments": {},
+            "texts": { "de": "nicht SDG-relevant", "en": "not SDG relevant" },
+            "values": [{ "key": "EU-code", "locale": "de" }]
+          }
+        ],
+        "sourcePortals": [
+          {
+            "title": "Beschwerdeverfahren Geoblocking Einleitung",
+            "uri": "https://fimportal.de/detail/L/99118052041000",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "bundesnetzagentur",
+          "verbraucher",
+          "unternehmen",
+          "einleitung",
+          "diskriminierung",
+          "geoblocking",
+          "Online-Handel",
+          "beschwerde",
+          "Beschwerde wegen Verletzung der Vorschriften der Geoblocking-Verordnung einreichen",
+          "CPC-Netzwerk",
+          "vorschrift",
+          "beschwerdeverfahren",
+          "BNetzA",
+          "weg",
+          "einreichen",
+          "endnutzer",
+          "Beschwerdeverfahren Geoblocking Einleitung",
+          "verletzung",
+          "Online-Shopping",
+          "Geoblocking-Verordnung"
+        ],
+        "synonyms": [
+          "Geoblocking",
+          "CPC-Netzwerk",
+          "Beschwerde",
+          "Diskriminierung",
+          "Beschwerdeverfahren",
+          "BNetzA",
+          "Endnutzer",
+          "Online-Shopping",
+          "Online-Handel",
+          "Verbraucher",
+          "Bundesnetzagentur",
+          "Unternehmen"
+        ],
+        "teaser": "<p>Wenn Sie sich über einen Anbieter wegen Verletzung der Vorschriften der Geoblocking-Verordnung beschweren wollen, können Sie eine Beschwerde bei der Bundesnetzagentur einreichen.</p>\n",
+        "timestamp": "2026-12-01T00:59:30.617561586Z",
+        "typing": [
+          {
+            "code": "1",
+            "name": "Regelungs- und Vollzugskompetenz auf Bundesebene",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      },
+      {
+        "addressees": [],
+        "ars": ["000000000000"],
+        "arsFederalstate": ["00"],
+        "availableLanguages": ["de", "en"],
+        "description": "<p><strong>Gleichbehandlungsstelle EU - Arbeitnehmer (EU-GS)</strong></p>\n\n<p>Sie sind EU-Bürger/in und arbeiten in Deutschland oder möchten hier arbeiten? Sie wollen sich über die Lebens- und Arbeitsbedingungen in Deutschland informieren oder haben dazu konkrete Fragen?</p>\n\n<p>Auf unserer Homepage bieten wir Ihnen Informationen in insgesamt elf EU-Sprachen zu folgenden Themen und helfen Ihnen zudem eine kompetente und kostenlose Beratung zu finden:</p>\n\n<ul>\n\t<li>Aufenthaltsrecht</li>\n\t<li>Anerkennung der Berufsqualifikationen</li>\n\t<li>Arbeitssuche und Arbeitsbedingungen</li>\n\t<li>Berufsausbildung</li>\n\t<li>Arbeitnehmervertretung</li>\n\t<li>Familienangehörige</li>\n\t<li>Sozialleistungen und Steuern</li>\n\t<li>Krankenversicherung</li>\n\t<li>Wohnen</li>\n\t<li>Behördensuche</li>\n</ul>\n\n<p>Bei individuellen Anfragen können Sie uns über das <a href=\"https://eu-gleichbehandlungsstelle.de/eugs-de/eu-buerger/beratungsanfrage\">Kontaktformular </a>schriftlich kontaktieren.</p>\n\n<p><strong>HINWEIS</strong>: Hier finden Sie die Informationen auch in <a href=\"https://verwaltung.bund.de/portal/DE/Gleichbehandlungs-Stelle_EU-Arbeitnehmer\"><strong>leichter Sprache</strong></a>.</p>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Die Gleichbehandlungsstelle EU-Arbeitnehmer bietet umfassende Informationen zu Leben und Arbeiten in Deutschland in elf EU-Sprachen.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p><strong>Gleichbehandlungsstelle EU - Arbeitnehmer (EU-GS)</strong></p>\n\n<p>Sie sind EU-Bürger/in und arbeiten in Deutschland oder möchten hier arbeiten? Sie wollen sich über die Lebens- und Arbeitsbedingungen in Deutschland informieren oder haben dazu konkrete Fragen?</p>\n\n<p>Auf unserer Homepage bieten wir Ihnen Informationen in insgesamt elf EU-Sprachen zu folgenden Themen und helfen Ihnen zudem eine kompetente und kostenlose Beratung zu finden:</p>\n\n<ul>\n\t<li>Aufenthaltsrecht</li>\n\t<li>Anerkennung der Berufsqualifikationen</li>\n\t<li>Arbeitssuche und Arbeitsbedingungen</li>\n\t<li>Berufsausbildung</li>\n\t<li>Arbeitnehmervertretung</li>\n\t<li>Familienangehörige</li>\n\t<li>Sozialleistungen und Steuern</li>\n\t<li>Krankenversicherung</li>\n\t<li>Wohnen</li>\n\t<li>Behördensuche</li>\n</ul>\n\n<p>Bei individuellen Anfragen können Sie uns über das <a href=\"https://eu-gleichbehandlungsstelle.de/eugs-de/eu-buerger/beratungsanfrage\">Kontaktformular </a>schriftlich kontaktieren.</p>\n\n<p><strong>HINWEIS</strong>: Hier finden Sie die Informationen auch in <a href=\"https://verwaltung.bund.de/portal/DE/Gleichbehandlungs-Stelle_EU-Arbeitnehmer\"><strong>leichter Sprache</strong></a>.</p>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "98",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Die Nutzung des Informations- und Beratungsangebots ist kostenlos.</p>",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "97",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Es sind keine spezifischen Fristen zu beachten.</p>",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "16",
+            "links": [],
+            "replace": false,
+            "text": "<p>Individuelle Anfragen beantworten wir auf Deutsch, Englisch und Französisch.</p>\n\n<p>Die Homepage-Informationen stehen in 11 Sprachen zur Verfügung:</p>\n\n<ul>\n\t<li>Deutsch</li>\n\t<li>Englisch</li>\n\t<li>Französisch</li>\n\t<li>Griechisch</li>\n\t<li>Italienisch</li>\n\t<li>Polnisch</li>\n\t<li>Rumänisch</li>\n\t<li>Spanisch</li>\n\t<li>Bulgarisch</li>\n\t<li>Ungarisch</li>\n\t<li>Kroatisch</li>\n</ul>",
+            "title": "Hinweise (Besonderheiten)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [],
+            "replace": false,
+            "text": "<p><a href=\"https://www.eu-gleichbehandlungsstelle.de/\">Homepage der Gleichbehandlungsstelle EU-Arbeitnehmer</a></p>\n\n<p><a href=\"https://www.eu-gleichbehandlungsstelle.de/eugs-de/service/ueber-uns\">Erklärfilm der EU-Gleichbehandlungsstelle</a></p>",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "08. Gleichbehandlungsstelle EU-Arbeitnehmer (EU-GS)",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Gleichbehandlungsstelle EU-Arbeitnehmer (EU-GS)",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "95",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Die Bearbeitung von individuellen Anfragen dauert 1 bis 5 Tage.</p>",
+            "title": "Bearbeitungsdauer",
+            "xZufiCategory": "BEARBEITUNGSDAUER"
+          }
+        ],
+        "externalLastUpdate": "2025-12-01T14:06:41.546Z",
+        "id": "B100019.LB.103710701",
+        "languageCode": "de",
+        "languageComplete": { "en": false },
+        "lastUpdate": "2026-12-01T00:59:52.894457740Z",
+        "leikakeys": ["99155008000000"],
+        "name": "Gleichbehandlungsstelle EU-Arbeitnehmer (EU-GS)",
+        "onlineServiceLinks": [],
+        "organisationIds": [],
+        "sdgInformation": [
+          {
+            "id": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1_2_1020100",
+            "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+            "version": "2",
+            "code": "1020100",
+            "key": {
+              "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+              "version": "2",
+              "code": "1020100"
+            },
+            "comments": {},
+            "texts": {
+              "de": "Arbeitssuche in einem anderen Mitgliedstaat",
+              "en": "seeking employment in another Member State"
+            },
+            "values": [{ "key": "EU-code", "value": "B1", "locale": "de" }]
+          }
+        ],
+        "sourcePortals": [
+          {
+            "title": "08. Gleichbehandlungsstelle EU-Arbeitnehmer (EU-GS)",
+            "uri": "https://fimportal.de/detail/L/99155008000000",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "einreisen",
+          "familie",
+          "Gleichbehandlungsstelle EU-Arbeitnehmer (EU-GS)",
+          "freizügigkeit",
+          "deutschland",
+          "arbeit",
+          "EU-Arbeitnehmer",
+          "krankenversicherung",
+          "gleichbehandlungsstelle",
+          "aufenthalt",
+          "arbeitsbedingung",
+          "arbeitnehmerfreizügigkeit",
+          "leben",
+          "kindergeld",
+          "sozialleistung",
+          "gleichbehandlung",
+          "08. Gleichbehandlungsstelle EU-Arbeitnehmer (EU-GS)",
+          "arbeitszeit",
+          "EU-GS",
+          "lohn",
+          "arbeiten"
+        ],
+        "synonyms": [
+          "Arbeit",
+          "Kindergeld",
+          "Freizügigkeit",
+          "Arbeitnehmerfreizügigkeit",
+          "Lohn",
+          "Arbeitsbedingungen",
+          "Arbeiten in Deutschland",
+          "Leben in Deutschland",
+          "Einreise",
+          "Arbeitszeit",
+          "Aufenthalt",
+          "Familie",
+          "Krankenversicherung",
+          "Sozialleistungen",
+          "Gleichbehandlung"
+        ],
+        "teaser": "<p>Die Gleichbehandlungsstelle EU-Arbeitnehmer bietet umfassende Informationen zu Leben und Arbeiten in Deutschland in elf EU-Sprachen.</p>",
+        "timestamp": "2026-12-01T00:59:52.894457740Z",
+        "typing": [
+          {
+            "code": "12",
+            "name": "Informationen zu SDG Hilfs- und Problemlösungsdienste",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      },
+      {
+        "addressees": ["Bürger"],
+        "ars": ["000000000000"],
+        "arsFederalstate": ["00"],
+        "availableLanguages": ["de"],
+        "description": "<p>Wenn Sie Ihre steuerlich geförderte Immobilie aufgrund einer beruflich bedingten Abwesenheit nicht mehr selbst nutzen können, wird Ihr Wohnförderkonto in der Regel aufgelöst und der Auflösungsbetrag wird besteuert.</p>\n\n<p>Dies können Sie vermeiden, wenn Sie einen Antrag bei der Zentralen Zulagenstelle für Altersvermögen (ZfA) stellen.</p>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie Ihre steuerlich geförderte Immobilie aufgrund einer beruflich bedingten Abwesenheit zeitweise nicht mehr selbst nutzen können, wird Ihr Wohnförderkonto unter bestimmten Voraussetzungen nicht aufgelöst.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie Ihre steuerlich geförderte Immobilie aufgrund einer beruflich bedingten Abwesenheit nicht mehr selbst nutzen können, wird Ihr Wohnförderkonto in der Regel aufgelöst und der Auflösungsbetrag wird besteuert.</p>\n\n<p>Dies können Sie vermeiden, wenn Sie einen Antrag bei der Zentralen Zulagenstelle für Altersvermögen (ZfA) stellen.</p>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Sie können Ihre steuerlich geförderte Immobilie auf Grund Ihres beruflich bedingten Umzuges für die Dauer Ihrer Abwesenheit nicht mehr selbst nutzen.</li>\n\t<li>Wenn Sie während Ihrer Abwesenheit ein Nutzungsrecht (zum Beispiel Mietvertrag, Pachtvertrag) mit einer anderen Person vereinbaren, müssen Sie dies von vorneherein entsprechend befristen.</li>\n\t<li>Sie beabsichtigen, die Immobilie später wieder selbst zu nutzen.</li>\n\t<li>Sie müssen die Selbstnutzung der Immobilie spätestens mit Vollendung Ihres 67. Lebensjahres wieder aufnehmen.</li>\n</ul>",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Formloser Antrag</li>\n\t<li>Erklärung zur beruflich bedingten Abwesenheit</li>\n\t<li>Erklärung über beabsichtigte Wiederaufnahme der Selbstnutzung (vom Anleger oder Anlegerin auszufüllen)</li>\n\t<li>Nachweise:\n\t<ul>\n\t\t<li>gegebenenfalls Arbeitgeberbescheinigung oder Arbeitsvertrag zum Nachweis der beruflich bedingten Abwesenheit</li>\n\t</ul>\n\t</li>\n\t<li>gegebenenfalls Vereinbarung über ein Nutzungsrecht für die steuerlich geförderte Immobilie mit anderer Person während der Abwesenheit (zum Beispiel Mietvertrag, Pachtvertrag)</li>\n</ul>",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "98",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Es fallen keine Kosten an.</p>",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "97",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Es gibt keine Frist.</p>",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "16",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Ein beruflich bedingter Umzug liegt auch dann vor, wenn die Ursache des Umzugs in den Berufsbereich der Ehefrau oder Lebenspartnerin beziehungsweise des Ehemannes oder Lebenspartners fällt.</li>\n\t<li>Es ist nicht erforderlich, dass die Ehefrau oder Lebenspartnerin beziehungsweise der Ehemann oder Lebenspartner ebenfalls einen Riester-Vertrag besitzt.</li>\n</ul>",
+            "title": "Hinweise (Besonderheiten)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen der Zentralen Zulagenstelle für Altersvermögen zur Riester-Rente und zur Riester-Förderung auf der Internetseite der Deutschen Rentenversicherung",
+                "uri": "https://riester.deutsche-rentenversicherung.de/DE/Home/home_node.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 92a Absatz 4 Einkommenssteuergesetz (EstG)",
+                "uri": "https://www.gesetze-im-internet.de/estg/__92a.html"
+              }
+            ],
+            "replace": false,
+            "text": "<p>§ 92a Absatz 4 Einkommenssteuergesetz (EstG)</p>",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "<p>Zentrale Zulagenstelle für Altersvermögen (ZfA)</p>",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "Wohnförderkonto Bewilligung Berücksichtigung eines beruflich bedingten Umzuges zur Vermeidung der Auflösung",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Berücksichtigung eines beruflich bedingten Umzuges zur Vermeidung der Auflösung des Wohnförderkontos beantragen",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "11",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Sie stellen einen formlosen Antrag bei der Deutschen Rentenversicherung Bund – Zentrale Zulagenstelle für Altersvermögen (ZfA).</li>\n\t<li>Die ZfA prüft Ihren Antrag und entscheidet, ob Ihr Wohnförderkonto bis zum Beginn der Auszahlungsphase erhalten bleibt und von der ZfA weitergeführt wird oder nicht.</li>\n\t<li>Sie erhalten einen Bescheid über die Bewilligung beziehungsweise Ablehnung Ihres Antrages.</li>\n\t<li>Wenn Ihr Antrag bewilligt wird, informiert die ZfA Ihren Anbieter.</li>\n\t<li>Wenn die ZfA Ihre beruflich bedingte Abwesenheit anerkennt, müssen Sie die ZfA über folgende Änderungen informieren:\n\t<ul>\n\t\t<li>wenn sich Ihre beruflich bedingte Abwesenheit verlängert,</li>\n\t\t<li>wenn Sie die Immobilie nach Ihrer beruflich bedingten Abwesenheit wieder selbst nutzen oder</li>\n\t</ul>\n\t</li>\n\t<li>wenn die Voraussetzungen Ihrer beruflich bedingten Abwesenheit wegfallen.</li>\n</ul>",
+            "title": "Verfahrensablauf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "25",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>&#xa0;Einspruch</li>\n\t<li>Klage vor dem Finanzgericht</li>\n</ul>",
+            "title": "Rechtsbehelf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "95",
+            "details": [
+              {
+                "@type": "_module",
+                "filled": true,
+                "placeholder": false,
+                "additionalInformation": [],
+                "code": "95",
+                "links": [],
+                "replace": false,
+                "text": "2 - 4 Wochen",
+                "title": "",
+                "xZufiCategory": "BEARBEITUNGSDAUER"
+              }
+            ],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "",
+            "title": "Bearbeitungsdauer",
+            "xZufiCategory": "BEARBEITUNGSDAUER"
+          }
+        ],
+        "externalLastUpdate": "2025-12-01T13:52:51.519Z",
+        "id": "B100019.LB.104579298",
+        "languageCode": "de",
+        "languageComplete": {},
+        "lastUpdate": "2026-12-01T01:00:22.294795053Z",
+        "leikakeys": ["99114057017002"],
+        "name": "Berücksichtigung eines beruflich bedingten Umzuges zur Vermeidung der Auflösung des Wohnförderkontos beantragen",
+        "onlineServiceLinks": [],
+        "organisationIds": [],
+        "sdgInformation": [
+          {
+            "id": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1_2_0000000",
+            "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+            "version": "2",
+            "code": "0000000",
+            "key": {
+              "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+              "version": "2",
+              "code": "0000000"
+            },
+            "comments": {},
+            "texts": { "de": "nicht SDG-relevant", "en": "not SDG relevant" },
+            "values": [{ "key": "EU-code", "locale": "de" }]
+          }
+        ],
+        "sourcePortals": [
+          {
+            "title": "Wohnförderkonto Bewilligung Berücksichtigung eines beruflich bedingten Umzuges zur Vermeidung der Auflösung",
+            "uri": "https://fimportal.de/detail/L/99114057017002",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "besteuerung",
+          "bedingen",
+          "Riester-Vertrag",
+          "beruflich",
+          "abwesenheit",
+          "umzuges",
+          "auflösung",
+          "Berücksichtigung eines beruflich bedingten Umzuges zur Vermeidung der Auflösung des Wohnförderkontos beantragen",
+          "berücksichtigung",
+          "wohnförderkontos",
+          "bewilligung",
+          "vermeidung",
+          "umzug",
+          "Wohnförderkonto Bewilligung Berücksichtigung eines beruflich bedingten Umzuges zur Vermeidung der Auflösung",
+          "wohnförderkonto",
+          "Eigenheimrenten-Förderung",
+          "vermietung",
+          "selbstnutzung",
+          "aufgabe",
+          "altersvorsorgevertrag",
+          "nachgelagerte",
+          "beantragen"
+        ],
+        "synonyms": [
+          "beruflich bedingte Abwesenheit",
+          "Riester-Vertrag",
+          "Aufgabe der Selbstnutzung",
+          "Eigenheimrenten-Förderung",
+          "Wohnförderkonto",
+          "nachgelagerte Besteuerung",
+          "Vermietung",
+          "Altersvorsorgevertrag",
+          "beruflich bedingter Umzug"
+        ],
+        "teaser": "<p>Wenn Sie Ihre steuerlich geförderte Immobilie aufgrund einer beruflich bedingten Abwesenheit zeitweise nicht mehr selbst nutzen können, wird Ihr Wohnförderkonto unter bestimmten Voraussetzungen nicht aufgelöst.</p>",
+        "timestamp": "2026-12-01T01:00:22.294795053Z",
+        "typing": [
+          {
+            "code": "1",
+            "name": "Regelungs- und Vollzugskompetenz auf Bundesebene",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      },
+      {
+        "addressees": [],
+        "ars": ["000000000000"],
+        "arsFederalstate": ["00"],
+        "availableLanguages": ["de", "en"],
+        "description": "<p>Wenn Sie pflegebedürftig sind, zahlt Ihre Pflegekasse unter bestimmten Voraussetzungen einen Zuschuss für Umbaumaßnahmen, die Ihr Zuhause pflegegerecht machen. Dazu gehören zum Beispiel das Einbauen eines Treppenlifts, verbreiterte Türen und Schwellen statt Stufen. Die Maßnahmen sollen die häusliche Pflege ermöglichen, den Pflegealltag erleichtern oder eine möglichst selbstständige Lebensführung wiederherstellen.</p>\n\n<p>Auf Antrag zahlt Ihre Pflegekasse für solche Anpassungen und Umbauten einen Zuschuss von bis zu 4.180 EUR. Der Zuschuss ist auf die tatsächlichen Kosten der Umbaumaßnahme begrenzt. Kostet der Umbau mehr als 4.180 EUR, zahlen Sie den darüber liegenden Betrag selbst.</p>\n\n<p>Wenn Sie mit weiteren Pflegebedürftigen zusammenwohnen, können Sie mit dem Zuschuss in Höhe von 4.180 EUR je Maßnahme das gemeinsame Wohnumfeld verbessern. Der Zuschuss ist auf 16.720 EUR begrenzt.</p>\n\n<p>Zu den Umbaumaßnahmen, die Pflegekassen bezuschussen, zählen zum Beispiel:</p>\n\n<ul>\n\t<li>Anpassung der Wohnumgebung an Ihre Bedürfnisse: Fenstergriffe auf rollstuhlgerechter Höhe, Treppenlift, Aufzug</li>\n\t<li>Anpassungen der Bausubstanz: verbreiterte Türen, bodengleiche Dusche, feste Rampen</li>\n\t<li>technische Hilfen: höhenangepasste Küchengeräte, absenkbare Hängeschränke</li>\n\t<li>Wohnumfeldverbesserung: Umzug in eine behindertengerechte Wohnung, Umzug vom Ober- ins Erdgeschoss</li>\n</ul>\n\n<p>Sie können den Zuschuss grundsätzlich einmalig für eine Baumaßnahme erhalten. Ein erneuter Zuschuss ist möglich, wenn Ihre Pflegesituation sich so verändert, dass weitere Maßnahmen nötig werden.&#xa0;</p>\n\n<p>In Alten- und Pflegeheimen sowie Wohneinrichtungen, die von der Vermieterin oder vom Vermieter gewerbsmäßig nur an Pflegebedürftige vermietet werden, liegen die Voraussetzungen hingegen nicht vor. Hier erhalten Sie keinen Zuschuss.</p>\n\n",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie pflegebedürftig sind, kann es erforderlich sein, das Wohnumfeld an Ihre individuellen Belange anzupassen. Sie können bei Ihrer Pflegekasse finanzielle Unterstützung für nötige Anpassungen und Umbauten beantragen.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie pflegebedürftig sind, zahlt Ihre Pflegekasse unter bestimmten Voraussetzungen einen Zuschuss für Umbaumaßnahmen, die Ihr Zuhause pflegegerecht machen. Dazu gehören zum Beispiel das Einbauen eines Treppenlifts, verbreiterte Türen und Schwellen statt Stufen. Die Maßnahmen sollen die häusliche Pflege ermöglichen, den Pflegealltag erleichtern oder eine möglichst selbstständige Lebensführung wiederherstellen.</p>\n\n<p>Auf Antrag zahlt Ihre Pflegekasse für solche Anpassungen und Umbauten einen Zuschuss von bis zu 4.180 EUR. Der Zuschuss ist auf die tatsächlichen Kosten der Umbaumaßnahme begrenzt. Kostet der Umbau mehr als 4.180 EUR, zahlen Sie den darüber liegenden Betrag selbst.</p>\n\n<p>Wenn Sie mit weiteren Pflegebedürftigen zusammenwohnen, können Sie mit dem Zuschuss in Höhe von 4.180 EUR je Maßnahme das gemeinsame Wohnumfeld verbessern. Der Zuschuss ist auf 16.720 EUR begrenzt.</p>\n\n<p>Zu den Umbaumaßnahmen, die Pflegekassen bezuschussen, zählen zum Beispiel:</p>\n\n<ul>\n\t<li>Anpassung der Wohnumgebung an Ihre Bedürfnisse: Fenstergriffe auf rollstuhlgerechter Höhe, Treppenlift, Aufzug</li>\n\t<li>Anpassungen der Bausubstanz: verbreiterte Türen, bodengleiche Dusche, feste Rampen</li>\n\t<li>technische Hilfen: höhenangepasste Küchengeräte, absenkbare Hängeschränke</li>\n\t<li>Wohnumfeldverbesserung: Umzug in eine behindertengerechte Wohnung, Umzug vom Ober- ins Erdgeschoss</li>\n</ul>\n\n<p>Sie können den Zuschuss grundsätzlich einmalig für eine Baumaßnahme erhalten. Ein erneuter Zuschuss ist möglich, wenn Ihre Pflegesituation sich so verändert, dass weitere Maßnahmen nötig werden.&#xa0;</p>\n\n<p>In Alten- und Pflegeheimen sowie Wohneinrichtungen, die von der Vermieterin oder vom Vermieter gewerbsmäßig nur an Pflegebedürftige vermietet werden, liegen die Voraussetzungen hingegen nicht vor. Hier erhalten Sie keinen Zuschuss.</p>\n\n",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Sie haben einen Pflegegrad</li>\n\t<li>die Umbaumaßnahme\n\t<ul>\n\t\t<li>ermöglicht die häusliche Pflege,</li>\n\t\t<li>erleichtert Ihnen und Ihrer Pflegeperson die häusliche Pflege oder</li>\n\t\t<li>versetzt Sie in die Lage, wieder ein möglichst selbstständiges Leben zu führen</li>\n\t</ul>\n\t</li>\n\t<li>die Umbaumaßnahme überschreitet nicht das Maß des Notwendigen</li>\n</ul>",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Kostenvoranschlag des Handwerksbetriebs, der den Umbau durchführen soll</li>\n</ul>\n\n<p>Je nach Einzelfall können weitere Unterlagen erforderlich sein. Bitte informieren Sie sich dazu bei Ihrer Pflegekasse.<br>\n&#xa0;</p>",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "98",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Für den Antrag müssen Sie nichts bezahlen.</p>\n\n<p>Gegebenenfalls entstehen Gebühren durch Gutachterinnen oder Gutachter oder Sachverständige für das Erstellen eines Gutachtens über mögliche bauliche Maßnahmen, zum Beispiel in Bezug auf die Statik oder für Kostenvoranschläge.</p>\n\n<p>Übersteigen die Umbaukosten 4.180 EUR, müssen Sie den darüber liegenden Betrag zahlen.</p>",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "97",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Bitte reichen Sie den Antrag auf Zuschuss für wohnumfeldverbessernde Maßnahmen vor Beginn der Umbaumaßnahme bei Ihrer Pflegekasse ein.<br>\nKann die Pflegekasse bis zum Ablauf von 3 Wochen, beziehungsweise bei Einschaltung des Medizinischen Dienstes bis zum Ablauf von 5 Wochen, nach Antragseingang nicht über den Antrag entscheiden, hat sie dies Ihnen unter Darlegung der Gründe rechtzeitig schriftlich mitzuteilen. Erfolgt keine Mitteilung eines hinreichenden Grundes, gilt die Leistung nach Ablauf der Frist als genehmigt.</p>",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "16",
+            "links": [],
+            "replace": false,
+            "text": "<p>Die Bewertung obliegt den Leistungsträgern.</p>",
+            "title": "Hinweise (Besonderheiten)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen zu wohnumfeldverbessernden Maßnahmen im Online-Ratgeber Pflege des Bundesgesundheitsministeriums",
+                "uri": "https://www.bundesgesundheitsministerium.de/leistungen-der-pflege/wohnumfeldverbessernde-massnahmen.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 40 Absatz 4 Elftes Buch Sozialgesetzbuch (SGB XI)",
+                "uri": "https://www.gesetze-im-internet.de/sgb_11/__40.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 29 Elftes Buch Sozialgesetzbuch (SGB XI)",
+                "uri": "https://www.gesetze-im-internet.de/sgb_11/__29.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "<p>Spitzenverband Bund der Krankenkassen (GKV-Spitzenverband)</p>",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "Wohnumfeldverbessernde Maßnahmen Gewährung von Zuschüssen",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Zuschuss für wohnumfeldverbessernde Maßnahmen in der Pflegeversicherung beantragen",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "11",
+            "links": [],
+            "replace": false,
+            "text": "<p>Um einen Zuschuss für wohnumfeldverbessernde Maßnahmen zu erhalten, müssen Sie einen Antrag bei Ihrer zuständigen Pflegekasse stellen. Diese ist Ihrer gesetzlichen Krankenkasse angegliedert, Sie können die gleichen Kontaktdaten nutzen.</p>\n\n<ul>\n\t<li>Es ist hilfreich, wenn Sie vor der Beantragung eine Pflegeberatung in Anspruch nehmen. Diese unterstützt Sie auch bei der Antragstellung.</li>\n\t<li>Erkundigen Sie sich bei Ihrer Pflegekasse zum genauen Verfahren und ob es ein Antragsformular gibt.</li>\n\t<li>Den Antrag auf Zuschuss für wohnumfeldverbessernde Maßnahmen können Sie zum Beispiel per Post stellen sowie – bei vielen Pflegekassen – persönlich in der Geschäftsstelle abgeben oder online einreichen.</li>\n\t<li>Die Pflegekasse prüft den Antrag. Sie darf nur Kosten übernehmen, die notwendig und wirtschaftlich sind.</li>\n\t<li>Warten Sie den Bescheid der Pflegekasse ab, bevor Sie mit der Anpassungs- oder Umbaumaßnahme beginnen. Etwaige mietrechtliche Fragen müssen Sie eigenverantwortlich klären und gegebenenfalls die Zustimmung der Vermieterin oder des Vermieters einholen.</li>\n\t<li>Wenn die Maßnahme abgeschlossen ist und die entstandenen Kosten belegt werden können, zum Beispiel durch eine Handwerkerrechnung, überweist die Pflegekasse Ihnen den Zuschuss.</li>\n</ul>",
+            "title": "Verfahrensablauf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "25",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Widerspruch</li>\n\t<li>Klage vor dem Sozialgericht<br>\n\t&#xa0;</li>\n</ul>",
+            "title": "Rechtsbehelf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "95",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Die Bearbeitung dauert normalerweise etwa 2 bis 8 Werktage.<br>\nFür eine schnelle Bearbeitung und Entscheidung müssen Ihrer Pflegekasse die notwendigen Informationen sowie gegebenenfalls erforderliche Unterlagen vollständig und aussagekräftig vorliegen.&#xa0;<br>\nDie Pflegekasse entscheidet über Anträge zeitnah.<br>\nBitte beachten Sie, dass es sich bei der angegebenen Bearbeitungsdauer um einen Durchschnittswert aller Pflegekassen handelt. Sie kann im Einzelfall abweichen.<br>\nDie exakte Bearbeitungsdauer hängt darüber hinaus von der Komplexität des Einzelfalls ab und kann sich entsprechend verlängern. Gleiches gilt, wenn Dokumente oder Unterlagen per Post an Sie oder Ihre Pflegekasse versandt werden.<br>\nGegebenenfalls muss der Medizinische Dienst eingebunden werden. Dieser benötigt für die Bearbeitung Ihres Anliegens zusätzlich bis zu 5 Wochen.&#xa0;</p>",
+            "title": "Bearbeitungsdauer",
+            "xZufiCategory": "BEARBEITUNGSDAUER"
+          }
+        ],
+        "externalLastUpdate": "2026-09-16T11:30:12.047Z",
+        "id": "B100019.LB.581678",
+        "languageCode": "de",
+        "languageComplete": { "en": false },
+        "lastUpdate": "2026-12-01T01:01:21.318918576Z",
+        "leikakeys": ["99106013080001"],
+        "name": "Zuschuss für wohnumfeldverbessernde Maßnahmen in der Pflegeversicherung beantragen",
+        "onlineServiceLinks": [
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.131734435",
+            "levelOfConfidence": "00",
+            "replace": false,
+            "title": "Kostenübernahme für wohnumfeldverbessernde Maßnahmen online beantragen",
+            "uri": "https://bundesportal.gkv-spitzenverband.de/?ID=33",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          }
+        ],
+        "organisationIds": [],
+        "sdgInformation": [
+          {
+            "id": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1_2_0000000",
+            "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+            "version": "2",
+            "code": "0000000",
+            "key": {
+              "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+              "version": "2",
+              "code": "0000000"
+            },
+            "comments": {},
+            "texts": { "de": "nicht SDG-relevant", "en": "not SDG relevant" },
+            "values": [{ "key": "EU-code", "locale": "de" }]
+          }
+        ],
+        "sourcePortals": [
+          {
+            "title": "Wohnumfeldverbessernde Maßnahmen Gewährung von Zuschüssen",
+            "uri": "https://fimportal.de/detail/L/99106013080001",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "Zuschuss für wohnumfeldverbessernde Maßnahmen in der Pflegeversicherung beantragen",
+          "Wohnumfeldverbessernde Maßnahmen Gewährung von Zuschüssen",
+          "pflegeperson",
+          "häuslich",
+          "duschen",
+          "pflegealltag",
+          "umbaumaßnahmen",
+          "pflegekasse",
+          "zuschuss",
+          "einbau",
+          "pflegebedürftig",
+          "bodengleiche",
+          "Pflege-WG",
+          "wohnumfeldverbessernde",
+          "pflegekraft",
+          "wohnumfeldverbesserung",
+          "verbreiter",
+          "maßnahme",
+          "pflegegrad",
+          "rampe",
+          "gewähr währung",
+          "pflegen",
+          "pflegeversicherung",
+          "tür",
+          "treppenlift",
+          "beantragen"
+        ],
+        "synonyms": [
+          "Pflegebedürftige",
+          "Umbaumaßnahmen",
+          "wohnumfeldverbessernde Maßnahmen",
+          "Häusliche Pflege",
+          "Pflegeversicherung",
+          "Treppenlift",
+          "häusliche Pflege",
+          "Pflegealltag",
+          "Pflegeperson",
+          "Pflegegrad",
+          "Verbreiterung Türen",
+          "bodengleiche Dusche",
+          "Einbau Rampe",
+          "Wohnumfeldverbesserung",
+          "Pflegekasse",
+          "Pflege-WG",
+          "Pflegekraft"
+        ],
+        "teaser": "<p>Wenn Sie pflegebedürftig sind, kann es erforderlich sein, das Wohnumfeld an Ihre individuellen Belange anzupassen. Sie können bei Ihrer Pflegekasse finanzielle Unterstützung für nötige Anpassungen und Umbauten beantragen.</p>",
+        "timestamp": "2026-12-01T01:01:21.318918576Z",
+        "typing": [
+          {
+            "code": "1",
+            "name": "Regelungs- und Vollzugskompetenz auf Bundesebene",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      },
+      {
+        "addressees": ["Bürger"],
+        "ars": ["000000000000"],
+        "arsFederalstate": ["00"],
+        "availableLanguages": ["de", "en"],
+        "description": "<p>Das Haushaltsscheck-Verfahren ist ein vereinfachtes Melde- und Beitragsverfahren zur Sozialversicherung für Privathaushalte. Mit dem Haushaltsscheck melden Sie eine Haushaltshilfe auf Minijob-Basis an. Sie können den Haushaltsscheck auch für Änderungen im Beschäftigungsverhältnis oder zur Abmeldung nutzen. Minijobs in Privathaushalten sind eine spezielle Form der geringfügigen Beschäftigung. Sie werden staatlich durch niedrige Sozialabgaben, eine pauschale Lohnsteuer und eine Steuerermäßigung besonders gefördert.</p>\n\n<p>Mit den Angaben zur Beschäftigung und zum Arbeitsentgelt, die Sie mit dem Haushaltsscheck übermitteln, berechnet die Minijob-Zentrale die</p>\n\n<ul>\n\t<li>Sozialversicherungsbeiträge,</li>\n\t<li>Umlagen und</li>\n\t<li>Steuern.</li>\n</ul>\n\n<p>Diese Abgaben werden dann per Lastschrift halbjährlich von Ihrem Konto eingezogen.</p>\n\n\n\n<p>Beschäftigung von Familienangehörigen als Haushaltshilfe:</p>\n\n<p>Wenn Sie einen nahen Verwandten oder eine nahe Verwandte als Haushaltshilfe anmelden, darf es sich nicht um eine familienhafte Mithilfe handeln.</p>\n\n<p>Ein bezahltes Arbeitsverhältnis zwischen Eheleuten ist daher in der Regel nicht möglich. Das gilt auch für Kinder, die im elterlichen Haushalt helfen, solange sie dort wohnen und von den Eltern versorgt werden.</p>\n\n\n\n<p>Halbjahresscheck:</p>\n\n<p>Bei schwankendem Verdienst können Sie einen Halbjahresscheck übermitteln:</p>\n\n<p>Wenn Sie Ihrer Haushaltshilfe das Arbeitsentgelt monatlich in unterschiedlicher Höhe zahlen, müssten Sie rein rechtlich jeweils einen neuen Haushaltsscheck einreichen. Zur Entlastung von dieser bürokratischen Pflicht können Sie einen Halbjahresscheck nutzen. Sie tragen die zutreffenden Monate ein und bescheinigen die wechselnden Verdienste. Wenn Sie bereits bei Ihrer Anmeldung auf dem normalen Haushaltsscheck angeben, dass das gezahlte Arbeitsentgelt monatlich schwankt, erhalten Sie von der Minijob-Zentrale automatisch einen Halbjahresscheck.</p>\n\n\n\n<p>Änderungsscheck:</p>\n\n<p>Mit dem Änderungsscheck teilen Sie der Minijob-Zentrale mit, wenn sich beispielsweise die Höhe des Verdienstes Ihrer Haushaltshilfe, Ihre Bankverbindung oder eine Kontaktadresse ändert.</p>\n\n<p>Die Minijob-Zentrale übernimmt Meldungen, Bescheinigungen und Einzüge, wie zum Beispiel:</p>\n\n<ul>\n\t<li>Meldung der Haushaltshilfe bei Beginn und Ende der Beschäftigung und zum Jahresende an den Träger der Rentenversicherung:\n\t<ul>\n\t\t<li>Die Haushaltshilfe erhält darüber eine schriftliche Mitteilung.</li>\n\t</ul>\n\t</li>\n\t<li>Meldung der Haushaltshilfe und Übermittlung der Daten zum Privathaushalt an die gesetzliche Unfallversicherung</li>\n\t<li>Einzug der Unfallversicherungsbeiträge</li>\n\t<li>Abführung der Pauschsteuer an die Finanzbehörden</li>\n\t<li>Bescheid über die Höhe der einzuziehenden Abgaben für den entsprechenden Abgabenzeitraum\n\t<ul>\n\t\t<li>Bescheinigung nach Ablauf eines Kalenderjahres für das Finanzamt mit folgenden Angaben:\n\t\t<ul>\n\t\t\t<li>Zeitraum, für den Beiträge zur Rentenversicherung gezahlt wurden sowie</li>\n\t\t\t<li>Höhe des im Vorjahr gezahlten Arbeitsentgelts und der darauf entfallenden Abgaben</li>\n\t\t</ul>\n\t\t</li>\n\t</ul>\n\t</li>\n</ul>\n\n\n\n<p>Haushaltsscheck-Rechner:</p>\n\n<ul>\n\t<li>Die Höhe der Abgaben an die Minijob-Zentrale sowie die Ermäßigung der Einkommensteuer können Sie mit dem Haushaltsscheck-Rechner ermitteln.</li>\n\t<li>Für den Privathaushalt betragen die Abgaben des Arbeitgebers oder der Arbeitgeberin an die Minijob-Zentrale seit dem 1. Januar 2026 höchstens 14,62 Prozent des Brutto-Arbeitsentgelts.\n\t<ul>\n\t\t<li>Bei maximaler Verdiensthöhe von 603,00 EUR sind das monatlich 88,16 EUR.</li>\n\t</ul>\n\t</li>\n\t<li>Entscheidet sich die beschäftigte Person für den vollen Beitrag der Rentenversicherungspflicht, wird außerdem ein Anteil ihres Lohns an die Minijob-Zentrale gezahlt.\n\t<ul>\n\t\t<li>Monatlich sind das maximal 82,01 EUR.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p>Genaue Berechnungen ermöglicht Ihnen der Haushaltsscheck-Rechner.</p>",
+        "details": [
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "24",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie eine Haushaltshilfe auf Minijob-Basis beschäftigen, müssen Sie diese im Haushaltsscheck-Verfahren bei der Minijob-Zentrale anmelden.</p>",
+            "title": "Kurzinfo",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "23",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Ansprechpunkt",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "06",
+            "links": [],
+            "replace": false,
+            "text": "<p>Das Haushaltsscheck-Verfahren ist ein vereinfachtes Melde- und Beitragsverfahren zur Sozialversicherung für Privathaushalte. Mit dem Haushaltsscheck melden Sie eine Haushaltshilfe auf Minijob-Basis an. Sie können den Haushaltsscheck auch für Änderungen im Beschäftigungsverhältnis oder zur Abmeldung nutzen. Minijobs in Privathaushalten sind eine spezielle Form der geringfügigen Beschäftigung. Sie werden staatlich durch niedrige Sozialabgaben, eine pauschale Lohnsteuer und eine Steuerermäßigung besonders gefördert.</p>\n\n<p>Mit den Angaben zur Beschäftigung und zum Arbeitsentgelt, die Sie mit dem Haushaltsscheck übermitteln, berechnet die Minijob-Zentrale die</p>\n\n<ul>\n\t<li>Sozialversicherungsbeiträge,</li>\n\t<li>Umlagen und</li>\n\t<li>Steuern.</li>\n</ul>\n\n<p>Diese Abgaben werden dann per Lastschrift halbjährlich von Ihrem Konto eingezogen.</p>\n\n\n\n<p>Beschäftigung von Familienangehörigen als Haushaltshilfe:</p>\n\n<p>Wenn Sie einen nahen Verwandten oder eine nahe Verwandte als Haushaltshilfe anmelden, darf es sich nicht um eine familienhafte Mithilfe handeln.</p>\n\n<p>Ein bezahltes Arbeitsverhältnis zwischen Eheleuten ist daher in der Regel nicht möglich. Das gilt auch für Kinder, die im elterlichen Haushalt helfen, solange sie dort wohnen und von den Eltern versorgt werden.</p>\n\n\n\n<p>Halbjahresscheck:</p>\n\n<p>Bei schwankendem Verdienst können Sie einen Halbjahresscheck übermitteln:</p>\n\n<p>Wenn Sie Ihrer Haushaltshilfe das Arbeitsentgelt monatlich in unterschiedlicher Höhe zahlen, müssten Sie rein rechtlich jeweils einen neuen Haushaltsscheck einreichen. Zur Entlastung von dieser bürokratischen Pflicht können Sie einen Halbjahresscheck nutzen. Sie tragen die zutreffenden Monate ein und bescheinigen die wechselnden Verdienste. Wenn Sie bereits bei Ihrer Anmeldung auf dem normalen Haushaltsscheck angeben, dass das gezahlte Arbeitsentgelt monatlich schwankt, erhalten Sie von der Minijob-Zentrale automatisch einen Halbjahresscheck.</p>\n\n\n\n<p>Änderungsscheck:</p>\n\n<p>Mit dem Änderungsscheck teilen Sie der Minijob-Zentrale mit, wenn sich beispielsweise die Höhe des Verdienstes Ihrer Haushaltshilfe, Ihre Bankverbindung oder eine Kontaktadresse ändert.</p>\n\n<p>Die Minijob-Zentrale übernimmt Meldungen, Bescheinigungen und Einzüge, wie zum Beispiel:</p>\n\n<ul>\n\t<li>Meldung der Haushaltshilfe bei Beginn und Ende der Beschäftigung und zum Jahresende an den Träger der Rentenversicherung:\n\t<ul>\n\t\t<li>Die Haushaltshilfe erhält darüber eine schriftliche Mitteilung.</li>\n\t</ul>\n\t</li>\n\t<li>Meldung der Haushaltshilfe und Übermittlung der Daten zum Privathaushalt an die gesetzliche Unfallversicherung</li>\n\t<li>Einzug der Unfallversicherungsbeiträge</li>\n\t<li>Abführung der Pauschsteuer an die Finanzbehörden</li>\n\t<li>Bescheid über die Höhe der einzuziehenden Abgaben für den entsprechenden Abgabenzeitraum\n\t<ul>\n\t\t<li>Bescheinigung nach Ablauf eines Kalenderjahres für das Finanzamt mit folgenden Angaben:\n\t\t<ul>\n\t\t\t<li>Zeitraum, für den Beiträge zur Rentenversicherung gezahlt wurden sowie</li>\n\t\t\t<li>Höhe des im Vorjahr gezahlten Arbeitsentgelts und der darauf entfallenden Abgaben</li>\n\t\t</ul>\n\t\t</li>\n\t</ul>\n\t</li>\n</ul>\n\n\n\n<p>Haushaltsscheck-Rechner:</p>\n\n<ul>\n\t<li>Die Höhe der Abgaben an die Minijob-Zentrale sowie die Ermäßigung der Einkommensteuer können Sie mit dem Haushaltsscheck-Rechner ermitteln.</li>\n\t<li>Für den Privathaushalt betragen die Abgaben des Arbeitgebers oder der Arbeitgeberin an die Minijob-Zentrale seit dem 1. Januar 2026 höchstens 14,62 Prozent des Brutto-Arbeitsentgelts.\n\t<ul>\n\t\t<li>Bei maximaler Verdiensthöhe von 603,00 EUR sind das monatlich 88,16 EUR.</li>\n\t</ul>\n\t</li>\n\t<li>Entscheidet sich die beschäftigte Person für den vollen Beitrag der Rentenversicherungspflicht, wird außerdem ein Anteil ihres Lohns an die Minijob-Zentrale gezahlt.\n\t<ul>\n\t\t<li>Monatlich sind das maximal 82,01 EUR.</li>\n\t</ul>\n\t</li>\n</ul>\n\n<p>Genaue Berechnungen ermöglicht Ihnen der Haushaltsscheck-Rechner.</p>",
+            "title": "Beschreibung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "09",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Sie halten durchschnittlich die Entgeltgrenze für geringfügig Beschäftigte ein\n\t<ul>\n\t\t<li>603,00 EUR monatlich</li>\n\t</ul>\n\t</li>\n\t<li>Sie sind ein privater Haushalt.</li>\n\t<li>Es handelt sich um haushaltsnahe Arbeiten, die normalerweise Angehörige des Haushalts erledigen, wie zum Beispiel\n\t<ul>\n\t\t<li>kochen,</li>\n\t\t<li>putzen,</li>\n\t\t<li>Wäsche waschen,</li>\n\t\t<li>bügeln,</li>\n\t\t<li>einkaufen,</li>\n\t\t<li>Gartenarbeiten,</li>\n\t\t<li>Betreuung von Tieren,</li>\n\t\t<li>Betreuung von Kindern, Senioren, kranken&#xa0;oder pflegebedürftigen Menschen sowie von Menschen mit Behinderung.</li>\n\t</ul>\n\t</li>\n</ul>",
+            "title": "Voraussetzungen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "08",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Formular “Haushaltsscheck für Privathaushalte“ beziehungsweise „Halbjahresscheck für Privathaushalte“</li>\n</ul>",
+            "title": "Erforderliche Unterlagen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "98",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Es fallen keine Kosten an.</p>",
+            "title": "Kosten & Gebühren",
+            "xZufiCategory": "KOSTEN"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "97",
+            "details": [],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "<p>Fälligkeitstermine zum Nachweisen der Beitragszahlungen von Sozialabgaben bei gleichbleibendem Verdienst: </p>\n\n<ul>\n\t<li>am 31. Juli für das erste Halbjahr und</li>\n\t<li>am 31. Januar für das zurückliegende zweite Halbjahr.</li>\n</ul>\n\n<p>Fälligkeitstermine für den Halbjahrescheck zum Nachweisen der Beitragszahlungen von Sozialabgaben bei monatlich schwankenden Verdiensten:</p>\n\n<ul>\n\t<li>bis 30. Juni für das erste Halbjahr und</li>\n\t<li>bis 31. Dezember für das zweite Halbjahr.</li>\n</ul>",
+            "title": "Fristen",
+            "xZufiCategory": "FRIST"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "16",
+            "links": [],
+            "replace": false,
+            "text": "<p>Wenn Sie die Beschäftigung bei der Minijob-Zentrale nicht melden, kann dies mit einer Geldbuße bis zu einer Höhe von 5.000 EUR geahndet werden.</p>",
+            "title": "Hinweise (Besonderheiten)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "15",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Informationen zu Minijobs im Privathaushalt auf der Internetseite der Minijob-Zentrale",
+                "uri": "https://www.minijob-zentrale.de/DE/fuer-haushalte/vorteile-fuer-haushalte/detailseite.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Haushaltsscheck-Rechner auf der Internetseite der Minijob-Zentrale",
+                "uri": "https://www.minijob-zentrale.de/DE/fuer-haushalte/haushaltsscheckrechner"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Haushaltsjob-Börse für Beschäftigungen im Privathaushalt (kostenlose Stellenbörse der Minijob-Zentrale)",
+                "uri": "https://www.haushaltsjob-boerse.de/"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "Muster-Arbeitsvertrag für geringfügig entlohnte Beschäftigte in Privathaushalten",
+                "uri": "https://www.minijob-zentrale.de/SharedDocs/Downloads/DE/Formulare/privat/muster-arbeitsvertrag-privathaushalt.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "weiterführende Informationen",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "07",
+            "links": [
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 8 Sozialgesetzbuch Viertes Buch (SGB IV)",
+                "uri": "https://www.gesetze-im-internet.de/sgb_4/__8.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 8a Sozialgesetzbuch Viertes Buch (SGB IV)",
+                "uri": "https://www.gesetze-im-internet.de/sgb_4/__8a.html"
+              },
+              {
+                "dynamicParameters": [],
+                "replace": false,
+                "title": "§ 28a Absatz 7 Sozialgesetzbuch Viertes Buch (SGB IV)",
+                "uri": "https://www.gesetze-im-internet.de/sgb_4/__28a.html"
+              }
+            ],
+            "replace": false,
+            "text": "",
+            "title": "Rechtsgrundlage(n)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "18",
+            "links": [],
+            "replace": false,
+            "text": "<p>Deutsche Rentenversicherung Knappschaft-Bahn-See – Minijob-Zentrale</p>",
+            "title": "Urheber",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": false,
+            "placeholder": true,
+            "additionalInformation": [],
+            "code": "22",
+            "links": [],
+            "replace": false,
+            "text": "nicht angegeben",
+            "title": "Zuständige Stelle",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "02",
+            "links": [],
+            "replace": false,
+            "text": "Haushaltsscheck für Minijobs in Privathaushalten Durchführung",
+            "title": "Leistungsbezeichnung",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "03",
+            "links": [],
+            "replace": false,
+            "text": "Beschäftigung einer Haushaltshilfe und andere haushaltsnahe Dienstleistungen auf Minijob-Basis melden",
+            "title": "Leistungsbezeichnung II (Leistungsname)",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "11",
+            "links": [],
+            "replace": false,
+            "text": "<p>Sie können Ihre Haushaltshilfe online, telefonisch oder per Post anmelden.</p>\n\n<p>Wenn Sie Ihre Haushaltshilfe online anmelden: </p>\n\n<ul>\n\t<li>Rufen Sie den Onlinedienst zur Anmeldung Ihrer Haushaltshilfe auf der Internetseite der Minijob-Zentrale auf</li>\n\t<li>Füllen Sie das Formular aus</li>\n\t<li>Senden Sie das Formular ab</li>\n\t<li>Sie erhalten eine Bestätigung</li>\n</ul>\n\n<p>Wenn Sie Ihre Haushaltshilfe per Post anmelden: </p>\n\n<ul>\n\t<li>Rufen Sie das Formular zur Anmeldung Ihrer Haushaltshilfe auf der Internetseite der Minijob-Zentrale auf.</li>\n\t<li>Laden Sie das Formular herunter</li>\n\t<li>Drucken Sie das Formular aus. </li>\n\t<li>Füllen Sie das Formular aus und unterschreiben es. </li>\n\t<li>Senden Sie das Formular per Post an die Minijob-Zentrale</li>\n</ul>\n\n<p>Alternativ können Sie Ihre Haushaltshilfe telefonisch bei der Minijob-Zentrale anmelden. </p>\n\n<ul>\n\t<li>die Mitarbeiter der Minijob-Zentrale nehmen am Telefon alle notwendigen Daten für die Anmeldung auf</li>\n\t<li>Sie erhalten eine Bestätigung über die gemeldeten Daten </li>\n</ul>\n\n<p>Bei erstmaliger Anmeldung einer Haushaltshilfe erhalten Sie von der Minijob-Zentrale als Arbeitgeber oder Arbeitgeberin eine Betriebsnummer. Diese gilt auch für alle folgenden Meldungen sowie für weitere Beschäftigungen. Sie sollten die Betriebsnummer gut aufbewahren. </p>\n\n<p>Über den Minijob-Manager können Sie Ihre angemeldeten Minijobs verwalten:</p>\n\n<ul>\n\t<li>Registrieren Sie sich zunächst mit der Angabe Ihrer Betriebsnummer beim Minijob-Manager auf der Internetseite der Minijob-Zentrale </li>\n\t<li>Laden Sie alle zukünftigen Anträge, Bescheinigungen oder Meldungen direkt über den Minijob-Manager hoch </li>\n\t<li>Über Ihr Postfach im Minijob-Manager können Sie Mitteilungen empfangen. </li>\n</ul>\n\n<p>Hinweis: Die Rentenversicherungsnummer der Haushaltshilfe vergibt die Deutsche Rentenversicherung (DRV). Ist diese nicht bekannt, tragen Sie im Haushaltsscheck Geburtsname, Geburtsdatum, Geschlecht und Geburtsort der beschäftigten Person ein. </p>",
+            "title": "Verfahrensablauf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_module",
+            "filled": true,
+            "placeholder": false,
+            "additionalInformation": [],
+            "code": "25",
+            "links": [],
+            "replace": false,
+            "text": "<ul>\n\t<li>Widerspruch\n\t<ul>\n\t\t<li>Weitere Informationen, wie Sie Widerspruch einlegen, finden Sie im Bescheid.</li>\n\t</ul>\n\t</li>\n</ul>",
+            "title": "Rechtsbehelf",
+            "xZufiCategory": "TEXT_MODUL"
+          },
+          {
+            "@type": "_moduleDetail",
+            "filled": true,
+            "code": "95",
+            "details": [
+              {
+                "@type": "_module",
+                "filled": true,
+                "placeholder": false,
+                "additionalInformation": [],
+                "code": "95",
+                "links": [],
+                "replace": false,
+                "text": "2 - 4 Wochen",
+                "title": "",
+                "xZufiCategory": "BEARBEITUNGSDAUER"
+              }
+            ],
+            "links": [],
+            "placeholder": false,
+            "replace": false,
+            "text": "",
+            "title": "Bearbeitungsdauer",
+            "xZufiCategory": "BEARBEITUNGSDAUER"
+          }
+        ],
+        "externalLastUpdate": "2026-06-26T07:37:46.096Z",
+        "id": "B100019.LB.644070",
+        "languageCode": "de",
+        "languageComplete": { "en": false },
+        "lastUpdate": "2026-12-01T01:01:34.077057786Z",
+        "leikakeys": ["99114024058000"],
+        "name": "Beschäftigung einer Haushaltshilfe und andere haushaltsnahe Dienstleistungen auf Minijob-Basis melden",
+        "onlineServiceLinks": [
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.103671918",
+            "levelOfConfidence": "15",
+            "replace": false,
+            "title": "Haushaltshilfe online anmelden",
+            "uri": "https://www.minijob-zentrale.de/DE/service/formulare/haushaltshilfe-anmelden/_node.html",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          },
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.103671919",
+            "levelOfConfidence": "15",
+            "replace": false,
+            "title": "Änderungsscheck online übermitteln",
+            "uri": "https://www.minijob-zentrale.de/DE/service/formulare/aenderungsscheck/1-schritt1/_node.html",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          },
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.103671929",
+            "levelOfConfidence": "15",
+            "replace": false,
+            "title": "Halbjahresscheck online übermitteln",
+            "uri": "https://www.minijob-zentrale.de/DE/service/formulare/halbjahrescheck/1-schritt1/_node.html",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          },
+          {
+            "dynamicParameters": [],
+            "executionLanguages": ["de"],
+            "executionNationalities": [],
+            "id": "B100019.OD.113404723",
+            "levelOfConfidence": "20",
+            "replace": false,
+            "title": "Minijob-Manager",
+            "uri": "https://www.minijob-manager.de/startseite",
+            "validFrom": "1970-01-01",
+            "validTo": "2999-12-31",
+            "validityPeriods": [
+              { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+            ]
+          }
+        ],
+        "organisationIds": [],
+        "sdgInformation": [
+          {
+            "id": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1_2_2020100",
+            "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+            "version": "2",
+            "code": "2020100",
+            "key": {
+              "uri": "urn:xoev-de:fim:codeliste:xzufi.sdginformationsbereich1",
+              "version": "2",
+              "code": "2020100"
+            },
+            "comments": {},
+            "texts": {
+              "de": "Gesetzlich oder durch Rechtsverordnung geregelte Beschäftigungsbedingungen einschließlich Arbeitsstunden, bezahlter Urlaub, Urlaubsansprüche, Rechte und Pflichten in Bezug auf Überstunden, Gesundheitskontrollen, Beendigung von Verträgen, Kündigung oder Entlassungen)",
+              "en": "terms of employment stipulated by law or statutory instrument (including working hours, paid leave, holiday entitlements, rights and obligations regarding overtime work, health checks, termination of contracts, dismissals and redundancies)"
+            },
+            "values": [{ "key": "EU-code", "value": "K1", "locale": "de" }]
+          }
+        ],
+        "sourcePortals": [
+          {
+            "title": "Haushaltsscheck für Minijobs in Privathaushalten Durchführung",
+            "uri": "https://fimportal.de/detail/L/99114024058000",
+            "replace": false
+          }
+        ],
+        "suggest": [
+          "mensch",
+          "haushaltsnahe",
+          "kinderbetreuung",
+          "babysitterin",
+          "putzmann",
+          "pflegeunterstützung",
+          "tätigkeit",
+          "privathaushalten",
+          "Minijob-Zentrale",
+          "minijobs",
+          "babysitter",
+          "Beschäftigung einer Haushaltshilfe und andere haushaltsnahe Dienstleistungen auf Minijob-Basis melden",
+          "unterstützung",
+          "603-Euro-Job",
+          "durchführung",
+          "putzhilfe",
+          "privathaushalt",
+          "putzfrau",
+          "haushaltsscheck",
+          "hilfe",
+          "behinderung",
+          "hundesitter",
+          "minijobzentrale",
+          "haushaltsscheckverfahen",
+          "haushaltshilfe",
+          "Haushaltsscheck für Minijobs in Privathaushalten Durchführung",
+          "einkaufshilfe",
+          "Minijob-Basis",
+          "gartenhilfe",
+          "dienstleistung",
+          "Haushaltsscheck-Verfahren",
+          "gartenarbeit",
+          "beschäftigung",
+          "verdienstgrenze",
+          "geringfügig",
+          "minijob",
+          "haushalt",
+          "melden",
+          "Mini-Job",
+          "haushaltsjob",
+          "Haushalts-Scheck"
+        ],
+        "synonyms": [
+          "Haushaltsnahe Beschäftigung",
+          "Putzhilfe",
+          "Minijob",
+          "Unterstützung Menschen mit Behinderung",
+          "Putzmann",
+          "Haushaltsscheckverfahen",
+          "Minijob-Zentrale",
+          "603-Euro-Job",
+          "Kinderbetreuung",
+          "Babysitterin",
+          "Putzfrau",
+          "Haushaltshilfe",
+          "Privathaushalt Pflegeunterstützung",
+          "geringfügige Beschäftigung",
+          "Babysitter",
+          "Haushaltsjob",
+          "Gartenarbeit",
+          "Einkaufshilfe",
+          "Minijob mit Verdienstgrenze",
+          "Haushaltsscheck-Verfahren",
+          "Minijobzentrale",
+          "Hilfe im Haushalt",
+          "Hundesitter",
+          "Mini-Job",
+          "Gartenhilfe",
+          "Geringfügige Beschäftigung",
+          "Haushaltsnahe Tätigkeit",
+          "Haushalts-Scheck"
+        ],
+        "teaser": "<p>Wenn Sie eine Haushaltshilfe auf Minijob-Basis beschäftigen, müssen Sie diese im Haushaltsscheck-Verfahren bei der Minijob-Zentrale anmelden.</p>",
+        "timestamp": "2026-12-01T01:01:34.077057786Z",
+        "typing": [
+          {
+            "code": "1",
+            "name": "Regelungs- und Vollzugskompetenz auf Bundesebene",
+            "listURI": "urn:xoev-de:fim:codeliste:xzufi.typisierung",
+            "listVersionID": "20240101"
+          }
+        ],
+        "validFrom": "1970-01-01",
+        "validTo": "2999-12-31",
+        "validityPeriods": [
+          { "validFrom": "1970-01-01", "validTo": "2999-12-31" }
+        ]
+      }
+    ],
+    "empty": false,
+    "first": true,
+    "last": true,
+    "numberOfElements": 7,
+    "pageable": {
+      "unpaged": false,
+      "pageNumber": 0,
+      "paged": true,
+      "pageSize": 100,
+      "offset": 0,
+      "sort": { "sorted": false, "unsorted": true, "empty": true }
+    },
+    "totalElements": 7,
+    "totalPages": 1
+  }
+}
