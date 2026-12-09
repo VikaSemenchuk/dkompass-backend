@@ -5,7 +5,7 @@ import { accessClaimsSchema } from "#schemas";
 
 export const requireAccessToken: RequestHandler = (req, res, next) => {
   const token = req.get("Authorization")?.match(/^Bearer +(\S+)$/i)?.[1];
-console.log(req)
+
   if (!token) {
     throw new AuthError(401, "Not logged in.");
   }
