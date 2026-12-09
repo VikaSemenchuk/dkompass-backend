@@ -2,8 +2,8 @@ import { Router } from "express";
 import { UserProgress } from "#models";
 import {
   pvogIdParamSchema,
-  toggleStepBodySchema,
   updateNavigationBodySchema,
+  updateStepBodySchema,
 } from "#schemas";
 import { resolveOwner, type OwnedRequest } from "../middleware/resolveOwner.ts";
 
@@ -11,16 +11,80 @@ export const progressRoutes = Router();
 
 progressRoutes.use(resolveOwner);
 
+type StoredStepStatus = "in_progress" | "completed";
+
+interface StepProgressLike {
+  pvogId: string;
+  status: StoredStepStatus;
+  updatedAt?: Date | string | null;
+}
+
 interface ProgressDocLike {
   completedSteps?: string[];
+  inProgressSteps?: string[];
+  steps?: StepProgressLike[];
   lastSituationKey?: string | null;
   lastCategoryKey?: string | null;
-  updatedAt?: Date | null;
+  updatedAt?: Date | string | null;
+}
+
+function toIsoStringOrNull(value?: Date | string | null): string | null {
+  if (!value) return null;
+  const date = value instanceof Date ? value : new Date(value);
+  return Number.isNaN(date.getTime()) ? null : date.toISOString();
+}
+
+function buildNormalizedSteps(
+  doc: ProgressDocLike | null | undefined,
+): Array<{ pvogId: string; status: StoredStepStatus; updatedAt: string | null }> {
+  const completedSet = new Set(doc?.completedSteps ?? []);
+  const inProgressSet = new Set(doc?.inProgressSteps ?? []);
+  const fallbackUpdatedAt = toIsoStringOrNull(doc?.updatedAt);
+  const byId = new Map<
+    string,
+    { pvogId: string; status: StoredStepStatus; updatedAt: string | null }
+  >();
+
+  for (const entry of doc?.steps ?? []) {
+    if (!entry?.pvogId) continue;
+    if (entry.status !== "in_progress" && entry.status !== "completed") continue;
+    byId.set(entry.pvogId, {
+      pvogId: entry.pvogId,
+      status: entry.status,
+      updatedAt: toIsoStringOrNull(entry.updatedAt) ?? fallbackUpdatedAt,
+    });
+  }
+
+  // Synthesize missing entries for legacy docs that only stored ID arrays.
+  for (const pvogId of inProgressSet) {
+    if (!completedSet.has(pvogId) && !byId.has(pvogId)) {
+      byId.set(pvogId, {
+        pvogId,
+        status: "in_progress",
+        updatedAt: fallbackUpdatedAt,
+      });
+    }
+  }
+  for (const pvogId of completedSet) {
+    if (!byId.has(pvogId)) {
+      byId.set(pvogId, {
+        pvogId,
+        status: "completed",
+        updatedAt: fallbackUpdatedAt,
+      });
+    }
+  }
+
+  return Array.from(byId.values());
 }
 
 function serializeProgress(doc: ProgressDocLike | null | undefined) {
+  const completedSteps = doc?.completedSteps ?? [];
+  const inProgressSteps = doc?.inProgressSteps ?? [];
   return {
-    completedSteps: doc?.completedSteps ?? [],
+    completedSteps,
+    inProgressSteps,
+    steps: buildNormalizedSteps(doc),
     lastSituationKey: doc?.lastSituationKey ?? null,
     lastCategoryKey: doc?.lastCategoryKey ?? null,
     updatedAt: doc?.updatedAt ?? null,
@@ -45,31 +109,99 @@ progressRoutes.patch("/steps/:pvogId", async (req: OwnedRequest, res) => {
     return;
   }
 
-  const bodyParsed = toggleStepBodySchema.safeParse(req.body);
+  const bodyParsed = updateStepBodySchema.safeParse(req.body);
   if (!bodyParsed.success) {
-    res.status(400).json({ error: "Invalid body. Expected { completed: boolean }." });
+    res.status(400).json({
+      error:
+        "Invalid body. Expected { status: 'not_started' | 'in_progress' | 'completed' } or { completed: boolean }.",
+    });
     return;
   }
 
   const pvogId = pvogParsed.data;
-  const { completed } = bodyParsed.data;
+  const targetStatus =
+    "status" in bodyParsed.data
+      ? bodyParsed.data.status
+      : bodyParsed.data.completed
+        ? "completed"
+        : "not_started";
 
-  const doc = completed
-    ? await UserProgress.findOneAndUpdate(
-        { ownerId: owner.id },
-        {
-          $setOnInsert: { ownerId: owner.id, ownerType: owner.type },
-          $addToSet: { completedSteps: pvogId },
-        },
-        { upsert: true, returnDocument: "after" },
-      ).lean()
-    : await UserProgress.findOneAndUpdate(
-        { ownerId: owner.id },
-        { $pull: { completedSteps: pvogId } },
-        { returnDocument: "after" },
-      ).lean();
+  let doc = await UserProgress.findOne({ ownerId: owner.id });
+  if (!doc) {
+    if (targetStatus === "not_started") {
+      res.json(serializeProgress(null));
+      return;
+    }
+    doc = new UserProgress({
+      ownerId: owner.id,
+      ownerType: owner.type,
+      completedSteps: [],
+      inProgressSteps: [],
+      steps: [],
+    });
+  }
 
-  res.json(serializeProgress(doc));
+  const nextCompleted = (doc.completedSteps ?? []).filter((id) => id !== pvogId);
+  const nextInProgress = (doc.inProgressSteps ?? []).filter(
+    (id) => id !== pvogId,
+  );
+  const fallbackDate = doc.updatedAt instanceof Date ? doc.updatedAt : new Date();
+
+  const stepsById = new Map<
+    string,
+    { pvogId: string; status: StoredStepStatus; updatedAt: Date }
+  >();
+  for (const entry of doc.steps ?? []) {
+    if (!entry?.pvogId || entry.pvogId === pvogId) continue;
+    if (entry.status !== "in_progress" && entry.status !== "completed") continue;
+    stepsById.set(entry.pvogId, {
+      pvogId: entry.pvogId,
+      status: entry.status,
+      updatedAt: entry.updatedAt instanceof Date ? entry.updatedAt : fallbackDate,
+    });
+  }
+
+  for (const id of nextInProgress) {
+    if (!stepsById.has(id)) {
+      stepsById.set(id, {
+        pvogId: id,
+        status: "in_progress",
+        updatedAt: fallbackDate,
+      });
+    }
+  }
+  for (const id of nextCompleted) {
+    if (!stepsById.has(id)) {
+      stepsById.set(id, {
+        pvogId: id,
+        status: "completed",
+        updatedAt: fallbackDate,
+      });
+    }
+  }
+
+  if (targetStatus === "completed") {
+    nextCompleted.push(pvogId);
+    stepsById.set(pvogId, {
+      pvogId,
+      status: "completed",
+      updatedAt: new Date(),
+    });
+  } else if (targetStatus === "in_progress") {
+    nextInProgress.push(pvogId);
+    stepsById.set(pvogId, {
+      pvogId,
+      status: "in_progress",
+      updatedAt: new Date(),
+    });
+  }
+
+  doc.completedSteps = nextCompleted;
+  doc.inProgressSteps = nextInProgress;
+  doc.set("steps", Array.from(stepsById.values()));
+  await doc.save();
+
+  res.json(serializeProgress(doc.toObject()));
 });
 
 progressRoutes.patch("/navigation", async (req: OwnedRequest, res) => {
@@ -90,6 +222,8 @@ progressRoutes.patch("/navigation", async (req: OwnedRequest, res) => {
         ownerId: owner.id,
         ownerType: owner.type,
         completedSteps: [],
+        inProgressSteps: [],
+        steps: [],
       },
       $set: {
         lastSituationKey: parsed.data.lastSituationKey,
