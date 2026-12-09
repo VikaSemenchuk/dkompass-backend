@@ -134,3 +134,19 @@ export const logout: RequestHandler = async (req, res) => {
   clearRefreshCookie(res);
   res.status(204).end();
 };
+
+// ---------me---------
+
+export const me: RequestHandler = async (req, res) => {
+  if (!req.user) { 
+        throw new AuthError(401, "Authentication required.");
+    }
+
+    const user = await User.findById(req.user.id).select("email role")
+
+  if (!user) {
+    throw new AuthError(401, "Not logged in.");
+  }
+
+  res.json({ id: user._id.toHexString(), email: user.email, role: user.role });
+};
