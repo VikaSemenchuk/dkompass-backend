@@ -1,0 +1,62 @@
+[
+  {
+    "id": "category.weiterbildung",
+    "name": "Weiterbildung",
+    "description": "Man lernt nie aus! Weiterbildung, Umschulung, ein nachgeholter Schulabschluss oder ein nebenberufliches Studium können Ihre Karriereoptionen verbessern. Doch wie funktioniert berufliche Weiterbildung und welche finanzielle Unterstützung gibt es? Hier finden Sie Informationen zum Thema Weiterbildung und Umschulung.",
+    "intentExamples": [
+      "Ich möchte mich beruflich weiterbilden.",
+      "Welche Weiterbildung passt zu mir?",
+      "Ich möchte mich umschulen lassen.",
+      "Wie kann ich einen Schulabschluss nachholen?",
+      "Gibt es finanzielle Unterstützung für meine Weiterbildung?",
+      "Ich möchte neben dem Beruf studieren.",
+      "Wo finde ich eine passende Weiterbildung?"
+    ],
+    "parentId": "situation.arbeit"
+  },
+  {
+    "id": "category.jobsuche-arbeitslosigkeit",
+    "name": "Jobsuche und Arbeitslosigkeit",
+    "description": "Verliert man seine Arbeitsstelle, stellen sich viele Fragen. Habe ich Anspruch auf Arbeitslosengeld? Wo muss ich mich melden? Wie bin ich versichert? Wo bekomme ich Unterstützung bei der Jobsuche? Hier finden Sie Informationen und Unterstützung rund um das Thema Arbeitslosigkeit und Arbeitssuche.",
+    "intentExamples": [
+      "Ich suche einen neuen Arbeitsplatz.",
+      "Ich bin arbeitslos geworden.",
+      "Wo muss ich mich arbeitslos melden?",
+      "Habe ich Anspruch auf Arbeitslosengeld?",
+      "Ich brauche Unterstützung bei der Jobsuche.",
+      "Wie finde ich eine passende Arbeitsstelle?",
+      "Welche Hilfe gibt es bei der beruflichen Orientierung?"
+    ],
+    "parentId": "situation.arbeit"
+  },
+  {
+    "id": "category.anerkennung-auslaendischer-berufsqualifikationen",
+    "name": "Anerkennung ausländischer Berufsqualifikationen",
+    "description": "Sie haben Ihre berufliche Qualifikation im Ausland erworben und wollen in Deutschland in Ihrem Beruf arbeiten? Hier erfahren Sie, was für die Anerkennung und Gleichstellung ausländischer Berufs- und Bildungsabschlüsse zu tun ist.",
+    "intentExamples": [
+      "Ich möchte meinen ausländischen Berufsabschluss anerkennen lassen.",
+      "Wie kann ich meine Ausbildung aus dem Ausland anerkennen lassen?",
+      "Wo beantrage ich die Anerkennung meiner Qualifikation?",
+      "Wird mein ausländischer Abschluss in Deutschland anerkannt?",
+      "Welche Unterlagen brauche ich für die Anerkennung?",
+      "Ich möchte mit meinem ausländischen Abschluss in Deutschland arbeiten.",
+      "Was kann ich tun, wenn mein Berufsabschluss nur teilweise anerkannt wird?"
+    ],
+    "parentId": "situation.arbeit"
+  },
+  {
+    "id": "category.berufszulassungen-berechtigungen",
+    "name": "Berufszulassungen und Berechtigungen",
+    "description": "Sie möchten in einem Beruf arbeiten, für den eine Zulassung oder Erlaubnis erforderlich ist? Hier finden Sie alle notwendigen Informationen zu Ihrem Anliegen.",
+    "intentExamples": [
+      "Welche Zulassung brauche ich für meinen Beruf?",
+      "Ich möchte eine Berufserlaubnis beantragen.",
+      "Für meinen Beruf ist eine besondere Berechtigung erforderlich.",
+      "Wie bekomme ich die Erlaubnis, in diesem Beruf zu arbeiten?",
+      "Welche Voraussetzungen gelten für meine Berufszulassung?",
+      "Wo kann ich meine berufliche Erlaubnis beantragen?",
+      "Ich möchte prüfen, ob mein Beruf zulassungspflichtig ist."
+    ],
+    "parentId": "situation.arbeit"
+  }
+]
