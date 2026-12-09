@@ -1,0 +1,77 @@
+[
+  {
+    "id": "category.adoption-pflegekinder",
+    "name": "Adoption und Pflegekinder",
+    "description": "Eine Person möchte ein Kind adoptieren, ein Pflegekind aufnehmen oder benötigt Informationen zu den Voraussetzungen, zum Verfahren und zu den zuständigen Beratungsstellen.",
+    "intentExamples": [
+      "Ich möchte ein Kind adoptieren.",
+      "Wie kann ich ein Pflegekind aufnehmen?",
+      "Welche Voraussetzungen muss ich für eine Adoption erfüllen?",
+      "Wo kann ich mich zur Adoption beraten lassen?",
+      "Welche Unterstützung gibt es für Pflegeeltern?",
+      "Ich möchte Pflegeeltern werden.",
+      "Wie läuft ein Adoptionsverfahren ab?"
+    ],
+    "parentId": "situation.familie"
+  },
+  {
+    "id": "category.kinderbetreuung",
+    "name": "Kinderbetreuung",
+    "description": "Eine Person sucht Betreuung für ein Kind oder benötigt Orientierung zu Kindertagesstätten, Kindergärten, Horten, Ganztagsangeboten und den damit verbundenen Kosten und Fördermöglichkeiten.",
+    "intentExamples": [
+      "Ich brauche einen Kindergartenplatz.",
+      "Wie finde ich eine Kita für mein Kind?",
+      "Welche Betreuungsangebote gibt es für Kinder?",
+      "Was kostet die Kinderbetreuung?",
+      "Ich suche einen Hortplatz für mein Kind.",
+      "Welche Unterstützung gibt es für die Kita-Gebühren?",
+      "Mein Kind soll eine Ganztagsbetreuung besuchen."
+    ],
+    "parentId": "situation.familie"
+  },
+  {
+    "id": "category.eheschliessung",
+    "name": "Eheschließung",
+    "description": "Eine Person möchte heiraten oder benötigt Informationen zur Anmeldung der Eheschließung, zu erforderlichen Nachweisen, zur Namensführung und zu den zuständigen Standesämtern.",
+    "intentExamples": [
+      "Ich möchte heiraten.",
+      "Wie melde ich eine Eheschließung an?",
+      "Welche Unterlagen brauche ich für die Hochzeit?",
+      "Wo können wir unsere Eheschließung anmelden?",
+      "Kann ich nach der Hochzeit meinen Namen ändern?",
+      "Welche Voraussetzungen gelten für eine Eheschließung?",
+      "Wir möchten einen Termin beim Standesamt vereinbaren."
+    ],
+    "parentId": "situation.familie"
+  },
+  {
+    "id": "category.scheidung",
+    "name": "Scheidung",
+    "description": "Eine Person möchte sich scheiden lassen oder benötigt Informationen zum Scheidungsverfahren, zur Anerkennung ausländischer Scheidungsurteile sowie zu Unterhalt und Vermögensaufteilung.",
+    "intentExamples": [
+      "Ich möchte mich scheiden lassen.",
+      "Wie läuft eine Scheidung ab?",
+      "Was muss ich für die Scheidung tun?",
+      "Wie wird ein Scheidungsurteil aus dem Ausland anerkannt?",
+      "Wer ist für Unterhaltsansprüche zuständig?",
+      "Wie werden Hausrat und Vermögen bei der Scheidung aufgeteilt?",
+      "Welche Unterlagen brauche ich für die Scheidung?"
+    ],
+    "parentId": "situation.familie"
+  },
+  {
+    "id": "category.trennung-kind",
+    "name": "Trennung mit Kind",
+    "description": "Eine Person oder Familie benötigt Unterstützung bei einer Trennung mit Kindern, insbesondere zu Sorgerecht, Umgangsrecht, Unterhalt, Namensführung und Hilfen für getrennt erziehende oder alleinerziehende Eltern.",
+    "intentExamples": [
+      "Wir haben uns getrennt und haben ein gemeinsames Kind.",
+      "Wer bekommt das Sorgerecht für unser Kind?",
+      "Wie wird das Umgangsrecht geregelt?",
+      "Ich brauche Unterstützung als alleinerziehender Elternteil.",
+      "Wer muss nach der Trennung Kindesunterhalt zahlen?",
+      "Kann mein Kind nach der Trennung meinen Namen bekommen?",
+      "Welche Hilfen gibt es für getrennt erziehende Eltern?"
+    ],
+    "parentId": "situation.familie"
+  }
+]

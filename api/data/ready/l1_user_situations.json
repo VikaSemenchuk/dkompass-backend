@@ -1,0 +1,71 @@
+[
+  {
+    "id": "situation.umzug-wohnen",
+    "name": "Umzug und Wohnen",
+    "description": "Egal ob Sie zur Miete wohnen, eine Wohnung oder ein eigenes Haus besitzen oder einen Umzug planen, hier finden Sie Informationen rund ums Thema Wohnen und Umzug.",
+    "intentExamples": [
+      "Ich ziehe nach Rheinland-Pfalz.",
+      "Ich bin gerade umgezogen. Was muss ich erledigen?",
+      "Ich suche eine Wohnung.",
+      "Ich finde keine Wohnung und brauche Hilfe.",
+      "Ich habe Probleme mit meinem Vermieter.",
+      "Welche Behörden muss ich nach meinem Umzug informieren?",
+      "Ich brauche Unterstützung bei meiner Wohnsituation."
+    ]
+  },
+  {
+    "id": "situation.migration-integration",
+    "name": "Migration und Integration",
+    "description": "Möchten Sie in Deutschland leben und arbeiten? Suchen Sie Informationen rund um Themen wie Asyl und Flüchtlingsschutz? Möchten Sie in Deutschland studieren? Hier sind Sie richtig. In diesem Bereich finden Menschen aus dem Ausland Beratungsangebote und Informationen.",
+    "intentExamples": [
+      "Ich möchte nach Deutschland ziehen.",
+      "Ich brauche einen Aufenthaltstitel.",
+      "Mein Aufenthaltstitel läuft bald ab.",
+      "Ich möchte meinen Aufenthalt verlängern.",
+      "Wie kann ich meine Aufenthaltserlaubnis ändern?",
+      "Ich möchte Asyl beantragen.",
+      "Ich möchte die deutsche Staatsangehörigkeit beantragen."
+    ]
+  },
+  {
+    "id": "situation.arbeit",
+    "name": "Arbeit",
+    "description": "Augen auf bei der Berufswahl! Der alte Spruch gilt noch immer. Damit Sie auch den passenden Beruf finden, erhalten Sie hier zahlreiche Beratungs- und Hilfsangebote. Außerdem finden Sie Antworten auf Fragen zu Themen wie Selbstständigkeit, Weiterbildung und vielem mehr.",
+    "intentExamples": [
+      "Ich suche Arbeit.",
+      "Ich möchte einen Job finden.",
+      "Wie kann ich meine ausländische Ausbildung anerkennen lassen?",
+      "Ich möchte mich beruflich weiterbilden.",
+      "Ich brauche Hilfe bei der Jobsuche.",
+      "Ich möchte eine Ausbildung machen.",
+      "Welche Möglichkeiten habe ich, in Deutschland zu arbeiten?"
+    ]
+  },
+  {
+    "id": "situation.familie",
+    "name": "Partnerschaft und Familie",
+    "description": "Familie ist für viele ein sehr wichtiger Lebensbereich. Ehe, Partnerschaften und Familien können sehr unterschiedliche Gesichter haben, und leibliche und Adoptiv- sowie Pflege-Kinder können dazu gehören. Manchmal entstehen Patchwork- und Regenbogenfamilien oder Elternteile bleiben alleinerziehend, wenn Paare sich trennen oder ein Partner stirbt. Namen ändern sich, Urkunden werden ausgestellt, da sind eine Menge Verwaltungsleistungen abzuwickeln.",
+    "intentExamples": [
+      "Ich möchte meine Familie nach Deutschland holen.",
+      "Ich möchte meine Frau oder meinen Mann nach Deutschland nachziehen lassen.",
+      "Ich habe ein Kind bekommen. Was muss ich erledigen?",
+      "Ich brauche einen Kindergartenplatz.",
+      "Ich möchte Unterstützung für meine Familie.",
+      "Ich habe Fragen zu Schule oder Betreuung meiner Kinder.",
+      "Meine familiäre Situation hat sich verändert."
+    ]
+  },
+  {
+    "id": "situation.fahrzeug",
+    "name": "Mobilität und Fahrzeuge",
+    "description": "Ob mit einem eigenen Fahrzeug, dem Fahrrad oder mit öffentlichen Verkehrsmitteln – Mobilität ist in unserer Gesellschaft von großer Bedeutung. Wir bieten Ihnen Informationen rund um Fahrzeuge, Führerscheine, Straßenverkehr oder Förderungen für bestimmte Mobilitätsarten.",
+    "intentExamples": [
+      "Ich möchte ein Auto anmelden.",
+      "Ich muss mein Fahrzeug ummelden.",
+      "Ich habe ein Auto aus dem Ausland importiert.",
+      "Ich möchte meinen ausländischen Führerschein umschreiben lassen.",
+      "Ich brauche einen deutschen Führerschein.",
+      "Was muss ich tun, um ein Fahrzeug in Deutschland zuzulassen?"
+    ]
+  }
+]

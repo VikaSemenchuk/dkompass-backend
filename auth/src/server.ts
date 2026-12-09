@@ -1,12 +1,21 @@
 import express from "express";
 import cors from "cors";
+import cookieParser from "cookie-parser";
 import { authRoutes } from "#routes";
-import { errorHandler } from "#middleware";
+import { errorHandler} from "#middleware";
 import { connectToDB } from "./db.ts";
 
 const app = express();
-app.use(cors({ origin: process.env.CLIENT_URL, credentials: true }));
+
+const allowedOrigins = (process.env.CLIENT_URL ?? "")
+  .split(",")
+  .map((origin) => origin.trim())
+  .filter(Boolean);
+
+app.use(cors({ origin: allowedOrigins, credentials: true }));
 app.use(express.json());
+app.use(cookieParser());
+
 app.set("trust proxy", 1);
 
 app.use("/auth", authRoutes)

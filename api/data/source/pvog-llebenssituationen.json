@@ -1,0 +1,1012 @@
+[
+  {
+    "children": [
+      {
+        "children": [
+          {
+            "code": "1010100",
+            "comment": "Bereits, wenn Sie sich ein eigenes Kind wünschen, und während der Schwangerschaft, können Sie Leistungen in Anspruch nehmen und Vorkehrungen treffen.",
+            "count": 20,
+            "name": "Vor der Geburt"
+          },
+          {
+            "code": "1010200",
+            "comment": "Welche Formalitäten kommen nach der Geburt eines Kindes auf Sie zu? Die Anzeige einer Geburt, Beantragung einer Geburtsurkunde? Welche Unterstützung können Sie erwarten und um was müssen Sie sich kümmern?",
+            "count": 30,
+            "name": "Nach der Geburt"
+          }
+        ],
+        "code": "1010000",
+        "comment": "Sie werden demnächst Eltern oder haben bereits ein Baby bekommen? Mit der Geburt eines Kindes kommen auch einige Formalitäten auf Sie zu: Geburtsurkunde, Sorgerechtserklärung und vieles mehr. Damit Sie den Überblick behalten, finden Sie hier Informationen für werdende Eltern.",
+        "count": 37,
+        "name": "Geburt"
+      },
+      {
+        "children": [
+          {
+            "code": "1020100",
+            "comment": "Aus unterschiedlichen Gründen sind die leiblichen Eltern manchmal nicht imstande für ihre Kinder zu sorgen. In solchen Situationen können diese Kinder dauerhaft oder vorübergehend von anderen Familien aufgenommen werden. Wie verläuft eine Adoption oder wer berät Sie, wenn Sie ein Pflegekind aufnehmen möchten?",
+            "count": 21,
+            "name": "Adoption und Pflegekinder"
+          },
+          {
+            "code": "1020200",
+            "comment": "Wenn Sie für Ihr Kind eine Tagesbetreuung suchen, tauchen oft Fragen auf wie: Welche Kita oder Schule? Welche Angebote zu Kinderbetreuung gibt es überhaupt und was kosten Kita, Horte und Ganztagsschulen? Welche Fördermöglichkeiten und finanziellen Unterstützungen gibt es? Hier finden Sie Informationen und Leistungen der Verwaltung rund um das Thema Kinderbetreuung – für alle Altersstufen von der Krippe über den Kindergarten bis hin zur Schule.",
+            "count": 46,
+            "name": "Kinderbetreuung"
+          },
+          {
+            "code": "1020300",
+            "comment": "Sie haben den Partner für Ihr Leben gefunden und möchten das nun amtlich machen? Welche Behörden sind im Anschluss an die Trauung aufgrund der Status- und einer Namensänderung zu informieren? Bei der Planung und Vorbereitung einer Heirat müssen zahlreiche Nachweise erbracht werden, sowie Ort und Termin vereinbart und güterrechtliche Fragen geklärt werden. Für die überwiegende Zahl der damit verbundenen Verwaltungsleistungen sind die kommunalen Standesämter zuständig.",
+            "count": 16,
+            "name": "Eheschließung"
+          },
+          {
+            "code": "1020400",
+            "comment": "Wie läuft die Scheidung einer Ehe oder die Aufhebung einer eingetragenen Lebenspartnerschaft ab? Was ist zu tun, damit ein Scheidungsurteil aus dem Ausland in Deutschland rechtskräftig wird? Wer ist an der Klärung von Unterhaltsansprüchen beteiligt und der Aufteilung von Hab und Gut.",
+            "count": 4,
+            "name": "Scheidung"
+          },
+          {
+            "code": "1020500",
+            "comment": "Bei Trennungen oder Scheidungen mit Kindern stellen sich zahlreiche Fragen. Welche Unterstützungen gibt es für getrennt erziehende oder alleinerziehende Elternteile? Was regelt das Sorgerecht? Was regelt das Umgangsrecht? Wer darf was entscheiden? Welchen Namen kriege ich und welchen mein Kind? Und wie sieht es nach erneuter Heirat aus?",
+            "count": 15,
+            "name": "Trennung mit Kind"
+          }
+        ],
+        "code": "1020000",
+        "comment": "Familie ist für viele ein sehr wichtiger Lebensbereich. Ehe, Partnerschaften und Familien können sehr unterschiedliche Gesichter haben, und leibliche und Adoptiv- sowie Pflege-Kinder können dazu gehören. Manchmal entstehen Patchwork- und Regenbogenfamilien oder Elternteile bleiben alleinerziehend, wenn Paare sich trennen oder ein Partner stirbt. Namen ändern sich, Urkunden werden ausgestellt, da sind eine Menge Verwaltungsleistungen abzuwickeln.",
+        "count": 97,
+        "name": "Partnerschaft und Familie"
+      },
+      {
+        "children": [
+          {
+            "code": "1030100",
+            "comment": "Was ist bei einem Schulwechsel nach der Grundschule zu beachten? Und wie kommt mein Kind zur Schule? Wer ist zuständig für die Schülerbeförderung? In der Zeit zwischen Einschulung und Schulabschluss stellen sich viele Fragen. Informationen über die Schullaufbahn von der Grundschule bis zum Abitur finden Sie hier.",
+            "count": 44,
+            "name": "Schule"
+          },
+          {
+            "code": "1030200",
+            "comment": "Über 320 Ausbildungsberufe gibt es in Deutschland. Was bedeutet duale Berufsausbildung? Das ist die übliche Art in Deutschland seinen Beruf zu lernen: viel praktische Arbeit und Berufsschule. Hier finden Sie Informationen über das Thema Berufsausbildung: Von der Erstuntersuchung für Auszubildende bis hin zu Ausbildungszeiten, Anrechnungsmöglichkeiten, Aufnahme in einer Berufsschule oder Abschlussprüfung.",
+            "count": 121,
+            "name": "Berufsausbildung"
+          },
+          {
+            "code": "1030300",
+            "comment": "Was ist ein Numerus Clausus? Wie kann ich ein Urlaubssemester beantragen? Wenn Sie studieren oder studieren möchten, sind Sie hier richtig. Hier finden Sie Informationen und Services über das Thema Studium – von der Einschreibung an einer Hochschule über die Studienplatzvergabe bis hin zur Exmatrikulation.",
+            "count": 55,
+            "name": "Studium"
+          }
+        ],
+        "code": "1030000",
+        "comment": "Sie machen gerade Ihren Schulabschluss oder sind mitten in der Berufsausbildung? Von der Einschulung bis zum Schulabgang weiter über eine Berufsausbildung oder ein Studium geht es ums Lernen fürs Leben und die Anerkennung von Leistungen und Abschlüssen, um die beruflichen Chancen zu erhöhen.",
+        "count": 204,
+        "name": "Schule, Ausbildung und Studium"
+      },
+      {
+        "children": [
+          {
+            "code": "1040100",
+            "comment": "Man lernt nie aus! Weiterbildung, Umschulung, ein nachgeholter Schulabschluss oder ein nebenberufliches Studium können Ihre Karriereoptionen verbessern. Doch wie funktioniert berufliche Weiterbildung und welche finanzielle Unterstützung gibt es? Hier finden Sie Informationen zum Thema Weiterbildung und Umschulung.",
+            "count": 43,
+            "name": "Weiterbildung"
+          },
+          {
+            "code": "1040300",
+            "comment": "Verliert man seine Arbeitsstelle, stellen sich viele Fragen. Habe ich Anspruch auf Arbeitslosengeld? Wo muss ich mich melden? Wie bin ich versichert? Wo bekomme ich Unterstützung bei der Jobsuche? Hier finden Sie Informationen und Unterstützung rund um das Thema Arbeitslosigkeit und Arbeitssuche.",
+            "count": 34,
+            "name": "Jobsuche und Arbeitslosigkeit"
+          },
+          {
+            "code": "1040400",
+            "comment": "Sie haben Ihre berufliche Qualifikation im Ausland erworben und wollen in Deutschland in Ihrem Beruf arbeiten? Hier erfahren Sie, was für die Anerkennung und Gleichstellung ausländischer Berufs- und Bildungsabschlüsse zu tun ist.",
+            "count": 125,
+            "name": "Anerkennung ausländischer Berufsqualifikationen"
+          },
+          {
+            "code": "1040500",
+            "comment": "Sie möchten in einem Beruf arbeiten, für den eine Zulassung oder Erlaubnis erforderlich ist? Hier finden Sie alle notwendigen Informationen zu Ihrem Anliegen.",
+            "count": 22,
+            "name": "Berufszulassungen und Berechtigungen"
+          }
+        ],
+        "code": "1040000",
+        "comment": "Augen auf bei der Berufswahl! Der alte Spruch gilt noch immer. Damit Sie auch den passenden Beruf finden, erhalten Sie hier zahlreiche Beratungs- und Hilfsangebote. Außerdem finden Sie Antworten auf Fragen zu Themen wie Selbstständigkeit, Weiterbildung und vielem mehr.",
+        "count": 216,
+        "name": "Arbeit"
+      },
+      {
+        "children": [
+          {
+            "code": "1050100",
+            "comment": "Ob Neubau, Eigentumswohnung oder Sanierung – bei den Themen selber bauen und kaufen von Immobilien gilt es viele Punkte zu beachten. Welche Unterstützung durch staatliche Förderprogramme gibt es? Informieren Sie sich über Zuschüsse und steuerliche Vergünstigungen. Vielleicht kann Ihr Traum von den eigenen vier Wänden Wirklichkeit werden.",
+            "count": 50,
+            "name": "Hausbau und Immobilienerwerb"
+          },
+          {
+            "code": "1050200",
+            "comment": "Egal ob Sie zur Miete wohnen, eine Wohnung oder ein eigenes Haus besitzen oder einen Umzug planen, hier finden Sie Informationen rund ums Thema Wohnen und Umzug.",
+            "count": 49,
+            "name": "Wohnen und Umzug"
+          }
+        ],
+        "code": "1050000",
+        "comment": "Sie suchen eine neue Wohnung oder sind gerade umgezogen? Oder möchten Sie ein Haus bauen? Die eigenen oder gemieteten vier Wände haben eine besondere Bedeutung für uns. In diesem Bereich finden Sie Informationen, Kontaktdaten und Antworten auf Fragen rund um die Themen Bauen, Immobilienkauf und Wohnen.",
+        "count": 94,
+        "name": "Bauen und Wohnen"
+      },
+      {
+        "children": [
+          {
+            "code": "1060100",
+            "comment": "Die Steuererklärung steht an und Sie haben jede Menge Fragen? Hier finden Sie die passenden Beratungsangebote, Anlaufstellen und Auskünfte. Außerdem erhalten Sie Informationen zu Freibeträgen oder anderen Möglichkeiten der steuerlichen Entlastung, die für Sie in Frage kommen.",
+            "count": 57,
+            "name": "Steuererklärung"
+          },
+          {
+            "code": "1060200",
+            "comment": "Wer zahlt Einkommenssteuer? Arbeitgeber führen die Einkommensteuer für ihre Angestellten direkt ans Finanzamt ab. Bemessungsgrundlage ist das zu versteuernde Einkommen. Kirchensteuer ist eine Steuer, die Religionsgemeinschaften von ihren Mitgliedern erheben. Hier dient wiederum die Einkommensteuer als Bemessungsgrundlage.",
+            "count": 25,
+            "name": "Einkommensteuer und Kirchensteuer"
+          },
+          {
+            "code": "1060300",
+            "comment": "Was bedeutet Sozialversicherungspflicht? Sozialabgaben zahlen Sie immer dann, wenn Sie sozialversicherungspflichtig sind. Zu den Sozialabgaben zählen die Beiträge für die Kranken-, Pflege-, Renten- und Arbeitslosenversicherung.",
+            "count": 33,
+            "name": "Sozialabgaben"
+          },
+          {
+            "code": "1060400",
+            "comment": "Grundsteuer und Grunderwerbsteuer werden auf den Besitz und den Erwerb von Grundstücken erhoben.",
+            "count": 6,
+            "name": "Grundsteuer und Grunderwerbsteuer"
+          },
+          {
+            "code": "1060500",
+            "comment": "Gemeinden können für Nebenwohnsitze eine Zweitwohnungssteuer erheben.",
+            "count": 1,
+            "name": "Zweitwohnsteuer"
+          },
+          {
+            "code": "1060600",
+            "comment": "Für Kraftfahrzeuge müssen Sie Kraftfahrzeugsteuer bezahlen. Besondere Regelungen gelten für Menschen mit Behinderungen.",
+            "count": 9,
+            "name": "Fahrzeugsteuern"
+          },
+          {
+            "code": "1060700",
+            "comment": "Sie haben etwas geerbt? Dafür müssen Sie unter Umständen Erbschaftsteuer zahlen. Schenkungen zu Lebzeiten unterliegen hingegen der Schenkungsteuer.",
+            "count": 4,
+            "name": "Erbschaftsteuer und Schenkungsteuer"
+          },
+          {
+            "code": "1060800",
+            "comment": "Neben den bekanntesten Steuern wie Einkommensteuer, Grundsteuer und Erbschaftsteuer gibt es noch weitere Steuern für besondere Bereiche, etwa die Hundesteuer oder die Gewerbesteuer.",
+            "count": 41,
+            "name": "Sonstige Steuern"
+          }
+        ],
+        "code": "1060000",
+        "comment": "Beim Wochenendeinkauf, Tanken oder der Lohnabrechnung: Wir alle zahlen Steuern und Abgaben. Jeder Steuer-Euro finanziert die Ausgaben des Staates, zum Beispiel für soziale Sicherung oder innere Sicherheit. Dieser Bereich bietet Ihnen einen Überblick über die wichtigsten Themen, Beratungsangebote und Leistungen zu Steuern, Abgaben und Gebühren.",
+        "count": 147,
+        "name": "Steuern und Abgaben"
+      },
+      {
+        "children": [
+          {
+            "code": "1070100",
+            "comment": "Wie bekomme ich den neuen Personalausweis? Wie und wo kann ich die Online-Ausweisfunktion nutzen? Wo können Änderungen beantragt werden? In diesem Bereich finden Sie Informationen und Kontaktdaten der Verwaltung rund um Ausweise wie Personalausweis und Reisepass.",
+            "count": 68,
+            "name": "Ausweise"
+          },
+          {
+            "code": "1070200",
+            "comment": "Es gibt verschiedene Urkunden und Bescheinigungen, die von Behörden ausgestellt werden. Die Standesämter stellen z. B. Geburts-, Ehe- sowie Sterbeurkunden aus dem Personenstandsregister aus.",
+            "count": 99,
+            "name": "Urkunden und Bescheinigungen"
+          }
+        ],
+        "code": "1070000",
+        "comment": "Ihre Papiere bitte! In Deutschland herrscht Ausweispflicht. Das bedeutet, dass Personen über 16 Jahre einen Personalausweis oder einen Reisepass besitzen müssen. Und es gibt weit mehr Arten von Ausweisen, Dokumenten und Urkunden, die beantragt, geändert oder beglaubigt werden können.",
+        "count": 168,
+        "name": "Ausweise und Dokumente"
+      },
+      {
+        "children": [
+          {
+            "code": "1080100",
+            "comment": "Benötige ich ein Visum, wenn ich in Deutschland leben will? Mein Partner ist Deutscher – kann ich ebenfalls in Deutschland leben und arbeiten? Rund um das Thema Einwanderung nach Deutschland gibt es viele Aspekte und Fragen. Hier finden Sie Antworten, Beratungsangebote, Links und vieles mehr.",
+            "count": 47,
+            "name": "Einwanderung"
+          },
+          {
+            "code": "1080200",
+            "comment": "Asyl ist in Deutschland ein von der Verfassung geschütztes Recht. Menschen, die aus anderen Teilen der Welt vor Gewalt, Krieg und Terror fliehen, sollen hierzulande Schutz finden. Informieren Sie sich über den Ablauf des Asylverfahrens, zum Recht auf Asyl und den verschiedenen Formen des Schutzes sowie den europäischen Kontext.",
+            "count": 11,
+            "name": "Asyl"
+          },
+          {
+            "code": "1080300",
+            "comment": "\"Einigkeit und Recht und Freiheit\" – so soll zukünftig Ihre Nationalhymne anfangen? Wenn Sie die deutsche Staatsbürgerschaft erlangen möchten, dann sind Sie hier richtig. Hier finden Sie Informationen über den Einbürgerungstest, die Einbürgerung von Ehepartnern oder darüber, wie Sie einen Staatsangehörigkeitsnachweis beantragen können.",
+            "count": 17,
+            "name": "Einbürgerung"
+          },
+          {
+            "code": "1080400",
+            "comment": "Hier finden Sie Integrationskurse, Sprachkurse und weitere Leistungen und Informationen zum Thema Integration. Für Zugewanderte, Spätaussiedler und Kursteilnehmende, Lehr- und Fachkräfte, Ehrenamtliche und Interessierte. Ziel von Integration ist es, alle Menschen, die dauerhaft und rechtmäßig in unserem Land leben, in die Gesellschaft einzubeziehen. Herzlich willkommen!",
+            "count": 8,
+            "name": "Integration"
+          }
+        ],
+        "code": "1080000",
+        "comment": "Möchten Sie in Deutschland leben und arbeiten? Suchen Sie Informationen rund um Themen wie Asyl und Flüchtlingsschutz? Möchten Sie in Deutschland studieren? Hier sind Sie richtig. In diesem Bereich finden Menschen aus dem Ausland Beratungsangebote und Informationen.",
+        "count": 65,
+        "name": "Migration und Integration"
+      },
+      {
+        "children": [
+          {
+            "code": "1090100",
+            "comment": "Wer ein Fahrzeug führen möchte, egal ob zu Land, auf dem Wasser oder in der Luft, braucht dazu eine Erlaubnis. Der Führerschein ist dann der Nachweis der Fahrerlaubnis. Wie bekommt man eine Fahrerlaubnis oder eine Pilotenlizenz? Was ist zu tun, wenn Sie eine weitere Führerscheinklasse erwerben möchten - um zum Beispiel ein Motorrad oder einen LKW zu fahren? Wie kann ich meine befristete Fahrerlaubnis verlängern? Hier finden Sie Antworten auf diese und ähnliche Fragen.",
+            "count": 51,
+            "name": "Führerscheine"
+          },
+          {
+            "code": "1090200",
+            "comment": "Ob neu oder gebraucht - hier erfahren Sie, wann Sie ein Fahrzeug, Boot oder sonstiges Fortbewegungsmittel an-, ab- oder ummelden müssen, was es rund um Kennzeichen zu beachten gibt und welche Förderungen für die Anschaffung zur Verfügung stehen.",
+            "count": 37,
+            "name": "Fahrzeugbesitz"
+          }
+        ],
+        "code": "1090000",
+        "comment": "Ob mit einem eigenen Fahrzeug, dem Fahrrad oder mit öffentlichen Verkehrsmitteln – Mobilität ist in unserer Gesellschaft von großer Bedeutung. Wir bieten Ihnen Informationen rund um Fahrzeuge, Führerscheine, Straßenverkehr oder Förderungen für bestimmte Mobilitätsarten.",
+        "count": 88,
+        "name": "Mobilität und Fahrzeuge"
+      },
+      {
+        "children": [
+          {
+            "code": "1100100",
+            "comment": "Bürgerschaftliches Engagement ist ein Grundpfeiler der Demokratie, schafft Lebensqualität und prägt den Gemeinsinn. In diesem Bereich finden Sie relevante Informationen und Unterstützungsangebote für eine aktive Beteiligung.",
+            "count": 40,
+            "name": "Engagement und Beteiligung"
+          },
+          {
+            "code": "1100200",
+            "comment": "Meinung bilden und Stimme abgeben: Wahlen sind die einfachste Form politischer Beteiligung. Ich bin umgezogen, wo kann ich wählen? Wie und wo erfahre ich, ob ich im Wählerverzeichnis eingetragen bin? Hier finden Sie Behördenkontakte und Informationen über das Wählen – von der Briefwahl bis zum Wahlschein.",
+            "count": 5,
+            "name": "Wahlen"
+          }
+        ],
+        "code": "1100000",
+        "comment": "Mitbestimmen und Mitmachen: Sie möchten etwas Sinnvolles tun und einen wertvollen Beitrag für die Gesellschaft leisten? Es gibt viele Wege, sich sozial zu engagieren und zu beteiligen, Ehrenämter und „wählen gehen“ sind nur Beispiele.",
+        "count": 44,
+        "name": "Wahlen, Engagement und Beteiligung"
+      },
+      {
+        "children": [
+          {
+            "code": "1110100",
+            "comment": "Brauchtum und Vergnügen sind wichtig. Damit Ihre Feier oder öffentliche Veranstaltung ein Erfolg wird, unterstützen Sie die Behörden in vielen Fällen. Bitte informieren Sie jedoch die Verwaltung vorab, damit mögliche Ausnahmegenehmigungen erteilt werden können. Hier finden Sie Informationen und Behördenkontakte für Veranstaltungen, Versammlungen oder Sondernutzungen.",
+            "count": 20,
+            "name": "Veranstaltungen und Feste"
+          },
+          {
+            "code": "1110200",
+            "comment": "Das Fischen und Jagen ist für viele Menschen weit mehr als ein reines Hobby. Die waidgerechte Hege des Wildes und der Fischbestände erfordert umfangreiche Kenntnisse und Fertigkeiten. Sie wollen den Jagdschein oder den Angelschein machen? In diesem Bereich finden Sie Informationen und Behördenkontakte für Prüfungen und Erlaubnisse, die Sie für das Jagen oder das Fischen benötigen.",
+            "count": 17,
+            "name": "Fischen und Jagen"
+          },
+          {
+            "code": "1110300",
+            "comment": "In deutschen Haushalten leben etwa 30 Millionen Haustiere. Haben Sie Tiere und Fragen beispielsweise zu Hundesteuer und Hundehaltung? In diesem Bereich finden Sie Behördenkontakte und Informationen über die Haltung, die Besteuerung und rechtlichen Fragestellungen – von der Anmeldung eines Hundes über den Tierschutz bis hin zur Haltung von Wildtieren.",
+            "count": 17,
+            "name": "Tierhaltung"
+          }
+        ],
+        "code": "1110000",
+        "comment": "Die Vorstellungen von Freizeit und einem ausgefüllten Privatleben können sehr unterschiedlich sein. Manche zieht es zu Festen und Veranstaltungen, andere genießen die Zeit in Gesellschaft von Tieren und es gibt zahlreiche weitere Möglichkeiten.",
+        "count": 49,
+        "name": "Hobby und Freizeit"
+      },
+      {
+        "children": [
+          {
+            "code": "1120100",
+            "comment": "Sie planen eine Reise? Wichtig ist eine gute Planung. Wir informieren Sie unter anderem über die richtige Reisevorbereitung, die notwendigen Reisedokumente und über gesundheitliche Aspekte.",
+            "count": 18,
+            "name": "Reisen"
+          },
+          {
+            "code": "1120200",
+            "comment": "Reisende soll man nicht aufhalten. Egal ob Sie ein Auslandssemester planen, exotische Orte bereisen oder Ihre Kinder mit von der Partie sind – Sicherheit und Gesundheit haben Priorität. Hier finden Sie Informationen für lange, kurze oder außergewöhnliche Auslandsaufenthalte.",
+            "count": 40,
+            "name": "Auslandsaufenthalt"
+          },
+          {
+            "code": "1120300",
+            "comment": "Sie wollen Deutschland \"Auf Wiedersehen\" sagen? Das ist schade. Auf Ihrem Weg ins Ausland unterstützen wir Sie trotzdem. Sei es beim Umschreiben des Führerscheins, der Mitnahme des Autos oder dem Briefwahlantrag. Informationen rund um das Thema Auswandern finden Sie hier.",
+            "count": 12,
+            "name": "Auswanderung"
+          }
+        ],
+        "code": "1120000",
+        "comment": "Sie möchten das Land verlassen? Für wie lange und wohin? Die Möglichkeiten gehen von kurzen Urlaubsreisen über längere Auslandaufenthalte bis hin zur Auswanderung.",
+        "count": 56,
+        "name": "Reisen und Auslandsaufenthalt"
+      },
+      {
+        "children": [
+          {
+            "code": "1130100",
+            "comment": "Viele Krankheiten lassen sich durch Vorsorge verhindern oder durch Früherkennung gut behandeln. Hier erhalten Sie einen Überblick über die Beratungs- und Vorsorgeangebote der gesetzlichen Krankenversicherung – von Impfungen über Krebsfrüherkennung bis hin zur Vorsorgeuntersuchung beim Zahnarzt. Außerdem finden Sie hier Informationen, wie Sie sich mit einer Patientenverfügung oder einer Vorsorgevollmacht auf ernste Situationen vorbereiten können.",
+            "count": 75,
+            "name": "Gesundheitsvorsorge"
+          },
+          {
+            "code": "1130200",
+            "comment": "Sie haben einen medizinischen Notfall und brauchen schnelle Hilfe? Oder befinden Sie sich in einer schwierigen Lebenslage und brauchen Unterstützung? Von der Behandlung beim Arzt über die Notfallrettung bis hin zur Suchtberatung finden Sie Leistungen und Ansprechpersonen der Verwaltung in diesem Bereich.",
+            "count": 95,
+            "name": "Krankheit"
+          },
+          {
+            "code": "1130300",
+            "comment": "Menschen mit Behinderung haben ein Recht darauf, genauso zu leben, wie Menschen ohne körperliche oder geistige Einschränkungen. Serviceangebote und Informationen über das Thema Behinderung finden Sie in diesem Bereich.",
+            "count": 70,
+            "name": "Behinderung"
+          },
+          {
+            "code": "1130400",
+            "comment": "Ein Pflegefall kommt oft unerwartet: Ein Unfall, ein Sturz, eine Krankheit – und ein Mensch wird plötzlich pflegebedürftig. Wo erhalte ich Unterstützung zur Pflege oder Pflegegeld? Informationen und Orientierung finden Sie in diesem Bereich.",
+            "count": 34,
+            "name": "Pflege"
+          }
+        ],
+        "code": "1130000",
+        "comment": "Welche Gesundheitsvorsorge Angebote gibt es und welche Unterstützungen bei Behinderung, Krankheit und Pflege?",
+        "count": 220,
+        "name": "Gesundheit und Vorsorge"
+      },
+      {
+        "children": [
+          {
+            "code": "1140100",
+            "comment": "Der Staat hilft nicht nur mit Sozialhilfe oder Grundsicherung. In diesem Bereich finden Sie zusätzlich Informationen und Angebote, die Menschen mit geringem Einkommen unterstützen.",
+            "count": 67,
+            "name": "Existenzsicherung und staatliche Unterstützung"
+          }
+        ],
+        "code": "1140000",
+        "comment": "Wer bekommt Sozialleistungen? Habe ich Anspruch auf Sozialhilfe und wie beantrage ich sie? Sozialleistungen beinhalten sämtliche Geld-, Dienst- und Sachleistungen, die privaten Haushalten oder Einzelpersonen zur Deckung und Erleichterung sozialer Risiken und Bedürfnisse vom Staat, öffentlich-rechtlichen Körperschaften oder von Unternehmen gewährt werden.",
+        "count": 68,
+        "name": "Sozialleistungen"
+      },
+      {
+        "children": [
+          {
+            "code": "1150100",
+            "comment": "Schlichten muss kein Umweg sein, sondern kann Sie direkt zur Lösung führen. Gerichtsverfahren kosten häufig viel Zeit, Geld und Nervenkraft. Die Durchführung einer Schlichtung kann dagegen viele Risiken und Unannehmlichkeiten der Prozessführung ersparen.",
+            "count": 12,
+            "name": "Außergerichtliche Verfahren und Streitschlichtung"
+          },
+          {
+            "code": "1150200",
+            "comment": "Hier finden Sie Informationen und Anlaufstellen zu gerichtlichen Verfahren, einschließlich Unterstützungsleistungen wie Prozess- oder Verfahrenskostenhilfe.",
+            "count": 18,
+            "name": "Gerichtliche Verfahren, Anzeige und Klage"
+          },
+          {
+            "code": "1150300",
+            "comment": "Als Verbraucher möchten Sie ohne Gefahr für Gesundheit und wirtschaftliche Interessen am Geschäftsleben teilnehmen. Der Verbraucherschutz schützt unter anderem vor Gefährdungen, die für Sie nicht erkennbar sind wie in der Lebensmittelsicherheit oder Produktsicherheit.",
+            "count": 54,
+            "name": "Verbraucherschutz"
+          },
+          {
+            "code": "1150400",
+            "comment": "Sie wollen Akten einsehen oder Zugang zu sonstigen staatlichen Informationen nach dem Informationsfreiheitsgesetz erlangen? Alles rund um die Themen Datenschutz, Auskünfte und Akteneinsicht finden Sie hier.",
+            "count": 14,
+            "name": "Datenschutz, Auskünfte und Akteneinsicht"
+          }
+        ],
+        "code": "1150000",
+        "comment": "Was ist Ihr gutes Recht? Was bedeutet Verbraucherschutz? Welche Möglichkeiten gibt es, wenn sich ein Streit nicht privat beilegen läßt? Außergerichtliche Verfahren und Streitschlichtung sowie Anzeige und Klage.",
+        "count": 91,
+        "name": "Recht und Verbraucherschutz"
+      },
+      {
+        "children": [
+          {
+            "code": "1160100",
+            "comment": "Katastrophenschutz und wirksame Hilfe für die Bevölkerung bei Notlagen, wie Hochwasser, Naturkatastrophen, Massenerkrankungen oder großen Sicherheitsvorfällen, sind Krisenmanagementaufgaben des Staates. ln diesem Bereich finden Sie Informationen und Ansprechpersonen – von finanziellen Hilfen bei Elementarschäden bis hin zur Bereitstellung von Notunterkünften.",
+            "count": 11,
+            "name": "Katastrophenhilfe"
+          },
+          {
+            "code": "1160200",
+            "comment": "Jeder Mensch kann in eine Notlage geraten oder ein Opfer von Gewalttaten werden. Wir bieten Ihnen einen Überblick, an wen Sie sich in den verschiedensten Notlagen wenden und welche Hilfs- und Beratungsangebote Sie in Anspruch nehmen können.",
+            "count": 79,
+            "name": "Hilfen für Geschädigte"
+          }
+        ],
+        "code": "1160000",
+        "comment": "Finanziell, sozial oder durch ein Unglück: Jeder kann in eine Notlage oder Krise geraten. Hier finden Sie Beratungs- und Serviceangebote, die Wege aus Krisensituationen aufzeigen oder Notlagen abmildern. In diesem Bereich finden Sie Informationen zum Katastrophenschutz und Beratung von Opfern.",
+        "count": 88,
+        "name": "Notlagen und Opferhilfen"
+      },
+      {
+        "children": [
+          {
+            "code": "1170100",
+            "comment": "Natur- und Artenschutz sollen helfen, gefährdete Naturgebiete sowie Tier- und Pflanzenarten zu erhalten. Energie und Rohstoffe sind begrenzte Güter und sollten deshalb sparsam verwendet werden. Sie können auch zum Klimaschutz beitragen, z. B. durch Reduzierung des Stromverbrauchs, die Art der Heizungsanlage oder eine ressourcenschonende Bauweise.",
+            "count": 26,
+            "name": "Klima, Natur und Arten"
+          },
+          {
+            "code": "1170200",
+            "comment": "Der Zustand von Böden, Gewässer und Wasser beeinflusst viele weitere Bereiche in der Natur, z. B. das Klima, die Lebensräume für Tier- und Pflanzenarten oder den Stoffkreislauf.",
+            "count": 20,
+            "name": "Wasser, Gewässer und Boden"
+          }
+        ],
+        "code": "1170000",
+        "comment": "Umwelt ist alles was uns Menschen umgibt und auf uns einwirkt. Wie schützen wir unsere Natur sowie Tier- und Pflanzenarten, und nicht zu vergessen: das Klima?",
+        "count": 43,
+        "name": "Umwelt und Klima"
+      },
+      {
+        "children": [
+          {
+            "code": "1180100",
+            "comment": "So individuell Sie Ihren Ruhestand gestalten, so vielfältig sind die Möglichkeiten zur finanziellen Sicherheit und Unabhängigkeit im Alter. Hier haben wir alle wichtigen Informationen zu Fördermöglichkeiten für einen unbeschwerten Lebensabend für Sie zusammengestellt.",
+            "count": 23,
+            "name": "Altersvorsorge"
+          },
+          {
+            "code": "1180200",
+            "comment": "In Rente zu gehen, bedeutet viel mehr, als nur den Beruf hinter sich zu lassen: etwa ein Viertel unseres Lebens liegt beim Eintritt in den Ruhestand heute noch vor uns. Darum ist das Ende des Berufslebens zugleich ein Neubeginn. Hier finden Sie Leistungen und Services, die Sie beim Übergang in die neue Lebensphase unterstützen.",
+            "count": 92,
+            "name": "Rente"
+          }
+        ],
+        "code": "1180000",
+        "comment": "Finanzielle Sicherheit und Versorgung im Alter, bei Krankheit oder Behinderung. Welche Angebote, Entschädigungen, Förderungen und Unterstützungen gibt es?",
+        "count": 101,
+        "name": "Altersvorsorge und Ruhestand"
+      },
+      {
+        "children": [
+          {
+            "code": "1190100",
+            "comment": "Ein Todesfall bedeutet für Hinterbliebene nicht nur Trauer, sondern oft auch eine große organisatorische Herausforderung. Wer ist zu benachrichtigen? Wie plant man die Beerdigung? In diesem Bereich finden Sie Informationen rund um die Bestattung und die notwendigen Formalitäten.",
+            "count": 32,
+            "name": "Todesfall"
+          },
+          {
+            "code": "1190200",
+            "comment": "Wer sein Erbe zu Lebzeiten regelt, erspart seinen Angehörigen im Todesfall eine Vielzahl an Fragen und erleichtert ihnen die Formalitäten in schwierigen Stunden. In diesem Bereich finden Sie Informationen und Behördenkontakte zu den Themen Erbe, Testament und Nachlass.",
+            "count": 8,
+            "name": "Erbschaft, Nachlass und Testament"
+          }
+        ],
+        "code": "1190000",
+        "comment": "Wenn ein Mensch stirbt, stellen sich den Angehörigen und Hinterbliebenen viele Fragen. Mit welcher Unterstützung kann gerechnet werden, gibt es ein Testament und welche Formalitäten gilt es zu erledigen?",
+        "count": 41,
+        "name": "Sterbefall und Nachlass"
+      }
+    ],
+    "code": "1000000",
+    "comment": "Informationen und Services für Bürgerinnen und Bürger in allen Lebenslagen.",
+    "count": 1384,
+    "name": "Lebenslagen für Bürgerinnen und Bürger"
+  },
+  {
+    "children": [
+      {
+        "children": [
+          {
+            "code": "2010100",
+            "comment": "Vom Fischfang über den Schießstand bis zum Zahnarzt – bestimmte Gewerbe müssen angemeldet werden. Sie wollen eine Tätigkeit anmelden oder suchen nach Informationen? Hier sind Sie richtig.",
+            "count": 164,
+            "name": "Anmeldepflichten"
+          },
+          {
+            "code": "2010200",
+            "comment": "Um den Schutz der Bevölkerung und hohe Qualitätsstandards zu gewährleisten, müssen für bestimmte Tätigkeiten einschlägige Fähigkeiten und Fachwissen nachgewiesen werden. Das betrifft auch Ihre Tätigkeit? Dann sind Sie hier richtig.",
+            "count": 111,
+            "name": "Befähigungs- und Sachkundenachweise"
+          },
+          {
+            "code": "2010300",
+            "comment": "Der Businessplan, die Rechtsform, die Finanzierung – ein Gründungsvorhaben bringt viele Fragen mit sich. Sie brauchen Hilfe? Es gibt vielfältige Unterstützung und Förderung. Angebote zur Beratung und einschlägige Netzwerke finden Sie hier.",
+            "count": 7,
+            "name": "Beratung und Netzwerke"
+          },
+          {
+            "code": "2010400",
+            "comment": "Von der Fahrschule über die Gaststätte bis hin zum Waffenhandel – für einige Geschäftsbetriebe und Tätigkeiten beziehungsweise die Ausübung bestimmter Berufe benötigen Sie besondere Genehmigungen. Sie brauchen eine spezielle Erlaubnis? Hier sind Sie richtig.",
+            "count": 248,
+            "name": "Erlaubnisse und Genehmigungen"
+          },
+          {
+            "code": "2010600",
+            "comment": "Der optimale Geschäftsstandort hängt von unterschiedlichen Faktoren wie der Branche, Lieferantennähe und vielem mehr ab. Besonders für Existenzgründerinnen und -gründer ist die Wahl des geeigneten Standorts wichtig. Hier haben wir für Sie Leistungen und Informationen zusammengestellt, damit Sie den optimalen Platz für Ihr Unternehmen finden.",
+            "count": 9,
+            "name": "Standortsuche und Standortwahl"
+          }
+        ],
+        "code": "2010000",
+        "comment": "Möchten Sie den Sprung in die Selbständigkeit wagen? Wissen Sie schon wie und wo? Ihnen stehen zahlreiche Beratungsangebote zur Verfügung. Habe ich Anspruch auf finanzielle Förderung? Welche Voraussetzungen gelten? Welche Erlaubnisse und Genehmigungen werden benötigt?",
+        "count": 432,
+        "name": "Unternehmensstart und Gewerbezulassung"
+      },
+      {
+        "children": [
+          {
+            "code": "2020100",
+            "comment": "Schon registriert? In vielen Fällen ist es wichtig, dass Sie oder Ihr Unternehmen in ein Register eingetragen werden. Sie wollen eine Eintragung vornehmen lassen? Hier finden Sie die relevanten Informationen.",
+            "count": 81,
+            "name": "Eintragung in Register"
+          },
+          {
+            "code": "2020200",
+            "comment": "Sie wollen es schwarz auf weiß? Oder mit einer Kartenansicht? Dann sind Sie hier richtig. Register erfüllen meist eine Publikations-, Beweis-, Kontroll- oder eine Schutzfunktion. Hier finden Sie Kontakte und Informationen über das Thema Auskünfte und Auszüge aus Registern.",
+            "count": 28,
+            "name": "Auszüge aus Registern"
+          }
+        ],
+        "code": "2020000",
+        "comment": "Damit alles seine Ordnung hat: Die Verwaltung sammelt, verzeichnet und veröffentlicht umfangreiche Datenbestände. Ihr Unternehmen benötigt Informationen aus einem Kataster oder einem Register? Sie wollen sich ein- beziehungsweise austragen? Hier haben wir Leistungen und Kontaktstellen für Sie zusammengefasst",
+        "count": 108,
+        "name": "Register und Kataster"
+      },
+      {
+        "children": [
+          {
+            "code": "2030100",
+            "comment": "Die richtigen Mitarbeiterinnen und Mitarbeiter sind entscheidend für den Erfolg eines Unternehmens. Damit es menschlich und fachlich mit den neuen Kolleginnen und Kollegen passt, unterstützt die Verwaltung Unternehmen bei der Suche. Entsprechende Informationen und Services finden Sie hier.",
+            "count": 13,
+            "name": "Personal finden"
+          },
+          {
+            "code": "2030200",
+            "comment": "Wo müssen Mitarbeiterinnen und Mitarbeiter angemeldet werden? Welche sonstigen Formalitäten sind zu beachten? Sie wollen neue Kolleginnen und Kollegen für Ihr Unternehmen einstellen? Informationen und Leistungen der Verwaltung zu diesem Thema finden Sie hier.",
+            "count": 38,
+            "name": "Personal einstellen"
+          },
+          {
+            "code": "2030300",
+            "comment": "Die Aus- und Weiterbildung der eigenen Mitarbeiterinnen und Mitarbeiter ist von Vorteil für alle Beteiligten und gewinnt im immer stärker werdenden Wettbewerb um Fachkräfte zunehmend an Bedeutung. Hier haben wir Informationen über die Themen Aus- und Weiterbildung sowie Sachkundenachweise und die entsprechenden Services der Verwaltung für Sie gebündelt.",
+            "count": 68,
+            "name": "Aus-, Weiterbildung und Sachkunde"
+          },
+          {
+            "code": "2030400",
+            "comment": "Was soll wie und wo gemeldet werden, wenn sich beispielsweise das Beschäftigungsverhältnis meiner Mitarbeiterin oder meines Mitarbeiters ändert? Insbesondere im Zusammenhang mit der sozialen Sicherung Ihrer Arbeitnehmerinnen und Arbeitnehmer ist eine Vielzahl an gesetzlichen Vorgaben zu beachten. Die entsprechenden Informationen und Services finden Sie hier.",
+            "count": 78,
+            "name": "Mitarbeiterbezogene Meldepflichten"
+          },
+          {
+            "code": "2030500",
+            "comment": "Mitarbeitende schützen, Gefahren minimieren: Sie brauchen Informationen über Arbeitszeitsonderregelungen? In Ihrem Unternehmen arbeiten Sie mit gefährlichen Stoffen oder Anlagen? Von Ausnahmegenehmigungen bis zum Gesundheitszeugnis – hier finden Sie Informationen und Services der Verwaltung rund um den Arbeitsschutz.",
+            "count": 31,
+            "name": "Arbeitssicherheit"
+          },
+          {
+            "code": "2030600",
+            "comment": "Familienfreundlichkeit ist ein wichtiger Standort- und Wettbewerbsfaktor für Unternehmen in Deutschland. Studien zeigen: Je besser die Vereinbarkeit von Familie und Beruf gelingt, desto mehr Fachkräfte stehen dem Arbeitsmarkt zur Verfügung. Um Familien wirtschaftliche Stabilität zu bieten, gibt es besondere Regelungen. Informationen und Services dazu finden Sie hier.",
+            "count": 7,
+            "name": "Schwangerschaft und Elternschaft"
+          },
+          {
+            "code": "2030700",
+            "comment": "Neben den gewöhnlichen Arbeitszeitmodellen gibt es einige Sonderregelungen. Die Altersteilzeit oder das Wintergeld für Beschäftigte in witterungsabhängigen Branchen sind Beispiele hierfür. Informationen und Services zu diesen Regelungen haben wir hier für Sie zusammengefasst.",
+            "count": 12,
+            "name": "Sonderregelungen der Arbeitszeit"
+          },
+          {
+            "code": "2030800",
+            "comment": "Von der Stilllegung eines Betriebs bis hin zum Erreichen einer bestimmten Altersgrenze – das Arbeitsverhältnis kann aus zahlreichen Gründen enden. Hier haben wir Leistungen und Services für bestimmte Fälle für Sie zusammengestellt.",
+            "count": 6,
+            "name": "Beendigung von Arbeitsverhältnissen"
+          }
+        ],
+        "code": "2030000",
+        "comment": "Sie leiten einen Betrieb mit Beschäftigten? Wie sieht es mit der Sozialversicherung aus? Wie bezahlt man die Lohnsteuer und welche Meldepflichten gibt es? Damit Sie als Arbeitgeberin oder Arbeitgeber den Überblick über Ihre Rechte und Pflichten behalten, finden Sie hier umfangreiche Informationen über arbeitsrechtliche Aspekte.",
+        "count": 212,
+        "name": "Arbeitgeber sein"
+      },
+      {
+        "children": [
+          {
+            "code": "2040100",
+            "comment": "Unternehmen müssen für ihre Mitarbeiterinnen und Mitarbeiter diverse Steuern und Abgaben leisten, beispielsweise Beiträge zur gesetzlichen Kranken- und Rentenversicherung. Für bestimmte Arbeitsformen (z. B. Minijob) gelten besondere Regelungen.",
+            "count": 38,
+            "name": "Steuern und Abgaben für Mitarbeiter"
+          },
+          {
+            "code": "2040200",
+            "comment": "Betriebe können z. B. umsatz- oder gewerbesteuerpflichtig sein. Steuerliche Besonderheiten können bei grenzüberschreitenden Tätigkeiten gelten.",
+            "count": 168,
+            "name": "Steuern und Abgaben für Betriebe"
+          }
+        ],
+        "code": "2040000",
+        "comment": "Mit Steuern und Abgaben leisten Unternehmen einen wichtigen Beitrag zur Finanzierung der öffentlichen Aufgaben. Unter anderem werden sie als Arbeitgeber, Produzenten oder Händler besteuert, zum Beispiel durch Umsatzsteuer, Gewerbesteuer oder Einkommensteuer. Alle Services und Informationen über das Thema Steuern und Abgaben finden Sie hier.",
+        "count": 205,
+        "name": "Steuern und Abgaben"
+      },
+      {
+        "children": [
+          {
+            "code": "2050100",
+            "comment": "Die Lage und die Kundennähe passen? Grundbuch oder Liegenschaftsbuch beziehungsweise Liegenschaftskarte dokumentieren Eigentum, Belastungen oder Rechte rund um Gewerbeimmobilien.",
+            "count": 11,
+            "name": "Kauf, Miete und Pacht"
+          },
+          {
+            "code": "2050200",
+            "comment": "Wo sich Unternehmen ideal ansiedeln, unterliegt je nach Branche unterschiedlichen Faktoren. Fest steht: Der richtige Standort ist für Gründende und Unternehmerinnen und Unternehmer besonders wichtig. Vom Flächennutzungsplan bis zur Grundstücksvermessung – hier finden Sie Leistungen und Services rund um Ihren Standort.",
+            "count": 13,
+            "name": "Standortsuche"
+          },
+          {
+            "code": "2050300",
+            "comment": "Damit Kunden Ihr Unternehmen gut erreichen und die Infrastruktur funktioniert: Hier haben wir Informationen und Behördenkontakte für Unternehmen zum Thema Erschließung zusammengestellt – von der Erteilung einer Hausnummer bis zum Anschluss an die Wasserversorgung.",
+            "count": 27,
+            "name": "Erschließung und Infrastruktur"
+          },
+          {
+            "code": "2050400",
+            "comment": "Mischgebiet, Gewerbegebiet oder Denkmalschutz: hier finden Sie Leistungen der Verwaltung, Behördenkontakte sowie Informationen über Sachverständige in verschiedenen Gewerben für Ihre Bauplanung.",
+            "count": 45,
+            "name": "Bauplanung"
+          },
+          {
+            "code": "2050500",
+            "comment": "Sie benötigen eine Baugenehmigung, einen Anliegernachweis oder eine Abbruchgenehmigung? Sie wollen den Verkehrswert ermitteln lassen oder brauchen einen Energieausweis? In diesem Bereich finden Unternehmen Behördenkontakte und Services rund um das Thema Bauverfahren.",
+            "count": 23,
+            "name": "Bauverfahren"
+          },
+          {
+            "code": "2050600",
+            "comment": "Um Menschen und die Umwelt zu schützen, erteilen die Behörden bei Bedarf Auflagen für Gebäude. Der Brandschutz ist in diesem Bereich besonders wichtig. Hier finden Unternehmen Behördenkontakte und Verwaltungsleistungen rund um sichere Gebäude.",
+            "count": 4,
+            "name": "Brandschutz und sonstige Auflagen"
+          }
+        ],
+        "code": "2050000",
+        "comment": "Bei Geschäften und Unternehmen sind ein geeigneter Standort und optimale Räumlichkeiten für den Erfolg entscheidend. Was gibt es auf der einen Seite bei Miete und Pacht und auf der anderen Seite beim Kauf und Bau zu beachten? Welche Auflagen gilt es zu erfüllen?",
+        "count": 99,
+        "name": "Bauen und Immobilien"
+      },
+      {
+        "children": [
+          {
+            "code": "2060100",
+            "comment": "Bei den Themen Finanzierung und Fördermöglichkeiten hilft der Staat Existenzgründerinnen und Existenzgründern, sowie Unternehmen durch professionellen Rat zu unternehmerischen Fragestellungen. Externe Beratung wird in vielen Fällen finanziell vom Staat unterstützt.",
+            "count": 13,
+            "name": "Finanzierungs- und Förderberatung"
+          },
+          {
+            "code": "2060200",
+            "comment": "Haben Sie bereits eine Vorstellung von Ihrem Kapitalbedarf? Die Basis für Ihre erfolgreiche Gründung ist eine solide Finanzierung. Dabei muss das Finanzierungsmodell zu Ihnen und Ihrem Vorhaben passen. Services und Kontakte zur Gründungsfinanzierung haben wir hier für Sie zusammengestellt.",
+            "count": 6,
+            "name": "Gründungsfinanzierung"
+          },
+          {
+            "code": "2060300",
+            "comment": "Wenn Ihre Kundschaft nicht zahlt oder im Fall von Elementarschäden: Mit Soforthilfen, Entschädigungen oder Beihilfen können Unternehmen Krisen und finanzielle Einbußen besser bewältigen. Hier finden Sie Informationen über die Bewältigung von Krisen.",
+            "count": 35,
+            "name": "Finanzierung zur Krisenbewältigung"
+          },
+          {
+            "code": "2060500",
+            "comment": "Unternehmen und Startups, die planen, sich in Deutschland niederzulassen, ihren Firmensitz am Standort zu erweitern oder neue Märkte zu erschließen, können auf weitreichende Fördermöglichkeiten von Bund, Ländern und Kommunen zurückgreifen. Informationen zu den Angeboten finden Sie hier.",
+            "count": 20,
+            "name": "Wirtschaftsförderung"
+          },
+          {
+            "code": "2060600",
+            "comment": "Der Wohnungs- und Städtebau wird mit verschiedenen Förderprogrammen unterstützt; ebenso die Modernisierung von bereits vorhandenem Wohnraum. Dies umfasst beispielsweise Aspekte wie sozialen Wohnungsbau, Breitbandausbau, Energetische Sanierungen oder Behindertengerechtigkeit.",
+            "count": 24,
+            "name": "Infrastruktur-, Bau- und Wohnförderung"
+          },
+          {
+            "code": "2060700",
+            "comment": "Umsteigen auf erneuerbare Energien und Steigerung der Energieeffizienz - das reduziert die Kosten und schont die Umwelt. Damit das möglichst einfach klappt, bieten Bund, Länder und Kommunen eine Reihe von Förder- und Beratungsprogramme für Unternehmen. Informationen dazu finden Sie hier.",
+            "count": 26,
+            "name": "Förderung von Energie und Klimaschutz"
+          },
+          {
+            "code": "2060800",
+            "comment": "Ob Filmproduktion, Theater, kulturelle Projekte, Literatur oder Denkmäler: Kultur ist ein essenzieller Teil unserer Gesellschaft. Damit das so bleibt, finden Sie hier wichtige Informationen und eine Vielzahl an Förderangeboten für die Bereiche Kunst und Kultur.",
+            "count": 34,
+            "name": "Förderung von Kultur"
+          },
+          {
+            "code": "2060900",
+            "comment": "Wissen ist eine zentrale Ressource für Wirtschaft und Gesellschaft. Der Staat bietet daher Förderprogramme für Einrichtungen, Organisationen, Projekte, Vorhaben und Maßnahmen in Bildung, Forschung und Entwicklung. Informationen dazu finden Sie hier.",
+            "count": 24,
+            "name": "Förderung von Bildung und Forschung"
+          },
+          {
+            "code": "2060990",
+            "comment": "Weitere Förderangebote und Informationen für Unternehmen und Organisationen finden Sie hier.",
+            "count": 46,
+            "name": "Weitere Förderbereiche"
+          }
+        ],
+        "code": "2060000",
+        "comment": "Sie denken an die Zukunft und möchten neue Märkte erschließen oder in neue Maschinen investieren? Damit Sie als Unternehmen langfristig wettbewerbsfähig bleiben, gibt es umfangreiche staatliche Unterstützung. Auch in unternehmerischen Krisen gibt es zahlreiche Hilfsangebote. Hier finden Sie Informationen über Förderungen, Finanzierung und Beratung.",
+        "count": 196,
+        "name": "Finanzierung und Förderung"
+      },
+      {
+        "children": [
+          {
+            "code": "2070100",
+            "comment": "Sie arbeiten in einem anderen EU-Land? Oder Sie möchten vorübergehend beziehungsweise gelegentlich Ihren Beruf in Deutschland ausüben oder Ihre Dienstleistung anbieten? Hier finden Sie heraus, was zu beachten ist.",
+            "count": 22,
+            "name": "Grenzüberschreitende Tätigkeit"
+          },
+          {
+            "code": "2070200",
+            "comment": "Welche Regeln gelten für grenzüberschreitenden Handel? Zum Schutz vor Gefahren und zur Einhaltung internationaler Abkommen gibt es einige Import-Ausnahmen und Beschränkungen. Deutschland hat eine lange Exporttradition. Doch was muss bei der Ausfuhr beachtet werden? Entsprechende Informationen und Verwaltungsleistungen finden Sie hier.",
+            "count": 85,
+            "name": "Import und Export"
+          },
+          {
+            "code": "2070300",
+            "comment": "Deutsche Unternehmen sind häufig international vernetzt. Ihr Unternehmen möchte eine Tochtergesellschaft im Ausland gründen? Sie wollen mit einem ausländischen Partner kooperieren? In diesem Bereich finden Sie Behördenkontakte und Informationen über das Thema Außenwirtschaftsförderung und Auslandsinvestitionen.",
+            "count": 9,
+            "name": "Außenwirtschaftsförderung und -investitionen"
+          }
+        ],
+        "code": "2070000",
+        "comment": "Sie wollen mit Ihrem Unternehmen ins Auslandsgeschäft einsteigen oder sind bereits grenzüberschreitend tätig? Was gilt es zu beachten, wenn Waren und Dienstleistungen importiert oder exportiert werden? In welchen Fällen gibt es Außenwirtschaftsförderungen und -investitionen?",
+        "count": 113,
+        "name": "Auslandsgeschäft"
+      },
+      {
+        "children": [
+          {
+            "code": "2080100",
+            "comment": "In einer öffentlichen Ausschreibung macht eine Behörde einen bestimmten Bedarf deutlich und fordert potenzielle Anbieter auf, ein Angebot zu unterbreiten. Hier finden Sie allgemeine Informationen zur öffentlichen Vergabe.",
+            "count": 24,
+            "name": "Informationen zur öffentlichen Vergabe"
+          },
+          {
+            "code": "2080200",
+            "comment": "Sie sind an öffentlichen Aufträgen interessiert? Im Internet können Sie sich auf Vergabeplattformen einen Überblick über aktuelle Ausschreibungen machen.",
+            "count": 3,
+            "name": "Elektronische Vergabeplattformen"
+          },
+          {
+            "code": "2080300",
+            "comment": "Wann und wie werden die EU-Vorschriften angewandt? Ist Ihr Unternehmen in der EU niedergelassen, können Sie an jeder öffentlichen Ausschreibung in jedem beliebigen EU-Land teilnehmen.",
+            "count": 14,
+            "name": "EU-weite Ausschreibungen"
+          }
+        ],
+        "code": "2080000",
+        "comment": "Öffentliche Vergabe ist ein wichtiger Wirtschaftsfaktor: Die öffentliche Hand vergibt jedes Jahr Aufträge im dreistelligen Milliardenbereich an private Unternehmen. Hier finden Unternehmen Informationen und Services für faire und wirtschaftliche Vergabeverfahren.",
+        "count": 27,
+        "name": "Ausschreibungen und öffentliche Aufträge"
+      },
+      {
+        "children": [
+          {
+            "code": "2090100",
+            "comment": "Wie war die Ernte? Wie viele Schulabgänger und damit auch wie viele potenzielle Auszubildende gibt es in diesem Jahr? Aus den Statistiken der Verwaltung lassen sich zahlreiche Erkenntnisse für Ihr Unternehmen gewinnen. Hier finden Sie Verwaltungskontakte rund um das Thema statistische Auswertungen.",
+            "count": 4,
+            "name": "Statistische Auswertungen"
+          },
+          {
+            "code": "2090200",
+            "comment": "Für den großen Überblick: Unternehmen melden je nach Branche Zahlen, Daten und Fakten für Statistiken, die dann auch oft für alle nutzbar sind. In vielen Fällen geht das auch online. Hier finden Sie eine Übersicht über statistische und andere Meldungen sowie über die zuständigen Behörden.",
+            "count": 50,
+            "name": "Statistische Erhebungen und Meldepflichten"
+          }
+        ],
+        "code": "2090000",
+        "comment": "Benötigen Sie ein Fahrtenbuch für Ihre Dienstwagen? Was muss ein Start-Up dokumentieren? Welche Berichtspflichten ein Unternehmen hat, hängt von der Größe ab und ist von Branche zu Branche unterschiedlich. Hier finden Sie Verwaltungskontakte und Informationen über das Thema Statistik und Berichtspflichten.",
+        "count": 53,
+        "name": "Statistik- und Berichtspflichten"
+      },
+      {
+        "children": [
+          {
+            "code": "2100200",
+            "comment": "Sie planen ein Forschungsprojekt? Bestimmte Bereiche der Forschung erfordern zum Schutz von Menschen, Tieren und der Umwelt eine Genehmigung. Behördenkontakte und Informationen über das Thema Forschung haben wir hier für Sie zusammengestellt.",
+            "count": 3,
+            "name": "Erlaubnisse und Genehmigungen für Forschungsvorhaben"
+          },
+          {
+            "code": "2100300",
+            "comment": "Insbesondere im Gebiet der Forschung und Entwicklung spielt die Verknüpfung von Technologien, Kapazitäten und Wissen zu einem dichten Netz für Unternehmen und öffentlich-rechtliche Wissenschaftseinrichtungen eine sehr entscheidende und zentrale Rolle.",
+            "count": 7,
+            "name": "Forschungs- und Entwicklungsnetzwerke"
+          },
+          {
+            "code": "2100400",
+            "comment": "Aus der Forschung auf den Markt: Eine Stärke des Hochtechnologiestandortes Deutschland ist die Weiterentwicklung von wissenschaftlichen Erkenntnissen zu Produkten und Dienstleistungen. Hier finden Sie Informationen und Ansprechpersonen in der Verwaltung.",
+            "count": 17,
+            "name": "Wissens- und Technologietransfer"
+          },
+          {
+            "code": "2100500",
+            "comment": "Damit Innovationen sich im Markt etablieren und behaupten: Sie wollen Ihre Erfindung schützen lassen? Geistiges Eigentum muss wirksam geschützt werden - national und vor allem international. Informationen und Kontakte finden Sie hier.",
+            "count": 11,
+            "name": "Patente und geistiges Eigentum"
+          }
+        ],
+        "code": "2100000",
+        "comment": "Forschung und Entwicklung sind entscheidend für den Erfolg und die Wettbewerbsfähigkeit von Unternehmen. Die Verwaltung unterstützt Sie in Ihren Innovationsaktivitäten. Services und Informationen über das Thema Forschung und Entwicklung finden Sie hier.",
+        "count": 33,
+        "name": "Forschung und Entwicklung"
+      },
+      {
+        "children": [
+          {
+            "code": "2110100",
+            "comment": "Von Flug- und Fahrzeugführenden bis zu Gefahrgutbeauftragten: Eine Tätigkeit im Güterverkehr ist anspruchsvoll und herausfordernd. Bestimmte Qualifikationen und Sachkenntnisse von Personen bilden die Voraussetzung dafür, dass die Logistikbranche sicher und professionell arbeitet. Hier finden Sie Antworten auf Fragen zu Fahrerlaubnis, Sachkenntnissen und anderen Nachweisen rund um Flug-, Schiffs- und Straßenverkehr.",
+            "count": 31,
+            "name": "Fahrerlaubnis und Sachkenntnisse"
+          },
+          {
+            "code": "2110200",
+            "comment": "Ob via Straßenbahn, Schwertransport oder Binnenschiff: Damit Menschen und Waren sicher von A nach B kommen, benötigen einige Fahrzeuge und Transporte besondere Genehmigungen und Erlaubnisse. Einen Überblick erhalten Sie hier.",
+            "count": 67,
+            "name": "Transportgenehmigungen"
+          },
+          {
+            "code": "2110300",
+            "comment": "Zu Wasser, zu Lande und in der Luft – jedes Fahrzeug benötigt eine Zulassung. Von der Feinstaubplakette über Zulassungsbescheinigungen bis hin zur Hauptuntersuchung finden Sie hier Informationen über das Thema An- und Abmeldung von Fahrzeugen.",
+            "count": 36,
+            "name": "An- und Abmelden von Fahrzeugen"
+          }
+        ],
+        "code": "2110000",
+        "comment": "Ihr Unternehmen ist im Bereich Logistik und Transport tätig? Sie besitzen Dienstfahrzeuge oder betreiben einen Fuhrpark? Da sind viele Formalitäten zu erledigen, wie das An- und Abmelden von Fahrzeugen über die Nachweise von Fahrerlaubnissen und Sachkenntnissen sowie dem Einholen von Transportgenehmigungen im Verkehr.",
+        "count": 129,
+        "name": "Logistik und Transport"
+      },
+      {
+        "children": [
+          {
+            "code": "2120100",
+            "comment": "Sei es durch Lärm, Erschütterungen oder andere Emissionen: Anlagen wirken oft auf die Umwelt ein. Für den Betrieb benötigen Sie daher in vielen Fällen Genehmigungen und sind zu regelmäßigen Überprüfungen verpflichtet. Informationen und Services finden Sie hier.",
+            "count": 90,
+            "name": "Anlagenbetrieb und -prüfung"
+          },
+          {
+            "code": "2120200",
+            "comment": "Zum Schutz von Mensch und Natur ist der Umgang mit bestimmten Stoffen und der Vertrieb bestimmter Waren reguliert. Das gilt insbesondere für Arzneimittel, Wirkstoffe oder besonders gefährliche Stoffe, wie beispielsweise radioaktives Material. Die notwendigen Informationen finden Sie hier.",
+            "count": 58,
+            "name": "Produkt- und Stoffzulassung"
+          },
+          {
+            "code": "2120300",
+            "comment": "Ein hohes Maß an Sicherheit erreichen Unternehmen unter anderem dann, wenn Prozesse oder Abläufe reibungslos funktionieren. Das gilt für Anlagen, geschultes Fachpersonal und natürlich das Produkt selbst. Verwaltungsleistungen zu Prüfungen und Nachweisen, die Sicherheitsmaßnahmen und Know-how dokumentieren, haben wir hier für Sie zusammengestellt.",
+            "count": 122,
+            "name": "Prüfung und Nachweise für Sachkunde und Sicherheit"
+          }
+        ],
+        "code": "2120000",
+        "comment": "Bei dem Einrichten von Gebäuden, der Inbetriebnahme von Betriebsanlagen sowie dem sicheren und sachkundigen Umgang mit gefährlichen Stoffen oder Waren sind Vorschriften zu beachten, die insbesondere dem Schutz von Mensch und Umwelt dienen. Hier finden Unternehmen wichtige Informationen zu relevanten Themen wie Anlagenprüfungen bis hin zu Produktzulassungen.",
+        "count": 237,
+        "name": "Anlagen, Waren und Stoffe"
+      },
+      {
+        "children": [
+          {
+            "code": "2130100",
+            "comment": "Sie wollen eine spezielle Form von Abfall entsorgen? Die ordnungsgemäße Abfallentsorgung und konsequente Reduzierung von Schadstoffen und Emissionen schützt Klima und Umwelt. Verwaltungsleistungen und Informationen den richtigen Umgang mit Abfall, Emissionen und Schadstoffen verschiedener Art finden Sie hier.",
+            "count": 70,
+            "name": "Abfall, Schadstoffe und Emissionen"
+          },
+          {
+            "code": "2130200",
+            "comment": "Eine intakte Tier- und Pflanzenwelt und eine lebendige Natur sind wichtig für unsere Lebensqualität. Hier finden Sie Services und Informationen über das Thema Naturschutz – beispielsweise über den richtigen Umgang mit Abfällen, Chemikalien und Emissionen.",
+            "count": 60,
+            "name": "Tier-, Pflanzen- und Naturschutz"
+          }
+        ],
+        "code": "2130000",
+        "comment": "Aus den Augen, aus dem Sinn? Diese Devise bei Abfall und Emissionen ist lange vorbei. Heute schützen Unternehmen die Umwelt und das Klima durch nachhaltigen Umgang mit Rohstoffen sowie konsequente Reduzierung von Schadstoffen und Emissionen. In diesem Bereich haben wir Informationen und Verwaltungsleistungen gebündelt.",
+        "count": 120,
+        "name": "Abfall und Umweltschutz"
+      },
+      {
+        "children": [
+          {
+            "code": "2140100",
+            "comment": "Von Einrichtungen, Produkten oder Lebensmitteln können auch gesundheitliche Gefahren ausgehen. Diese aufzudecken und damit die Gesundheit der Verbraucherinnen und Verbraucher zu schützen, ist Aufgabe des Verbraucherschutzes.",
+            "count": 34,
+            "name": "Verbraucherschutz"
+          },
+          {
+            "code": "2140200",
+            "comment": "Konkurrenz belebt das Geschäft. Zum Schutz vor sozial und volkswirtschaftlich schädlichen Auswüchsen gibt es Verhaltensregeln für das Geschäftsleben. Sie sehen sich regelwidrigem Verhalten ausgesetzt oder haben zumindest einen Verdacht? Verwaltungsleistungen und Kontakte zum Thema finden Sie hier.",
+            "count": 12,
+            "name": "Beschwerden und Petitionen"
+          },
+          {
+            "code": "2140300",
+            "comment": "Keine Einigung in Sicht? Es gibt Konflikte, die Unternehmen nicht selbst lösen können und deshalb ein Gericht anrufen. Informationen über und Verwaltungsleistungen zum Thema Justiz und Recht finden Sie hier.",
+            "count": 5,
+            "name": "Gerichtliche Entscheidungen"
+          },
+          {
+            "code": "2140400",
+            "comment": "Als Unternehmen sind Sie auf ein verlässliches Zahlungsverhalten Ihrer Kundinnen und Kunden angewiesen. Sie haben Schwierigkeiten mit Kundenzahlungen? Zur Durchsetzung Ihrer Geldforderungen gibt es verschiedene Instrumente. Entsprechende Verwaltungsleistungen rund um das Thema Schuldner und Mahnungen finden Sie hier.",
+            "count": 3,
+            "name": "Mahnwesen"
+          },
+          {
+            "code": "2140500",
+            "comment": "Faire und durchsetzbare Regeln sind die Grundlage für wirtschaftliches Wachstum und Wohlstand. Ein funktionierender Wettbewerb liegt sowohl im Interesse der Verbraucherinnen und Verbraucher als auch der Unternehmen. Verwaltungsleistungen rund um das Thema Rechtsmittel haben wir hier für Sie zusammengestellt.",
+            "count": 4,
+            "name": "Rechtsmittel im Verwaltungsverfahren"
+          }
+        ],
+        "code": "2140000",
+        "comment": "Gleiches Recht für alle: Hier finden Sie Informationen und Services, mit denen Unternehmen ihr Recht durchsetzen und die Einhaltung von Regeln überprüfen können – vom Mahnen offener Forderungen über Rechtsmittel bis hin zu Petitionen und Beschwerden.",
+        "count": 50,
+        "name": "Verbraucherschutz, Compliance und Recht"
+      },
+      {
+        "children": [
+          {
+            "code": "2150100",
+            "comment": "Sie planen eine Veranstaltung – beispielsweise im Bereich der Luftfahrt oder in Verbindung mit Glücksspiel? Sie haben einen Schaustellerbetrieb oder sind im Reisegewerbe tätig? Verwaltungsleistungen und Informationen über die Planung und Genehmigungen von Veranstaltungen finden Sie hier.",
+            "count": 19,
+            "name": "Messen, Straßenfeste und Sonderveranstaltungen"
+          },
+          {
+            "code": "2150200",
+            "comment": "Ob Sonderöffnungszeiten zum Straßenfest oder Veranstaltung zum Firmenjubiläum – das Erlebnis für Ihre Kundschaft steht im Mittelpunkt. Doch welche Genehmigungen brauchen Sie hierfür, wo bekommen Sie sie und wann müssen sie vorliegen? Services und Informationen über Sonderöffnungszeiten und -genehmigungen finden Sie hier.",
+            "count": 15,
+            "name": "Sonderöffnungszeiten und -genehmigungen"
+          }
+        ],
+        "code": "2150000",
+        "comment": "Plant Ihr Unternehmen eine größere Veranstaltung wie etwa eine Messe oder Sie möchten Sonderöffnungszeiten für Ihr Geschäft zum Straßenfest beantragen? Dann benötigen Sie dafür entsprechende Genehmigungen. Was es dabei zu beachten gibt und wann eine Anmeldung bei den Behörden erforderlich ist, erfahren Sie hier.",
+        "count": 22,
+        "name": "Veranstaltungen"
+      },
+      {
+        "children": [
+          {
+            "code": "2160100",
+            "comment": "In diesem Bereich finden Sie Informationen und Behördenkontakte, wenn Sie Ihr Unternehmen aufgeben oder Ihre selbstständige Tätigkeit dauerhaft oder zeitweise einstellen möchten – von der Gewerbeabmeldung bis zur Löschung aus Registern.",
+            "count": 16,
+            "name": "Betriebsaufgabe und zeitweise Stilllegung"
+          },
+          {
+            "code": "2160200",
+            "comment": "Ein bestehendes Unternehmen fortzuführen, ist für viele Unternehmerinnen und Unternehmer attraktiv: Der Betrieb ist bereits am Markt etabliert, es gibt einen Kundenstamm und ein Netzwerk zu Partnern oder Dienstleistern. Hier finden Sie Verwaltungsleistungen und Behördenkontakte zum Thema.",
+            "count": 13,
+            "name": "Betriebsübernahme"
+          },
+          {
+            "code": "2160300",
+            "comment": "Ist Ihr Unternehmen in finanzielle Schwierigkeiten geraten, ist in manchen Fällen ein Insolvenzverfahren notwendig. In anderen Fällen kann eine außergerichtliche Sanierung von Vorteil sein: Sie sparen Kosten für Gericht, Verwaltung und Insolvenzverwalter und der Sanierungsversuch muss nicht öffentlich gemacht werden. Hier finden Sie Verwaltungsleistungen und Behördenkontakte, die Sie in Ihrer Notlage unterstützen.",
+            "count": 10,
+            "name": "Sanierung und Insolvenz"
+          }
+        ],
+        "code": "2160000",
+        "comment": "Wer führt das Unternehmen in die Zukunft? Welche Formalitäten gilt es bei der Aufgabe eines Geschäfts oder der zeitweiligen Stilllegung zu erledigen? Was ist bei der Übernahme eine bestehenden Betriebs zu beachten? Was bedeutet Insolvenz und wann ist eine Sanierung von Vorteil? Hier haben wir entsprechende Behördenkontakte und Verwaltungsleistungen für Sie zusammengestellt.",
+        "count": 26,
+        "name": "Geschäftsauflösung und Unternehmensübergang"
+      }
+    ],
+    "code": "2000000",
+    "comment": "Informationen und Services für Unternehmen in allen geschäftlichen Belangen.",
+    "count": 1585,
+    "name": "Geschäftslagen für Unternehmen"
+  }
+]
