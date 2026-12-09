@@ -3,31 +3,31 @@
     "key": "situation.umzug-wohnen",
     "entityType": "situation",
     "name": "Moving & housing",
-    "description": "A person is planning a move, has just moved, is looking for a home or needs help with questions and problems relating to housing."
+    "description": "Whether you rent, own a flat or a house, or are planning a move, here you will find information about housing and moving."
   },
   {
-    "key": "situation.aufenthalt",
+    "key": "situation.migration-integration",
     "entityType": "situation",
-    "name": "Stay in Germany",
-    "description": "A person needs guidance on their residence status, immigration, residence permits (Aufenthaltstitel), asylum, extensions, legal requirements or long-term prospects in Germany."
+    "name": "Migration and integration",
+    "description": "Do you want to live and work in Germany? Are you looking for information on topics such as asylum and refugee protection? Do you want to study in Germany? You are in the right place. In this section, people from abroad will find advice services and information."
   },
   {
     "key": "situation.arbeit",
     "entityType": "situation",
     "name": "Work",
-    "description": "A person is looking for work, wants to establish themselves professionally, have their qualifications recognised, undertake further training or needs help with work-related questions."
+    "description": "Choose your career carefully! The old saying still holds true. To help you find the right profession, you will find numerous advice and support services here. You will also find answers to questions about self-employment, further training and much more."
   },
   {
     "key": "situation.familie",
     "entityType": "situation",
-    "name": "Family",
-    "description": "A person needs help with family matters, for example relating to a partnership, children, family reunification (Familienzusammenführung), care or changes within the family."
+    "name": "Partnership and family",
+    "description": "For many people, family is a very important part of life. Marriage, partnerships and families can take many different forms, and biological, adopted and foster children can be part of them. Sometimes patchwork and rainbow families come into being, or a parent is left raising children alone when a couple separates or a partner dies. Names change, documents are issued, and a great many administrative matters have to be dealt with."
   },
   {
     "key": "situation.fahrzeug",
     "entityType": "situation",
-    "name": "Vehicle",
-    "description": "A person needs guidance on vehicles, driving licences, vehicle registration (Zulassung), re-registration (Ummeldung), import or other administrative matters relating to mobility."
+    "name": "Mobility and vehicles",
+    "description": "Whether by your own vehicle, by bike or by public transport, mobility matters a great deal in our society. We offer you information on vehicles, driving licences, road traffic and support for certain types of mobility."
   },
   {
     "key": "category.meldung-wohnsitz",
@@ -52,5 +52,95 @@
     "entityType": "category",
     "name": "Household & other",
     "description": "A person needs guidance on other housing and household matters that do not fall under registration / place of residence, housing benefit or the broadcasting contribution, for example waste disposal, municipal fees, housing support (Wohnraumförderung), help with housing problems or other topics relating to housing."
+  },
+  {
+    "key": "category.weiterbildung",
+    "entityType": "category",
+    "name": "Further training",
+    "description": "You are never too old to learn! Further training, retraining, catching up on a school-leaving qualification or studying part-time alongside work can improve your career options. But how does vocational further training work, and what financial support is available? Here you will find information on further training and retraining."
+  },
+  {
+    "key": "category.jobsuche-arbeitslosigkeit",
+    "entityType": "category",
+    "name": "Job search and unemployment",
+    "description": "When you lose your job, many questions arise. Am I entitled to unemployment benefit (Arbeitslosengeld)? Where do I have to register? How am I insured? Where can I get support with my job search? Here you will find information and support on unemployment and looking for work."
+  },
+  {
+    "key": "category.anerkennung-auslaendischer-berufsqualifikationen",
+    "entityType": "category",
+    "name": "Recognition of foreign professional qualifications",
+    "description": "Did you gain your professional qualification abroad and want to work in your profession in Germany? Here you will find out what you need to do to have foreign professional and educational qualifications recognised and treated as equivalent."
+  },
+  {
+    "key": "category.berufszulassungen-berechtigungen",
+    "entityType": "category",
+    "name": "Professional licences and authorisations",
+    "description": "Do you want to work in a profession that requires a licence or permit? Here you will find all the information you need on your matter."
+  },
+  {
+    "key": "category.einwanderung",
+    "entityType": "category",
+    "name": "Immigration",
+    "description": "A person wants to immigrate to Germany, needs a residence permit (Aufenthaltstitel) or has questions about entry, residence, permanent settlement and related matters of immigration law."
+  },
+  {
+    "key": "category.asyl",
+    "entityType": "category",
+    "name": "Asylum",
+    "description": "A person is looking for information on asylum, refugee protection or other forms of protection and needs guidance on the asylum procedure, accommodation or their rights and obligations."
+  },
+  {
+    "key": "category.einbuergerung",
+    "entityType": "category",
+    "name": "Naturalisation",
+    "description": "A person wants to acquire German citizenship or needs information on the requirements, the procedure and the documents needed for naturalisation."
+  },
+  {
+    "key": "category.integration",
+    "entityType": "category",
+    "name": "Integration",
+    "description": "A person is looking for support in settling in and with social, linguistic, educational or professional integration in Germany, for example through integration courses, language support or advice."
+  },
+  {
+    "key": "category.fuehrerscheine",
+    "entityType": "category",
+    "name": "Driving licences",
+    "description": "A person needs guidance on driving licences, for example on issuing, extending, converting or exchanging a driving licence."
+  },
+  {
+    "key": "category.fahrzeugbesitz",
+    "entityType": "category",
+    "name": "Vehicle ownership",
+    "description": "A person needs guidance on owning, buying, registering (Zulassung), re-registering (Ummeldung), deregistering (Abmeldung), importing or selling a vehicle."
+  },
+  {
+    "key": "category.adoption-pflegekinder",
+    "entityType": "category",
+    "name": "Adoption and foster children",
+    "description": "A person wants to adopt a child, take in a foster child or needs information on the requirements, the procedure and the responsible advice centres."
+  },
+  {
+    "key": "category.kinderbetreuung",
+    "entityType": "category",
+    "name": "Childcare",
+    "description": "A person is looking for childcare or needs guidance on day nurseries (Kita), kindergartens, after-school care centres (Hort), all-day provision and the associated costs and support options."
+  },
+  {
+    "key": "category.eheschliessung",
+    "entityType": "category",
+    "name": "Getting married",
+    "description": "A person wants to get married or needs information on giving notice of marriage, the required evidence, the choice of surname and the responsible registry offices (Standesamt)."
+  },
+  {
+    "key": "category.scheidung",
+    "entityType": "category",
+    "name": "Divorce",
+    "description": "A person wants to get divorced or needs information on the divorce procedure, the recognition of foreign divorce judgments, and on maintenance and the division of property."
+  },
+  {
+    "key": "category.trennung-kind",
+    "entityType": "category",
+    "name": "Separation with a child",
+    "description": "A person or family needs support with a separation involving children, in particular on custody, contact rights, maintenance, choice of surname and help for parents who bring up children apart or alone."
   }
 ]
