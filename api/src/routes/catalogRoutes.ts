@@ -3,11 +3,13 @@ import { Router } from "express";
 import {
   Situation,
   Category,
+  Group,
   Service,
   ServiceTranslation,
   GraphTranslation,
 } from "#models";
 import { langQuerySchema } from "#schemas";
+import { buildCatalogTree } from "./catalogTree.ts";
 
 type DetailItem = { code?: string; text?: string; [key: string]: unknown };
 type LinkItem = { title?: string; uri?: string; [key: string]: unknown };
@@ -52,9 +54,10 @@ catalogRoutes.get("/graph", async (req, res) => {
   }
 
   const { lang } = parsed.data;
-  const [situations, categories, services] = await Promise.all([
+  const [situations, categories, groups, services] = await Promise.all([
     Situation.find().lean(),
     Category.find().lean(),
+    Group.find().lean(),
     Service.find(
       {},
       {
@@ -62,7 +65,7 @@ catalogRoutes.get("/graph", async (req, res) => {
         name: 1,
         teaser: 1,
         description: 1,
-        categoryId: 1,
+        categoryIds: 1,
         previousStep: 1,
         mayBeRelevant: 1,
         fetchedAt: 1,
@@ -72,6 +75,8 @@ catalogRoutes.get("/graph", async (req, res) => {
 
   const graphServices = services.map(({ description, teaser, ...rest }) => ({
     ...rest,
+    // Deprecated: first category only, kept until the frontend reads `tree`.
+    categoryId: rest.categoryIds?.[0],
     teaser:
       typeof teaser === "string" && teaser.trim()
         ? teaser
@@ -84,7 +89,9 @@ catalogRoutes.get("/graph", async (req, res) => {
       isAiTranslated: false,
       situations,
       categories,
+      groups,
       services: graphServices,
+      tree: buildCatalogTree(situations, categories, groups, graphServices),
     });
     return;
   }
@@ -101,7 +108,9 @@ catalogRoutes.get("/graph", async (req, res) => {
       translationMissing: true,
       situations,
       categories,
+      groups,
       services: graphServices,
+      tree: buildCatalogTree(situations, categories, groups, graphServices),
     });
     return;
   }
@@ -113,27 +122,42 @@ catalogRoutes.get("/graph", async (req, res) => {
     serviceTranslations.map((t) => [String(t.serviceId), t]),
   );
 
+  const translatedSituations = situations.map((s) => {
+    const t = graphMap.get(`situation:${s.key}`);
+    return t ? { ...s, name: t.name, description: t.description } : s;
+  });
+  const translatedCategories = categories.map((c) => {
+    const t = graphMap.get(`category:${c.key}`);
+    return t ? { ...c, name: t.name, description: t.description } : c;
+  });
+  const translatedGroups = groups.map((g) => {
+    const t = graphMap.get(`group:${g.key}`);
+    return t ? { ...g, name: t.name, description: t.description } : g;
+  });
+  const translatedServices = graphServices.map((s) => {
+    const t = serviceMap.get(String(s._id));
+    return t
+      ? {
+          ...s,
+          name: t.name,
+          teaser: t.teaser?.trim() ? t.teaser : s.teaser,
+        }
+      : s;
+  });
+
   res.json({
     lang,
     isAiTranslated: true,
-    situations: situations.map((s) => {
-      const t = graphMap.get(`situation:${s.key}`);
-      return t ? { ...s, name: t.name, description: t.description } : s;
-    }),
-    categories: categories.map((c) => {
-      const t = graphMap.get(`category:${c.key}`);
-      return t ? { ...c, name: t.name, description: t.description } : c;
-    }),
-    services: graphServices.map((s) => {
-      const t = serviceMap.get(String(s._id));
-      return t
-        ? {
-            ...s,
-            name: t.name,
-            teaser: t.teaser?.trim() ? t.teaser : s.teaser,
-          }
-        : s;
-    }),
+    situations: translatedSituations,
+    categories: translatedCategories,
+    groups: translatedGroups,
+    services: translatedServices,
+    tree: buildCatalogTree(
+      translatedSituations,
+      translatedCategories,
+      translatedGroups,
+      translatedServices,
+    ),
   });
 });
 

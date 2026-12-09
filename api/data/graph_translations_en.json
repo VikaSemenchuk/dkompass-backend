@@ -142,5 +142,125 @@
     "entityType": "category",
     "name": "Separation with a child",
     "description": "A person or family needs support with a separation involving children, in particular on custody, contact rights, maintenance, choice of surname and help for parents who bring up children apart or alone."
+  },
+  {
+    "key": "group.haushalt.finanzen",
+    "entityType": "group",
+    "name": "Finances & subsidies",
+    "description": "One-time benefits, care allowances and tax-based housing support."
+  },
+  {
+    "key": "group.haushalt.immobilien",
+    "entityType": "group",
+    "name": "Household & property",
+    "description": "Household help on a mini-job basis, property tax and mine survey map."
+  },
+  {
+    "key": "group.haushalt.abfall",
+    "entityType": "group",
+    "name": "Waste & disposal",
+    "description": "Hand in packaging waste and request waste advice."
+  },
+  {
+    "key": "group.haushalt.eu",
+    "entityType": "group",
+    "name": "EU & consumer rights",
+    "description": "Moving within EU countries, equal treatment body and geo-blocking."
+  },
+  {
+    "key": "group.kinderbetreuung.kita",
+    "entityType": "group",
+    "name": "Day nursery (Kita) and childminding",
+    "description": "Apply for a Kita place, advice on admission, parental contributions and support programmes for childcare."
+  },
+  {
+    "key": "group.kinderbetreuung.hilfen",
+    "entityType": "group",
+    "name": "Help for families and youth welfare",
+    "description": "Help with upbringing, early help and support for young adults and unaccompanied minor refugees."
+  },
+  {
+    "key": "group.kinderbetreuung.hilfen.erziehung",
+    "entityType": "group",
+    "name": "Help with upbringing",
+    "description": "Help with upbringing, full-time foster care, intensive one-to-one support and children's homes."
+  },
+  {
+    "key": "group.kinderbetreuung.schule",
+    "entityType": "group",
+    "name": "School: start, change and support",
+    "description": "Starting school, compulsory schooling, changing schools and special schools."
+  },
+  {
+    "key": "group.kinderbetreuung.schule.start",
+    "entityType": "group",
+    "name": "Starting school and compulsory schooling",
+    "description": "Compulsory schooling, early enrolment, deferral, all-day schools and religious education."
+  },
+  {
+    "key": "group.kinderbetreuung.schule.wechsel",
+    "entityType": "group",
+    "name": "Changing schools and special schools",
+    "description": "Changing school catchment area, changing type of school, special schools and special educational support."
+  },
+  {
+    "key": "group.kinderbetreuung.bildung",
+    "entityType": "group",
+    "name": "Secondary school and qualifications",
+    "description": "Advice on secondary school, evening grammar school, vocational grammar school, external candidate examinations and qualifications."
+  },
+  {
+    "key": "group.kinderbetreuung.bildung.abschluesse",
+    "entityType": "group",
+    "name": "Qualifications and recognition",
+    "description": "Recognition of foreign school-leaving qualifications, school reports and education systems in other member states."
+  },
+  {
+    "key": "group.kinderbetreuung.beratung",
+    "entityType": "group",
+    "name": "Advice, protection and youth activities",
+    "description": "School psychology counselling, protection of children and young people, youth work and holiday activities."
+  },
+  {
+    "key": "group.kinderbetreuung.weitere",
+    "entityType": "group",
+    "name": "Other services",
+    "description": "Parental leave, household help, equal treatment office for EU workers and research projects in schools."
+  },
+  {
+    "key": "group.eheschliessung.heirat",
+    "entityType": "group",
+    "name": "Getting married and documents",
+    "description": "Giving notice of marriage, certificate of legal capacity to marry, certificates and recognition of marriages."
+  },
+  {
+    "key": "group.eheschliessung.namen",
+    "entityType": "group",
+    "name": "Changing a name",
+    "description": "Choice of surname for spouses and partners, and changing children's names."
+  },
+  {
+    "key": "group.eheschliessung.namen.ehegatten",
+    "entityType": "group",
+    "name": "Surnames of spouses and partners",
+    "description": "Declaration on choice of surname, change of surname and order of first names."
+  },
+  {
+    "key": "group.eheschliessung.namen.kind",
+    "entityType": "group",
+    "name": "Child's name",
+    "description": "Determining and changing a child's name."
+  },
+  {
+    "key": "group.trennung.unterhalt",
+    "entityType": "group",
+    "name": "Maintenance and maintenance advance payment",
+    "description": "Child maintenance, maintenance advance payment and official recording of maintenance claims."
+  },
+  {
+    "key": "group.trennung.sorge",
+    "entityType": "group",
+    "name": "Custody, guardian and representative",
+    "description": "Parental custody, guardianship, statutory representation and information from the custody register."
   }
 ]

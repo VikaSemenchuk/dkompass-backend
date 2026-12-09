@@ -1,8 +1,8 @@
 [
   {
     "id": "situation.umzug-wohnen",
-    "name": "Umzug & Wohnen",
-    "description": "Eine Person plant einen Umzug, ist gerade umgezogen, sucht eine Wohnung oder benötigt Unterstützung bei Fragen und Problemen rund ums Wohnen.",
+    "name": "Umzug und Wohnen",
+    "description": "Egal ob Sie zur Miete wohnen, eine Wohnung oder ein eigenes Haus besitzen oder einen Umzug planen, hier finden Sie Informationen rund ums Thema Wohnen und Umzug.",
     "intentExamples": [
       "Ich ziehe nach Rheinland-Pfalz.",
       "Ich bin gerade umgezogen. Was muss ich erledigen?",
@@ -14,9 +14,9 @@
     ]
   },
   {
-    "id": "situation.aufenthalt",
-    "name": "Aufenthalt",
-    "description": "Eine Person benötigt Orientierung zu ihrem Aufenthaltsstatus, Einwanderung, Aufenthaltstiteln, Asyl, Verlängerungen, rechtlichen Voraussetzungen oder langfristigen Perspektiven in Deutschland.",
+    "id": "situation.migration-integration",
+    "name": "Migration und Integration",
+    "description": "Möchten Sie in Deutschland leben und arbeiten? Suchen Sie Informationen rund um Themen wie Asyl und Flüchtlingsschutz? Möchten Sie in Deutschland studieren? Hier sind Sie richtig. In diesem Bereich finden Menschen aus dem Ausland Beratungsangebote und Informationen.",
     "intentExamples": [
       "Ich möchte nach Deutschland ziehen.",
       "Ich brauche einen Aufenthaltstitel.",
@@ -30,7 +30,7 @@
   {
     "id": "situation.arbeit",
     "name": "Arbeit",
-    "description": "Eine Person sucht Arbeit, möchte beruflich Fuß fassen, ihre Qualifikationen anerkennen lassen, sich weiterbilden oder benötigt Unterstützung bei arbeitsbezogenen Fragen.",
+    "description": "Augen auf bei der Berufswahl! Der alte Spruch gilt noch immer. Damit Sie auch den passenden Beruf finden, erhalten Sie hier zahlreiche Beratungs- und Hilfsangebote. Außerdem finden Sie Antworten auf Fragen zu Themen wie Selbstständigkeit, Weiterbildung und vielem mehr.",
     "intentExamples": [
       "Ich suche Arbeit.",
       "Ich möchte einen Job finden.",
@@ -43,8 +43,8 @@
   },
   {
     "id": "situation.familie",
-    "name": "Familie",
-    "description": "Eine Person benötigt Unterstützung bei familiären Angelegenheiten, etwa bei Partnerschaft, Kindern, Familienzusammenführung, Betreuung oder Veränderungen innerhalb der Familie.",
+    "name": "Partnerschaft und Familie",
+    "description": "Familie ist für viele ein sehr wichtiger Lebensbereich. Ehe, Partnerschaften und Familien können sehr unterschiedliche Gesichter haben, und leibliche und Adoptiv- sowie Pflege-Kinder können dazu gehören. Manchmal entstehen Patchwork- und Regenbogenfamilien oder Elternteile bleiben alleinerziehend, wenn Paare sich trennen oder ein Partner stirbt. Namen ändern sich, Urkunden werden ausgestellt, da sind eine Menge Verwaltungsleistungen abzuwickeln.",
     "intentExamples": [
       "Ich möchte meine Familie nach Deutschland holen.",
       "Ich möchte meine Frau oder meinen Mann nach Deutschland nachziehen lassen.",
@@ -57,8 +57,8 @@
   },
   {
     "id": "situation.fahrzeug",
-    "name": "Fahrzeug",
-    "description": "Eine Person benötigt Orientierung zu Fahrzeugen, Führerscheinen, Zulassung, Ummeldung, Import oder anderen mobilitätsbezogenen Verwaltungsangelegenheiten.",
+    "name": "Mobilität und Fahrzeuge",
+    "description": "Ob mit einem eigenen Fahrzeug, dem Fahrrad oder mit öffentlichen Verkehrsmitteln – Mobilität ist in unserer Gesellschaft von großer Bedeutung. Wir bieten Ihnen Informationen rund um Fahrzeuge, Führerscheine, Straßenverkehr oder Förderungen für bestimmte Mobilitätsarten.",
     "intentExamples": [
       "Ich möchte ein Auto anmelden.",
       "Ich muss mein Fahrzeug ummelden.",

@@ -1,0 +1,258 @@
+[
+  {
+    "key": "group.haushalt.finanzen",
+    "parentKey": "category.haushalt-weitere",
+    "name": "Finanzen & Zuschüsse",
+    "description": "Einmalige Leistungen, Pflegezuschüsse und steuerliche Wohnförderung.",
+    "order": 0,
+    "serviceIds": [
+      "B100019.LB.102713899",
+      "L100039.LB.288062960",
+      "B100019.LB.581678",
+      "B100019.LB.104579298"
+    ]
+  },
+  {
+    "key": "group.haushalt.immobilien",
+    "parentKey": "category.haushalt-weitere",
+    "name": "Haushalt & Immobilien",
+    "description": "Haushaltshilfe auf Minijob-Basis, Grundsteuer und Grubenbild.",
+    "order": 1,
+    "serviceIds": [
+      "B100019.LB.644070",
+      "L100039.LB.229939678",
+      "L100039.LB.345968810"
+    ]
+  },
+  {
+    "key": "group.haushalt.abfall",
+    "parentKey": "category.haushalt-weitere",
+    "name": "Abfall & Entsorgung",
+    "description": "Verpackungsabfälle abgeben und Abfallberatung anfragen.",
+    "order": 2,
+    "serviceIds": [
+      "L100039.LB.314196503",
+      "L100039.LB.8964020"
+    ]
+  },
+  {
+    "key": "group.haushalt.eu",
+    "parentKey": "category.haushalt-weitere",
+    "name": "EU & Verbraucherrechte",
+    "description": "Umzug in EU-Staaten, Gleichbehandlungsstelle und Geoblocking.",
+    "order": 3,
+    "serviceIds": [
+      "B100019.LB.102837924",
+      "B100019.LB.103710701",
+      "B100019.LB.102998738"
+    ]
+  },
+  {
+    "key": "group.kinderbetreuung.kita",
+    "parentKey": "category.kinderbetreuung",
+    "name": "Kita und Kindertagespflege",
+    "description": "Kita-Platz beantragen, Beratung zur Aufnahme, Elternbeiträge und Förderprogramme für die Kinderbetreuung.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.196209533",
+      "L100039.LB.8969463",
+      "L100039.LB.232133166",
+      "L100039.LB.232133162",
+      "B100019.LB.104102362"
+    ]
+  },
+  {
+    "key": "group.kinderbetreuung.hilfen",
+    "parentKey": "category.kinderbetreuung",
+    "name": "Hilfen für Familien und Jugendhilfe",
+    "description": "Hilfen zur Erziehung, Frühe Hilfen und Unterstützung für junge Volljährige und unbegleitete minderjährige Flüchtlinge.",
+    "order": 1,
+    "serviceIds": [
+      "L100039.LB.206342580",
+      "L100039.LB.231403502",
+      "L100039.LB.198620777"
+    ]
+  },
+  {
+    "key": "group.kinderbetreuung.hilfen.erziehung",
+    "parentKey": "group.kinderbetreuung.hilfen",
+    "name": "Hilfe zur Erziehung",
+    "description": "Hilfe zur Erziehung, Vollzeitpflege, intensive Einzelbetreuung und Kinderheim.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.8969306",
+      "L100039.LB.231380586",
+      "L100039.LB.231392283",
+      "L100039.LB.8937156"
+    ]
+  },
+  {
+    "key": "group.kinderbetreuung.schule",
+    "parentKey": "category.kinderbetreuung",
+    "name": "Schule: Start, Wechsel und Förderung",
+    "description": "Schulstart, Schulpflicht, Schulwechsel und Förderschule.",
+    "order": 2,
+    "serviceIds": []
+  },
+  {
+    "key": "group.kinderbetreuung.schule.start",
+    "parentKey": "group.kinderbetreuung.schule",
+    "name": "Schulstart und Schulpflicht",
+    "description": "Schulpflicht, vorzeitige Einschulung, Zurückstellung, Ganztagsschulen und Religionsunterricht.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.8965800",
+      "L100039.LB.230990791",
+      "L100039.LB.230990794",
+      "L100039.LB.8965622",
+      "L100039.LB.210548842"
+    ]
+  },
+  {
+    "key": "group.kinderbetreuung.schule.wechsel",
+    "parentKey": "group.kinderbetreuung.schule",
+    "name": "Schulwechsel und Förderschule",
+    "description": "Schulbezirkswechsel, Wechsel der Schulart, Förderschule und sonderpädagogische Förderung.",
+    "order": 1,
+    "serviceIds": [
+      "L100039.LB.232180303",
+      "L100039.LB.232180301",
+      "L100039.LB.231163201",
+      "L100039.LB.232991606",
+      "L100039.LB.8965521"
+    ]
+  },
+  {
+    "key": "group.kinderbetreuung.bildung",
+    "parentKey": "category.kinderbetreuung",
+    "name": "Weiterführende Schule und Abschlüsse",
+    "description": "Beratung zur weiterführenden Schule, Abendgymnasium, Berufliches Gymnasium, Schulfremdenprüfung und Abschlüsse.",
+    "order": 3,
+    "serviceIds": [
+      "L100039.LB.8970220",
+      "L100039.LB.232126212",
+      "L100039.LB.13622267",
+      "L100039.LB.232126204"
+    ]
+  },
+  {
+    "key": "group.kinderbetreuung.bildung.abschluesse",
+    "parentKey": "group.kinderbetreuung.bildung",
+    "name": "Abschlüsse und Anerkennung",
+    "description": "Anerkennung ausländischer Schulabschlüsse, Schulzeugnisse und Bildungswesen in anderen Mitgliedstaaten.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.253755391",
+      "L100039.LB.232346393",
+      "B100019.LB.102837930"
+    ]
+  },
+  {
+    "key": "group.kinderbetreuung.beratung",
+    "parentKey": "category.kinderbetreuung",
+    "name": "Beratung, Schutz und Jugendangebote",
+    "description": "Schulpsychologische Beratung, Schutz von Kindern und Jugendlichen, Jugendarbeit und Ferienangebote.",
+    "order": 4,
+    "serviceIds": [
+      "L100039.LB.8965560",
+      "L100039.LB.8970011",
+      "B100019.LB.579051",
+      "L100039.LB.197890892",
+      "L100039.LB.8959150",
+      "L100039.LB.8969851"
+    ]
+  },
+  {
+    "key": "group.kinderbetreuung.weitere",
+    "parentKey": "category.kinderbetreuung",
+    "name": "Weitere Leistungen",
+    "description": "Elternzeit, Haushaltshilfe, Gleichbehandlungsstelle für EU-Arbeitnehmer und Forschungsvorhaben an Schulen.",
+    "order": 5,
+    "serviceIds": [
+      "L100039.LB.203250725",
+      "B100019.LB.644070",
+      "B100019.LB.103710701",
+      "L100039.LB.8965840"
+    ]
+  },
+  {
+    "key": "group.eheschliessung.heirat",
+    "parentKey": "category.eheschliessung",
+    "name": "Heirat und Nachweise",
+    "description": "Heirat anmelden, Ehefähigkeitszeugnis, Urkunden und Anerkennung von Ehen.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.8967221",
+      "L100039.LB.8968001",
+      "L100039.LB.233018658",
+      "L100039.LB.8967201",
+      "L100039.LB.8967364",
+      "L100039.LB.13690136",
+      "B100019.LB.102837942"
+    ]
+  },
+  {
+    "key": "group.eheschliessung.namen",
+    "parentKey": "category.eheschliessung",
+    "name": "Namensänderung",
+    "description": "Namensführung der Ehegatten und Partner sowie Namensänderung bei Kindern.",
+    "order": 1,
+    "serviceIds": []
+  },
+  {
+    "key": "group.eheschliessung.namen.ehegatten",
+    "parentKey": "group.eheschliessung.namen",
+    "name": "Namensführung von Ehegatten und Partnern",
+    "description": "Erklärung zur Namensführung, Änderung des Familiennamens und Reihenfolge der Vornamen.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.8968126",
+      "L100039.LB.13692400",
+      "L100039.LB.13692354",
+      "L100039.LB.211080057",
+      "L100039.LB.196380842"
+    ]
+  },
+  {
+    "key": "group.eheschliessung.namen.kind",
+    "parentKey": "group.eheschliessung.namen",
+    "name": "Name des Kindes",
+    "description": "Namensbestimmung und Namensänderung für Kinder.",
+    "order": 1,
+    "serviceIds": [
+      "L100039.LB.196380843",
+      "L100039.LB.196380841",
+      "L100039.LB.196380840"
+    ]
+  },
+  {
+    "key": "group.trennung.unterhalt",
+    "parentKey": "category.trennung-kind",
+    "name": "Unterhalt und Unterhaltsvorschuss",
+    "description": "Kindesunterhalt, Unterhaltsvorschuss und Beurkundung von Unterhaltsansprüchen.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.231637415",
+      "L100039.LB.198562557",
+      "L100039.LB.8936301",
+      "L100039.LB.8969563",
+      "L100039.LB.252453205",
+      "L100039.LB.252453208"
+    ]
+  },
+  {
+    "key": "group.trennung.sorge",
+    "parentKey": "category.trennung-kind",
+    "name": "Sorge, Vormund und Beistand",
+    "description": "Sorgerecht, Vormundschaft, Beistandschaft und Auskunft aus dem Sorgeregister.",
+    "order": 1,
+    "serviceIds": [
+      "B100019.LB.102837941",
+      "L100039.LB.208731111",
+      "L100039.LB.336442214",
+      "L100039.LB.250054311",
+      "L100039.LB.8969605",
+      "B100019.LB.102837942"
+    ]
+  }
+]
