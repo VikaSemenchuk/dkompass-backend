@@ -2,11 +2,14 @@ import type { RequestHandler } from "express";
 import bcrypt from "bcryptjs";
 
 import type { CredentialType, VerifyEmailType } from "#schemas";
-import { EmailVerification, User } from "#models";
+import { EmailVerification, RefreshToken, User } from "#models";
 import { AuthError, HttpError } from "#errors";
 import {
+  REFRESH_COOKIE_NAME,
+  clearRefreshCookie,
   createToken,
   hashToken,
+  issueRefreshToken,
   sendAccountExistsEmail,
   sendVerificationEmail,
 } from "#auth";
@@ -42,6 +45,7 @@ export const verifyEmail: RequestHandler<unknown, {}, VerifyEmailType> = async (
   }
 
   const { accessToken } = await createToken(user);
+  await issueRefreshToken(res, user._id);
   res.json({ message: "Email address verified.", accessToken });
 };
 
@@ -90,5 +94,43 @@ export const login: RequestHandler<unknown, {}, CredentialType> = async (
   }
 
   const { accessToken } = await createToken(user);
+  await issueRefreshToken(res, user._id);
   res.json({ accessToken });
+};
+
+// ---------refresh---------
+
+export const refresh: RequestHandler = async (req, res) => {
+  const token = req.cookies?.[REFRESH_COOKIE_NAME];
+
+  if (typeof token !== "string") {
+    throw new AuthError(401, "Not logged in.");
+  }
+
+  const record = await RefreshToken.findOne({
+    tokenHash: hashToken(token),
+    expiresAt: { $gt: new Date() },
+  });
+  const user = record ? await User.findById(record.userId) : null;
+
+  if (!user) {
+    clearRefreshCookie(res);
+    throw new AuthError(401, "Session expired. Please log in again.");
+  }
+
+  const { accessToken } = await createToken(user);
+  res.json({ accessToken });
+};
+
+// ---------logout---------
+
+export const logout: RequestHandler = async (req, res) => {
+  const token = req.cookies?.[REFRESH_COOKIE_NAME];
+
+  if (typeof token === "string") {
+    await RefreshToken.deleteOne({ tokenHash: hashToken(token) });
+  }
+
+  clearRefreshCookie(res);
+  res.status(204).end();
 };
