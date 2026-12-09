@@ -1,35 +1,65 @@
 import type { NextFunction, Request, Response } from "express";
-import { clientIdHeaderSchema } from "#schemas";
+import jwt from "jsonwebtoken";
 
 export interface RequestOwner {
   id: string;
-  type: "guest" | "user";
+  type: "user";
+  userId: string;
+  role: string;
 }
 
 export interface OwnedRequest extends Request {
   owner?: RequestOwner;
 }
 
-/**
- * Resolves the current progress owner for the request.
- * Once auth/ JWT verification is enabled, verify Bearer/cookie JWT here first
- * (`owner = { id: `user:${sub}`, type: "user" }`) and fall back to X-Client-Id.
- */
 export function resolveOwner(
   req: OwnedRequest,
   res: Response,
   next: NextFunction,
 ): void {
-  const rawClientId = req.header("x-client-id");
-  const parsed = clientIdHeaderSchema.safeParse(rawClientId);
-
-  if (!parsed.success) {
-    res
-      .status(400)
-      .json({ error: "Missing or invalid X-Client-Id header (UUID required)." });
+  const secret = process.env.JWT_SECRET;
+  if (!secret) {
+    res.status(500).json({ error: "Server authentication is not configured." });
     return;
   }
 
-  req.owner = { id: `guest:${parsed.data}`, type: "guest" };
-  next();
+  const authHeader = req.header("authorization");
+  if (!authHeader || !authHeader.startsWith("Bearer ")) {
+    res.status(401).json({ error: "Authentication required." });
+    return;
+  }
+
+  const token = authHeader.slice("Bearer ".length).trim();
+  if (!token) {
+    res.status(401).json({ error: "Authentication required." });
+    return;
+  }
+
+  try {
+    const payload = jwt.verify(token, secret, {
+      algorithms: ["HS256"],
+      issuer: "dkompass-auth",
+      audience: "dkompass-api",
+    });
+
+    if (
+      typeof payload === "string" ||
+      typeof payload.sub !== "string" ||
+      !payload.sub
+    ) {
+      res.status(401).json({ error: "Invalid access token." });
+      return;
+    }
+
+    const role = typeof payload.role === "string" ? payload.role : "user";
+    req.owner = {
+      id: `user:${payload.sub}`,
+      type: "user",
+      userId: payload.sub,
+      role,
+    };
+    next();
+  } catch {
+    res.status(401).json({ error: "Invalid or expired access token." });
+  }
 }

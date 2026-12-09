@@ -1,7 +1,5 @@
 import { z } from "zod";
 
-export const clientIdHeaderSchema = z.uuid();
-
 export const pvogIdParamSchema = z.string().trim().min(1).max(120);
 
 export const toggleStepBodySchema = z.object({
