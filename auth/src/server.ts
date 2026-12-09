@@ -2,7 +2,7 @@ import express from "express";
 import cors from "cors";
 import cookieParser from "cookie-parser";
 import { authRoutes } from "#routes";
-import { errorHandler } from "#middleware";
+import { errorHandler} from "#middleware";
 import { connectToDB } from "./db.ts";
 
 const app = express();
