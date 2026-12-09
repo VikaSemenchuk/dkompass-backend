@@ -8,7 +8,11 @@ const serviceSchema = new Schema(
     description: String,
     details: [Schema.Types.Mixed],
     onlineServiceLinks: [Schema.Types.Mixed],
-    categoryId: { type: Schema.Types.ObjectId, ref: "Category", required: true },
+    categoryIds: {
+      type: [{ type: Schema.Types.ObjectId, ref: "Category" }],
+      required: true,
+      index: true,
+    },
     previousStep: Schema.Types.Mixed,
     mayBeRelevant: [String],
     fetchedAt: Date,

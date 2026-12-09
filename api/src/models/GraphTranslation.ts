@@ -2,7 +2,7 @@ import { Schema, model } from "mongoose";
 
 const graphTranslationSchema = new Schema({
   key: { type: String, required: true },
-  entityType: { type: String, enum: ["situation", "category"], required: true },
+  entityType: { type: String, enum: ["situation", "category", "group"], required: true },
   lang: { type: String, enum: ["en", "uk"], required: true },
   name: { type: String, required: true },
   description: String,

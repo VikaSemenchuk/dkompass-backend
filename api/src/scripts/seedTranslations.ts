@@ -5,6 +5,7 @@ import { connectToDB } from "../db.ts";
 import {
   Situation,
   Category,
+  Group,
   Service,
   ServiceTranslation,
   GraphTranslation,
@@ -28,6 +29,10 @@ try {
   );
   const categoryKeys = new Set(
     (await Category.find({}, { key: 1 }).lean()).map((c) => c.key),
+  );
+
+  const groupKeys = new Set(
+    (await Group.find({}, { key: 1 }).lean()).map((g) => g.key),
   );
 
   let serviceSaved = 0;
@@ -64,7 +69,11 @@ try {
 
     for (const item of readTranslation(`graph_translations_${lang}.json`)) {
       const keys =
-        item.entityType === "situation" ? situationKeys : categoryKeys;
+        item.entityType === "situation"
+          ? situationKeys
+          : item.entityType === "group"
+            ? groupKeys
+            : categoryKeys;
 
       if (!keys.has(item.key)) {
         skipped.push(`${item.entityType} ${item.key} (${lang})`);

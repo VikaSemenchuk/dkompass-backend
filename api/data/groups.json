@@ -1,0 +1,50 @@
+[
+  {
+    "key": "group.haushalt.finanzen",
+    "parentKey": "category.haushalt-weitere",
+    "name": "Finanzen & Zuschüsse",
+    "description": "Einmalige Leistungen, Pflegezuschüsse und steuerliche Wohnförderung.",
+    "order": 0,
+    "serviceIds": [
+      "B100019.LB.102713899",
+      "L100039.LB.288062960",
+      "B100019.LB.581678",
+      "B100019.LB.104579298"
+    ]
+  },
+  {
+    "key": "group.haushalt.immobilien",
+    "parentKey": "category.haushalt-weitere",
+    "name": "Haushalt & Immobilien",
+    "description": "Haushaltshilfe auf Minijob-Basis, Grundsteuer und Grubenbild.",
+    "order": 1,
+    "serviceIds": [
+      "B100019.LB.644070",
+      "L100039.LB.229939678",
+      "L100039.LB.345968810"
+    ]
+  },
+  {
+    "key": "group.haushalt.abfall",
+    "parentKey": "category.haushalt-weitere",
+    "name": "Abfall & Entsorgung",
+    "description": "Verpackungsabfälle abgeben und Abfallberatung anfragen.",
+    "order": 2,
+    "serviceIds": [
+      "L100039.LB.314196503",
+      "L100039.LB.8964020"
+    ]
+  },
+  {
+    "key": "group.haushalt.eu",
+    "parentKey": "category.haushalt-weitere",
+    "name": "EU & Verbraucherrechte",
+    "description": "Umzug in EU-Staaten, Gleichbehandlungsstelle und Geoblocking.",
+    "order": 3,
+    "serviceIds": [
+      "B100019.LB.102837924",
+      "B100019.LB.103710701",
+      "B100019.LB.102998738"
+    ]
+  }
+]

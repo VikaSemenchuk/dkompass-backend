@@ -142,5 +142,29 @@
     "entityType": "category",
     "name": "Separation with a child",
     "description": "A person or family needs support with a separation involving children, in particular on custody, contact rights, maintenance, choice of surname and help for parents who bring up children apart or alone."
+  },
+  {
+    "key": "group.haushalt.finanzen",
+    "entityType": "group",
+    "name": "Finances & subsidies",
+    "description": "One-time benefits, care allowances and tax-based housing support."
+  },
+  {
+    "key": "group.haushalt.immobilien",
+    "entityType": "group",
+    "name": "Household & property",
+    "description": "Household help on a mini-job basis, property tax and mine survey map."
+  },
+  {
+    "key": "group.haushalt.abfall",
+    "entityType": "group",
+    "name": "Waste & disposal",
+    "description": "Hand in packaging waste and request waste advice."
+  },
+  {
+    "key": "group.haushalt.eu",
+    "entityType": "group",
+    "name": "EU & consumer rights",
+    "description": "Moving within EU countries, equal treatment body and geo-blocking."
   }
 ]
