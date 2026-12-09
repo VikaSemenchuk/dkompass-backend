@@ -1647,5 +1647,149 @@
     "de": "Bundesagentur für Arbeit",
     "uk": "Федеральне агентство з питань праці (Bundesagentur für Arbeit, BA)",
     "en": "Federal Employment Agency (Bundesagentur für Arbeit, BA)"
+  },
+  {
+    "de": "Jugendamt",
+    "uk": "служба у справах молоді",
+    "en": "youth welfare office"
+  },
+  {
+    "de": "Standesamt",
+    "uk": "відділ реєстрації актів цивільного стану",
+    "en": "registry office"
+  },
+  {
+    "de": "Familiengericht",
+    "uk": "сімейний суд",
+    "en": "family court"
+  },
+  {
+    "de": "Amtsgericht",
+    "uk": "районний суд",
+    "en": "local court"
+  },
+  {
+    "de": "Beistandschaft",
+    "uk": "представництво інтересів дитини",
+    "en": "statutory representation",
+    "note": "Усталеного відповідника немає, термін узгоджено в проєкті"
+  },
+  {
+    "de": "Beistand",
+    "uk": "представник дитини",
+    "en": "representative"
+  },
+  {
+    "de": "Vormund",
+    "uk": "опікун дитини",
+    "en": "guardian",
+    "note": "Відрізняти від Betreuer"
+  },
+  {
+    "de": "Vormundschaft",
+    "uk": "опікунство над дитиною",
+    "en": "guardianship"
+  },
+  {
+    "de": "Unterhalt",
+    "uk": "аліменти",
+    "en": "maintenance"
+  },
+  {
+    "de": "Unterhaltsvorschuss",
+    "uk": "аванс на аліменти",
+    "en": "maintenance advance payment"
+  },
+  {
+    "de": "Elternzeit",
+    "uk": "відпустка по догляду за дитиною",
+    "en": "parental leave"
+  },
+  {
+    "de": "Förderschule",
+    "uk": "спеціальна школа",
+    "en": "special school"
+  },
+  {
+    "de": "Schwerpunktschule",
+    "uk": "школа з інклюзивним напрямом",
+    "en": "focus school"
+  },
+  {
+    "de": "sonderpädagogischer Förderbedarf",
+    "uk": "потреба в спеціальній педагогічній підтримці",
+    "en": "special educational needs"
+  },
+  {
+    "de": "Schulbezirk",
+    "uk": "шкільний округ",
+    "en": "school catchment area"
+  },
+  {
+    "de": "Schulbehörde",
+    "uk": "шкільний орган",
+    "en": "school authority"
+  },
+  {
+    "de": "Sorgeregister",
+    "uk": "реєстр опіки",
+    "en": "custody register"
+  },
+  {
+    "de": "Ehefähigkeitszeugnis",
+    "uk": "свідоцтво про право на укладення шлюбу",
+    "en": "certificate of legal capacity to marry"
+  },
+  {
+    "de": "Eheurkunde",
+    "uk": "свідоцтво про шлюб",
+    "en": "marriage certificate"
+  },
+  {
+    "de": "Lebenspartnerschaft",
+    "uk": "зареєстроване партнерство",
+    "en": "civil partnership"
+  },
+  {
+    "de": "Hilfe zur Erziehung",
+    "uk": "допомога у вихованні",
+    "en": "help with upbringing"
+  },
+  {
+    "de": "Hilfeplan",
+    "uk": "план допомоги",
+    "en": "help plan"
+  },
+  {
+    "de": "Indizierung",
+    "uk": "внесення до списку",
+    "en": "indexing"
+  },
+  {
+    "de": "Elternbeitrag",
+    "uk": "батьківський внесок",
+    "en": "parental contribution"
+  },
+  {
+    "de": "Kindertagespflege",
+    "uk": "денний догляд за дітьми",
+    "en": "childminding"
+  },
+  {
+    "de": "Heimerziehung",
+    "uk": "виховання в закладі проживання",
+    "en": "residential care"
+  },
+  {
+    "de": "Aufsichts- und Dienstleistungsdirektion",
+    "uk": "Управління нагляду та послуг",
+    "en": "Supervisory and Service Directorate",
+    "note": "Скорочення ADD"
+  },
+  {
+    "de": "Bundeszentrale für Kinder- und Jugendmedienschutz",
+    "uk": "Федеральний центр захисту дітей і молоді від шкідливих медіа",
+    "en": "Federal Agency for Child and Youth Media Protection",
+    "note": "Скорочення BzKJ"
   }
 ]
