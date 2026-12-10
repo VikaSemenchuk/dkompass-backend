@@ -518,266 +518,319 @@
   {
     "key": "group.anerkennung.allgemein",
     "entityType": "group",
-    "name": "General procedures"
+    "name": "General procedures",
+    "description": "Advice and procedures for recognising foreign qualifications."
   },
   {
     "key": "group.anerkennung.allgemein.beratung",
     "entityType": "group",
-    "name": "Advice centres"
+    "name": "Advice centres",
+    "description": "Advice centres and contacts for professional recognition."
   },
   {
     "key": "group.anerkennung.allgemein.verfahren",
     "entityType": "group",
-    "name": "Apply for recognition"
+    "name": "Apply for recognition",
+    "description": "Apply for recognition of foreign vocational qualifications and use the European Professional Card."
   },
   {
     "key": "group.anerkennung.allgemein.besonderes",
     "entityType": "group",
-    "name": "Special cases"
+    "name": "Special cases",
+    "description": "University degrees, ethnic German resettlers and professions regulated at state level."
   },
   {
     "key": "group.anerkennung.heilberufe",
     "entityType": "group",
-    "name": "Doctors, dentists, vets, pharmacists"
+    "name": "Doctors, dentists, vets, pharmacists",
+    "description": "Recognition and licensing for doctors, dentists, vets, pharmacists and psychotherapists."
   },
   {
     "key": "group.anerkennung.heilberufe.aerzte",
     "entityType": "group",
-    "name": "Doctors"
+    "name": "Doctors",
+    "description": "Professional licence for doctors from the EU and third countries."
   },
   {
     "key": "group.anerkennung.heilberufe.zahnaerzte",
     "entityType": "group",
-    "name": "Dentists"
+    "name": "Dentists",
+    "description": "Professional licence and exam admission for dentists."
   },
   {
     "key": "group.anerkennung.heilberufe.fachaerzte",
     "entityType": "group",
-    "name": "Specialist doctors"
+    "name": "Specialist doctors",
+    "description": "Recognition of specialist doctor, dentist and pharmacist qualifications."
   },
   {
     "key": "group.anerkennung.heilberufe.tieraerzte",
     "entityType": "group",
-    "name": "Veterinarians"
+    "name": "Veterinarians",
+    "description": "Professional licence, temporary practice and specialist vet recognition."
   },
   {
     "key": "group.anerkennung.heilberufe.apotheker",
     "entityType": "group",
-    "name": "Pharmacists"
+    "name": "Pharmacists",
+    "description": "Recognition for pharmacists from the EU and third countries."
   },
   {
     "key": "group.anerkennung.gesundheit",
     "entityType": "group",
-    "name": "Nursing and health professions"
+    "name": "Nursing and health professions",
+    "description": "Recognition of nursing, therapy, midwifery and assistant professions in healthcare."
   },
   {
     "key": "group.anerkennung.gesundheit.pflege",
     "entityType": "group",
-    "name": "Nursing"
+    "name": "Nursing",
+    "description": "Nurses, elderly care, paediatric nursing and care assistants."
   },
   {
     "key": "group.anerkennung.gesundheit.pflege.fachperson",
     "entityType": "group",
-    "name": "Nursing professionals"
+    "name": "Nursing professionals",
+    "description": "Recognition as a nursing professional and as a health and general nurse."
   },
   {
     "key": "group.anerkennung.gesundheit.pflege.alten",
     "entityType": "group",
-    "name": "Elderly care, paediatric nursing, care assistants"
+    "name": "Elderly care, paediatric nursing, care assistants",
+    "description": "Recognition in elderly care, paediatric nursing and as a care assistant."
   },
   {
     "key": "group.anerkennung.gesundheit.therapie",
     "entityType": "group",
-    "name": "Therapy and midwifery"
+    "name": "Therapy and midwifery",
+    "description": "Therapy professions, midwives, dietitians and paramedics."
   },
   {
     "key": "group.anerkennung.gesundheit.therapie.physio",
     "entityType": "group",
-    "name": "Occupational therapy, physiotherapy, massage"
+    "name": "Occupational therapy, physiotherapy, massage",
+    "description": "Occupational therapy, physiotherapy and massage."
   },
   {
     "key": "group.anerkennung.gesundheit.therapie.logo",
     "entityType": "group",
-    "name": "Speech therapy, podiatry, orthoptics"
+    "name": "Speech therapy, podiatry, orthoptics",
+    "description": "Speech therapy, podiatry and orthoptics."
   },
   {
     "key": "group.anerkennung.gesundheit.therapie.hebamme",
     "entityType": "group",
-    "name": "Midwives, dietitians, paramedics"
+    "name": "Midwives, dietitians, paramedics",
+    "description": "Midwives, dietitians and paramedics."
   },
   {
     "key": "group.anerkennung.gesundheit.mta",
     "entityType": "group",
-    "name": "Technical assistants"
+    "name": "Technical assistants",
+    "description": "Medical, pharmaceutical and veterinary technical assistants."
   },
   {
     "key": "group.anerkennung.gesundheit.mta.medizin",
     "entityType": "group",
-    "name": "Medical-technical assistants"
+    "name": "Medical-technical assistants",
+    "description": "Medical-technical assistants in laboratory, radiology and functional diagnostics."
   },
   {
     "key": "group.anerkennung.gesundheit.mta.pharma",
     "entityType": "group",
-    "name": "Pharmaceutical and veterinary technical assistants"
+    "name": "Pharmaceutical and veterinary technical assistants",
+    "description": "Pharmaceutical and veterinary technical assistants."
   },
   {
     "key": "group.anerkennung.bildung",
     "entityType": "group",
-    "name": "Teachers and educators"
+    "name": "Teachers and educators",
+    "description": "Recognition for teachers, educators and special-needs pedagogues."
   },
   {
     "key": "group.anerkennung.bildung.lehrkraefte",
     "entityType": "group",
-    "name": "Teachers"
+    "name": "Teachers",
+    "description": "Teachers from the EU, third countries and with GDR qualifications."
   },
   {
     "key": "group.anerkennung.bildung.erziehung",
     "entityType": "group",
-    "name": "Education and special-needs pedagogy"
+    "name": "Education and special-needs pedagogy",
+    "description": "Educators, special-needs care workers and pedagogues with foreign qualifications."
   },
   {
     "key": "group.anerkennung.weitere",
     "entityType": "group",
-    "name": "Law, tax and other professions"
+    "name": "Law, tax and other professions",
+    "description": "Recognition of professions in law, tax, engineering, security and other fields."
   },
   {
     "key": "group.anerkennung.weitere.recht",
     "entityType": "group",
-    "name": "Law and tax"
+    "name": "Law and tax",
+    "description": "Lawyers, European lawyers and tax advisers."
   },
   {
     "key": "group.anerkennung.weitere.technik",
     "entityType": "group",
-    "name": "Engineering, security and trades"
+    "name": "Engineering, security and trades",
+    "description": "Architects, mine surveyors, security professions, expertise and trades."
   },
   {
     "key": "group.anerkennung.weitere.sonstige",
     "entityType": "group",
-    "name": "Translators and training occupations"
+    "name": "Translators and training occupations",
+    "description": "General authorisation as a translator and IHK training occupations."
   },
   {
     "key": "group.jobsuche.arbeitslos",
     "entityType": "group",
-    "name": "Unemployment and benefits"
+    "name": "Unemployment and benefits",
+    "description": "Registering as unemployed, unemployment benefit and other benefits."
   },
   {
     "key": "group.jobsuche.arbeitslos.melden",
     "entityType": "group",
-    "name": "Registering and unemployment benefit"
+    "name": "Registering and unemployment benefit",
+    "description": "Registering as job-seeking and unemployed, unemployment benefit and reporting changes."
   },
   {
     "key": "group.jobsuche.arbeitslos.weitere",
     "entityType": "group",
-    "name": "Other benefits and certificates"
+    "name": "Other benefits and certificates",
+    "description": "Basic income support, entry allowance, start-up grant and important certificates."
   },
   {
     "key": "group.jobsuche.foerderung",
     "entityType": "group",
-    "name": "Support when starting work"
+    "name": "Support when starting work",
+    "description": "Grants and measures that make it easier to start work."
   },
   {
     "key": "group.jobsuche.foerderung.vermittlung",
     "entityType": "group",
-    "name": "Placement budget and integration"
+    "name": "Placement budget and integration",
+    "description": "Placement budget, integration subsidy and work opportunities."
   },
   {
     "key": "group.jobsuche.foerderung.aktivierung",
     "entityType": "group",
-    "name": "Activation and participation"
+    "name": "Activation and participation",
+    "description": "Measures for activation and participation in working life."
   },
   {
     "key": "group.jobsuche.behinderung",
     "entityType": "group",
-    "name": "People with disabilities"
+    "name": "People with disabilities",
+    "description": "Support and grants for people with disabilities to access work."
   },
   {
     "key": "group.jobsuche.europa",
     "entityType": "group",
-    "name": "Working in Europe"
+    "name": "Working in Europe",
+    "description": "Job search, starting work and equal treatment in other EU countries."
   },
   {
     "key": "group.jobsuche.sonstiges",
     "entityType": "group",
-    "name": "Minimum wage and funding programmes"
+    "name": "Minimum wage and funding programmes",
+    "description": "Minimum wage and ESF Plus funding programmes."
   },
   {
     "key": "group.berufszulassung.heilberufe",
     "entityType": "group",
-    "name": "Professional licence (health professions)"
+    "name": "Professional licence (health professions)",
+    "description": "Apply for or waive a professional licence."
   },
   {
     "key": "group.berufszulassung.heilberufe.approbation",
     "entityType": "group",
-    "name": "Apply for a professional licence"
+    "name": "Apply for a professional licence",
+    "description": "Professional licence for doctors, pharmacists and psychotherapists and replacement certificate."
   },
   {
     "key": "group.berufszulassung.heilberufe.verzicht",
     "entityType": "group",
-    "name": "Waiver of professional licence"
+    "name": "Waiver of professional licence",
+    "description": "Declaration waiving the professional licence in various health professions."
   },
   {
     "key": "group.berufszulassung.pruefungen",
     "entityType": "group",
-    "name": "Exams and permits"
+    "name": "Exams and permits",
+    "description": "Exams, admissions and permits for various professions."
   },
   {
     "key": "group.berufszulassung.luftfahrt",
     "entityType": "group",
-    "name": "Aviation and mining"
+    "name": "Aviation and mining",
+    "description": "Licence verification for pilots and recognition in mining."
   },
   {
     "key": "group.weiterbildung.beratung",
     "entityType": "group",
-    "name": "Advice, educational leave, qualification"
+    "name": "Advice, educational leave, qualification",
+    "description": "Career guidance, educational leave, qualification allowance and adult education courses."
   },
   {
     "key": "group.weiterbildung.aufstieg",
     "entityType": "group",
-    "name": "Advanced vocational training and master craftsperson"
+    "name": "Advanced vocational training and master craftsperson",
+    "description": "Upgrade training grants (Aufstiegs-BAföG), bonus and training for master craftspeople."
   },
   {
     "key": "group.weiterbildung.steuerberater",
     "entityType": "group",
-    "name": "Tax advisers and auditors"
+    "name": "Tax advisers and auditors",
+    "description": "Exam, appointment and admission for tax advisers and auditors."
   },
   {
     "key": "group.weiterbildung.steuerberater.pruefung",
     "entityType": "group",
-    "name": "Tax adviser exam"
+    "name": "Tax adviser exam",
+    "description": "Apply for the tax adviser exam, a shortened exam or an exemption."
   },
   {
     "key": "group.weiterbildung.steuerberater.bestellung",
     "entityType": "group",
-    "name": "Appointment and firms"
+    "name": "Appointment and firms",
+    "description": "Appointment as tax adviser, representative and professional practice company."
   },
   {
     "key": "group.weiterbildung.behinderung",
     "entityType": "group",
-    "name": "Disability and social compensation"
+    "name": "Disability and social compensation",
+    "description": "Benefits for participation in working life with disabilities and social compensation."
   },
   {
     "key": "group.weiterbildung.europa-foerderung",
     "entityType": "group",
-    "name": "Europe, funding and expertise"
+    "name": "Europe, funding and expertise",
+    "description": "Education in Europe, funding and recognition of expertise."
   },
   {
     "key": "group.weiterbildung.europa-foerderung.eu",
     "entityType": "group",
-    "name": "Education and internships in Europe"
+    "name": "Education and internships in Europe",
+    "description": "Education, internships and research in other EU countries."
   },
   {
     "key": "group.weiterbildung.europa-foerderung.foerdermittel",
     "entityType": "group",
-    "name": "Funding and programmes"
+    "name": "Funding and programmes",
+    "description": "Funding and programmes for vocational training and further education."
   },
   {
     "key": "group.weiterbildung.europa-foerderung.sachkunde",
     "entityType": "group",
-    "name": "Expertise and recognition"
+    "name": "Expertise and recognition",
+    "description": "Expertise exams and recognition of qualifications."
   },
   {
     "key": "group.anerkennung.heilberufe.psycho",
     "entityType": "group",
-    "name": "Psychotherapy and health professional card"
+    "name": "Psychotherapy and health professional card",
+    "description": "Professional licence for psychotherapists and the electronic health professional card."
   }
 ]

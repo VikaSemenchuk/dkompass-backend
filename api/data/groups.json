@@ -780,7 +780,8 @@
     "parentKey": "category.anerkennung-auslaendischer-berufsqualifikationen",
     "name": "Allgemeine Verfahren",
     "order": 0,
-    "serviceIds": []
+    "serviceIds": [],
+    "description": "Beratung und Verfahren zur Anerkennung ausländischer Abschlüsse."
   },
   {
     "key": "group.anerkennung.allgemein.beratung",
@@ -793,7 +794,8 @@
       "B100019.LB.102837978",
       "B100019.LB.103710701",
       "L100039.LB.207784623"
-    ]
+    ],
+    "description": "Beratungsstellen und Ansprechpartner zur Berufsanerkennung."
   },
   {
     "key": "group.anerkennung.allgemein.verfahren",
@@ -805,7 +807,8 @@
       "L100039.LB.199611770",
       "L100039.LB.206306669",
       "L100039.LB.236507151"
-    ]
+    ],
+    "description": "Anerkennung ausländischer Berufsabschlüsse beantragen und Europäischen Berufsausweis nutzen."
   },
   {
     "key": "group.anerkennung.allgemein.besonderes",
@@ -817,14 +820,16 @@
       "L100039.LB.231939900",
       "L100039.LB.231132818",
       "L100039.LB.200163189"
-    ]
+    ],
+    "description": "Hochschulabschlüsse, Spätaussiedler und landesrechtlich geregelte Berufe."
   },
   {
     "key": "group.anerkennung.heilberufe",
     "parentKey": "category.anerkennung-auslaendischer-berufsqualifikationen",
     "name": "Ärzte, Zahnärzte, Tierärzte, Apotheker",
     "order": 1,
-    "serviceIds": []
+    "serviceIds": [],
+    "description": "Anerkennung und Approbation für Ärzte, Zahnärzte, Tierärzte, Apotheker und Psychotherapeuten."
   },
   {
     "key": "group.anerkennung.heilberufe.aerzte",
@@ -836,7 +841,8 @@
       "L100039.LB.197441428",
       "L100039.LB.207206197",
       "L100039.LB.207206198"
-    ]
+    ],
+    "description": "Approbation für Ärztinnen und Ärzte aus der EU und aus Drittstaaten."
   },
   {
     "key": "group.anerkennung.heilberufe.zahnaerzte",
@@ -848,7 +854,8 @@
       "L100039.LB.197449198",
       "L100039.LB.207216705",
       "L100039.LB.207216706"
-    ]
+    ],
+    "description": "Approbation und Prüfungszulassung für Zahnärztinnen und Zahnärzte."
   },
   {
     "key": "group.anerkennung.heilberufe.fachaerzte",
@@ -862,7 +869,8 @@
       "L100039.LB.201082330",
       "L100039.LB.247321863",
       "L100039.LB.208680722"
-    ]
+    ],
+    "description": "Anerkennung von Facharzt-, Fachzahnarzt- und Fachapothekerqualifikationen."
   },
   {
     "key": "group.anerkennung.heilberufe.tieraerzte",
@@ -875,7 +883,8 @@
       "L100039.LB.207216703",
       "L100039.LB.207216704",
       "L100039.LB.249048166"
-    ]
+    ],
+    "description": "Approbation, vorübergehende Berufsausübung und Fachtierarzt-Anerkennung."
   },
   {
     "key": "group.anerkennung.heilberufe.apotheker",
@@ -885,21 +894,24 @@
     "serviceIds": [
       "L100039.LB.207206195",
       "L100039.LB.207206196"
-    ]
+    ],
+    "description": "Anerkennung für Apothekerinnen und Apotheker aus der EU und aus Drittstaaten."
   },
   {
     "key": "group.anerkennung.gesundheit",
     "parentKey": "category.anerkennung-auslaendischer-berufsqualifikationen",
     "name": "Pflege und Gesundheitsberufe",
     "order": 2,
-    "serviceIds": []
+    "serviceIds": [],
+    "description": "Anerkennung von Pflege-, Therapie-, Hebammen- und Assistenzberufen im Gesundheitswesen."
   },
   {
     "key": "group.anerkennung.gesundheit.pflege",
     "parentKey": "group.anerkennung.gesundheit",
     "name": "Pflege",
     "order": 0,
-    "serviceIds": []
+    "serviceIds": [],
+    "description": "Pflegefachpersonen, Altenpflege, Kinderkrankenpflege und Pflegehilfe."
   },
   {
     "key": "group.anerkennung.gesundheit.pflege.fachperson",
@@ -911,7 +923,8 @@
       "L100039.LB.250561130",
       "L100039.LB.230690623",
       "L100039.LB.230690625"
-    ]
+    ],
+    "description": "Anerkennung als Pflegefachperson und als Gesundheits- und Krankenpfleger."
   },
   {
     "key": "group.anerkennung.gesundheit.pflege.alten",
@@ -924,14 +937,16 @@
       "L100039.LB.199791046",
       "L100039.LB.230690619",
       "L100039.LB.211159613"
-    ]
+    ],
+    "description": "Anerkennung in der Altenpflege, Kinderkrankenpflege und als Pflegehelfer."
   },
   {
     "key": "group.anerkennung.gesundheit.therapie",
     "parentKey": "group.anerkennung.gesundheit",
     "name": "Therapie und Geburtshilfe",
     "order": 1,
-    "serviceIds": []
+    "serviceIds": [],
+    "description": "Therapeutische Berufe, Hebammen, Diätassistenz und Notfallsanitäter."
   },
   {
     "key": "group.anerkennung.gesundheit.therapie.physio",
@@ -945,7 +960,8 @@
       "L100039.LB.230660481",
       "L100039.LB.199803001",
       "L100039.LB.230690608"
-    ]
+    ],
+    "description": "Ergotherapie, Physiotherapie und Massage."
   },
   {
     "key": "group.anerkennung.gesundheit.therapie.logo",
@@ -959,7 +975,8 @@
       "L100039.LB.230672432",
       "L100039.LB.199809023",
       "L100039.LB.230660486"
-    ]
+    ],
+    "description": "Logopädie, Podologie und Orthoptik."
   },
   {
     "key": "group.anerkennung.gesundheit.therapie.hebamme",
@@ -973,14 +990,16 @@
       "L100039.LB.230660470",
       "L100039.LB.199817035",
       "L100039.LB.230660491"
-    ]
+    ],
+    "description": "Hebammen, Diätassistenz und Notfallsanitäter."
   },
   {
     "key": "group.anerkennung.gesundheit.mta",
     "parentKey": "group.anerkennung.gesundheit",
     "name": "Technische Assistenzberufe",
     "order": 2,
-    "serviceIds": []
+    "serviceIds": [],
+    "description": "Medizinisch-technische, pharmazeutisch-technische und veterinärmedizinisch-technische Assistenzberufe."
   },
   {
     "key": "group.anerkennung.gesundheit.mta.medizin",
@@ -994,7 +1013,8 @@
       "L100039.LB.230672414",
       "L100039.LB.207216720",
       "L100039.LB.207216721"
-    ]
+    ],
+    "description": "Medizinisch-technische Laboratoriums-, Radiologie- und Funktionsdiagnostik-Assistenz."
   },
   {
     "key": "group.anerkennung.gesundheit.mta.pharma",
@@ -1006,14 +1026,16 @@
       "L100039.LB.230672428",
       "L100039.LB.199817033",
       "L100039.LB.231513415"
-    ]
+    ],
+    "description": "Pharmazeutisch-technische und veterinärmedizinisch-technische Assistenz."
   },
   {
     "key": "group.anerkennung.bildung",
     "parentKey": "category.anerkennung-auslaendischer-berufsqualifikationen",
     "name": "Lehrkräfte und Erziehung",
     "order": 3,
-    "serviceIds": []
+    "serviceIds": [],
+    "description": "Anerkennung für Lehrkräfte, Erzieher und Heilpädagogen."
   },
   {
     "key": "group.anerkennung.bildung.lehrkraefte",
@@ -1025,7 +1047,8 @@
       "L100039.LB.246721815",
       "L100039.LB.231996111",
       "L100039.LB.233347929"
-    ]
+    ],
+    "description": "Lehrkräfte aus der EU, aus Drittstaaten und mit DDR-Abschluss."
   },
   {
     "key": "group.anerkennung.bildung.erziehung",
@@ -1036,14 +1059,16 @@
       "L100039.LB.199651625",
       "L100039.LB.199654952",
       "L100039.LB.199654954"
-    ]
+    ],
+    "description": "Erzieher, Heilerziehungspfleger und Heilpädagogen mit ausländischer Qualifikation."
   },
   {
     "key": "group.anerkennung.weitere",
     "parentKey": "category.anerkennung-auslaendischer-berufsqualifikationen",
     "name": "Recht, Steuer und weitere Berufe",
     "order": 4,
-    "serviceIds": []
+    "serviceIds": [],
+    "description": "Anerkennung von Berufen aus Recht, Steuer, Technik, Sicherheit und weiteren Bereichen."
   },
   {
     "key": "group.anerkennung.weitere.recht",
@@ -1057,7 +1082,8 @@
       "L100039.LB.238627381",
       "L100039.LB.238627384",
       "L100039.LB.231552273"
-    ]
+    ],
+    "description": "Rechtsanwälte, europäische Rechtsanwälte und Steuerberater."
   },
   {
     "key": "group.anerkennung.weitere.technik",
@@ -1071,7 +1097,8 @@
       "L100039.LB.250521200",
       "L100039.LB.10281378",
       "L100039.LB.200306524"
-    ]
+    ],
+    "description": "Architekten, Markscheider, Sicherheitsberufe, Sachkunde und Handwerk."
   },
   {
     "key": "group.anerkennung.weitere.sonstige",
@@ -1081,14 +1108,16 @@
     "serviceIds": [
       "L100039.LB.202132304",
       "L100039.LB.238752056"
-    ]
+    ],
+    "description": "Allgemeine Ermächtigung als Übersetzer und Ausbildungsberufe der IHK."
   },
   {
     "key": "group.jobsuche.arbeitslos",
     "parentKey": "category.jobsuche-arbeitslosigkeit",
     "name": "Arbeitslosigkeit und Leistungen",
     "order": 0,
-    "serviceIds": []
+    "serviceIds": [],
+    "description": "Arbeitslos melden, Arbeitslosengeld und weitere Leistungen."
   },
   {
     "key": "group.jobsuche.arbeitslos.melden",
@@ -1102,7 +1131,8 @@
       "B100019.LB.102730306",
       "B100019.LB.103327062",
       "B100019.LB.103356019"
-    ]
+    ],
+    "description": "Arbeitssuchend und arbeitslos melden, Arbeitslosengeld und Änderungen melden."
   },
   {
     "key": "group.jobsuche.arbeitslos.weitere",
@@ -1115,14 +1145,16 @@
       "B100019.LB.574730",
       "B100019.LB.577649",
       "B100019.LB.582715"
-    ]
+    ],
+    "description": "Grundsicherungsgeld, Einstiegsgeld, Gründungszuschuss und wichtige Nachweise."
   },
   {
     "key": "group.jobsuche.foerderung",
     "parentKey": "category.jobsuche-arbeitslosigkeit",
     "name": "Förderung bei der Arbeitsaufnahme",
     "order": 1,
-    "serviceIds": []
+    "serviceIds": [],
+    "description": "Zuschüsse und Maßnahmen, die den Einstieg in Arbeit erleichtern."
   },
   {
     "key": "group.jobsuche.foerderung.vermittlung",
@@ -1136,7 +1168,8 @@
       "B100019.LB.102730319",
       "B100019.LB.102713893",
       "B100019.LB.102713877"
-    ]
+    ],
+    "description": "Vermittlungsbudget, Eingliederungszuschuss und Arbeitsgelegenheiten."
   },
   {
     "key": "group.jobsuche.foerderung.aktivierung",
@@ -1147,7 +1180,8 @@
       "B100019.LB.102730340",
       "B100019.LB.102730341",
       "B100019.LB.575423"
-    ]
+    ],
+    "description": "Maßnahmen zur Aktivierung und Teilhabe am Arbeitsleben."
   },
   {
     "key": "group.jobsuche.behinderung",
@@ -1160,7 +1194,8 @@
       "B100019.LB.102730311",
       "B100019.LB.102730312",
       "B100019.LB.102730353"
-    ]
+    ],
+    "description": "Förderung und Zuschüsse für Menschen mit Behinderungen beim Zugang zur Arbeit."
   },
   {
     "key": "group.jobsuche.europa",
@@ -1174,7 +1209,8 @@
       "B100019.LB.102835437",
       "B100019.LB.102837980",
       "B100019.LB.103710701"
-    ]
+    ],
+    "description": "Arbeitssuche, Arbeitsaufnahme und Gleichbehandlung in anderen EU-Ländern."
   },
   {
     "key": "group.jobsuche.sonstiges",
@@ -1185,14 +1221,16 @@
       "B100019.LB.100844020",
       "B100019.LB.103963651",
       "B100019.LB.103963654"
-    ]
+    ],
+    "description": "Mindestlohn und ESF-Plus-Förderprogramme."
   },
   {
     "key": "group.berufszulassung.heilberufe",
     "parentKey": "category.berufszulassungen-berechtigungen",
     "name": "Approbation (Heilberufe)",
     "order": 0,
-    "serviceIds": []
+    "serviceIds": [],
+    "description": "Approbation beantragen oder darauf verzichten."
   },
   {
     "key": "group.berufszulassung.heilberufe.approbation",
@@ -1205,7 +1243,8 @@
       "L100039.LB.196430483",
       "L100039.LB.197449198",
       "L100039.LB.201085864"
-    ]
+    ],
+    "description": "Approbation für Ärzte, Apotheker und Psychotherapeuten sowie Ersatzurkunde."
   },
   {
     "key": "group.berufszulassung.heilberufe.verzicht",
@@ -1219,7 +1258,8 @@
       "L100039.LB.309542050",
       "L100039.LB.309542053",
       "L100039.LB.309542056"
-    ]
+    ],
+    "description": "Verzichtserklärung auf die Approbation in verschiedenen Heilberufen."
   },
   {
     "key": "group.berufszulassung.pruefungen",
@@ -1233,7 +1273,8 @@
       "L100039.LB.211033789",
       "L100039.LB.8958816",
       "L100039.LB.8958751"
-    ]
+    ],
+    "description": "Prüfungen, Zulassungen und Erlaubnisse für verschiedene Berufe."
   },
   {
     "key": "group.berufszulassung.luftfahrt",
@@ -1244,7 +1285,8 @@
       "B100019.LB.103751207",
       "L100039.LB.269616631",
       "L100039.LB.269621441"
-    ]
+    ],
+    "description": "Lizenzbestätigung für Piloten und Anerkennung im Bergbau."
   },
   {
     "key": "group.weiterbildung.beratung",
@@ -1257,7 +1299,8 @@
       "L100039.LB.8969280",
       "L100039.LB.10421754",
       "B100019.LB.115762596"
-    ]
+    ],
+    "description": "Berufsberatung, Bildungszeit, Qualifizierungsgeld und Kurse der Volkshochschule."
   },
   {
     "key": "group.weiterbildung.aufstieg",
@@ -1270,7 +1313,8 @@
       "L100039.LB.236504864",
       "L100039.LB.302926497",
       "L100039.LB.231163223"
-    ]
+    ],
+    "description": "Aufstiegs-BAföG, Aufstiegsbonus und Fortbildung für Meister."
   },
   {
     "key": "group.weiterbildung.steuerberater",
@@ -1279,7 +1323,8 @@
     "order": 2,
     "serviceIds": [
       "B100019.LB.584264"
-    ]
+    ],
+    "description": "Prüfung, Bestellung und Zulassung für Steuerberater und Wirtschaftsprüfer."
   },
   {
     "key": "group.weiterbildung.steuerberater.pruefung",
@@ -1293,7 +1338,8 @@
       "L100039.LB.231593200",
       "L100039.LB.231593275",
       "L100039.LB.231637459"
-    ]
+    ],
+    "description": "Prüfung zum Steuerberater beantragen, verkürzen oder davon befreien lassen."
   },
   {
     "key": "group.weiterbildung.steuerberater.bestellung",
@@ -1305,7 +1351,8 @@
       "L100039.LB.231593287",
       "L100039.LB.231593293",
       "L100039.LB.231593299"
-    ]
+    ],
+    "description": "Bestellung als Steuerberater, Vertreter und Berufsausübungsgesellschaft."
   },
   {
     "key": "group.weiterbildung.behinderung",
@@ -1318,14 +1365,16 @@
       "B100019.LB.102730351",
       "L100039.LB.314196531",
       "L100039.LB.328281958"
-    ]
+    ],
+    "description": "Leistungen zur Teilhabe am Arbeitsleben bei Behinderung und soziale Entschädigung."
   },
   {
     "key": "group.weiterbildung.europa-foerderung",
     "parentKey": "category.weiterbildung",
     "name": "Europa, Förderung und Sachkunde",
     "order": 4,
-    "serviceIds": []
+    "serviceIds": [],
+    "description": "Bildung in Europa, Fördermittel und Sachkunde-Anerkennung."
   },
   {
     "key": "group.weiterbildung.europa-foerderung.eu",
@@ -1337,7 +1386,8 @@
       "B100019.LB.102837932",
       "B100019.LB.102837933",
       "B100019.LB.103710701"
-    ]
+    ],
+    "description": "Bildungswesen, Praktika und Forschung in anderen EU-Ländern."
   },
   {
     "key": "group.weiterbildung.europa-foerderung.foerdermittel",
@@ -1354,7 +1404,8 @@
       "B100019.LB.105435505",
       "B100019.LB.105435506",
       "B100019.LB.582986"
-    ]
+    ],
+    "description": "Fördermittel und Programme für berufliche Aus- und Weiterbildung."
   },
   {
     "key": "group.weiterbildung.europa-foerderung.sachkunde",
@@ -1366,7 +1417,8 @@
       "L100039.LB.250521200",
       "L100039.LB.238011367",
       "L100039.LB.8978955"
-    ]
+    ],
+    "description": "Sachkundeprüfungen und Anerkennung von Qualifikationen."
   },
   {
     "key": "group.anerkennung.heilberufe.psycho",
@@ -1380,6 +1432,7 @@
       "L100039.LB.207216702",
       "L100039.LB.197441426",
       "L100039.LB.250050885"
-    ]
+    ],
+    "description": "Approbation für Psychotherapeuten und elektronischer Heilberufsausweis."
   }
 ]
