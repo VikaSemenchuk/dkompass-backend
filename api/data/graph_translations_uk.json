@@ -518,266 +518,319 @@
   {
     "key": "group.anerkennung.allgemein",
     "entityType": "group",
-    "name": "Загальні процедури"
+    "name": "Загальні процедури",
+    "description": "Консультації та процедури визнання іноземних кваліфікацій."
   },
   {
     "key": "group.anerkennung.allgemein.beratung",
     "entityType": "group",
-    "name": "Консультаційні центри"
+    "name": "Консультаційні центри",
+    "description": "Консультаційні центри та контактні особи з питань визнання професій."
   },
   {
     "key": "group.anerkennung.allgemein.verfahren",
     "entityType": "group",
-    "name": "Подати заяву на визнання"
+    "name": "Подати заяву на визнання",
+    "description": "Подати заяву на визнання іноземної професійної кваліфікації та скористатися Європейською професійною карткою."
   },
   {
     "key": "group.anerkennung.allgemein.besonderes",
     "entityType": "group",
-    "name": "Особливі випадки"
+    "name": "Особливі випадки",
+    "description": "Дипломи вишів, переселенці та професії, що регулюються на рівні землі."
   },
   {
     "key": "group.anerkennung.heilberufe",
     "entityType": "group",
-    "name": "Лікарі, стоматологи, ветеринари, фармацевти"
+    "name": "Лікарі, стоматологи, ветеринари, фармацевти",
+    "description": "Визнання та ліцензія на практику для лікарів, стоматологів, ветеринарів, фармацевтів і психотерапевтів."
   },
   {
     "key": "group.anerkennung.heilberufe.aerzte",
     "entityType": "group",
-    "name": "Лікарі"
+    "name": "Лікарі",
+    "description": "Ліцензія на практику для лікарів з країн ЄС і третіх країн."
   },
   {
     "key": "group.anerkennung.heilberufe.zahnaerzte",
     "entityType": "group",
-    "name": "Стоматологи"
+    "name": "Стоматологи",
+    "description": "Ліцензія на практику та допуск до іспитів для стоматологів."
   },
   {
     "key": "group.anerkennung.heilberufe.fachaerzte",
     "entityType": "group",
-    "name": "Лікарі-спеціалісти"
+    "name": "Лікарі-спеціалісти",
+    "description": "Визнання кваліфікацій лікаря-спеціаліста, стоматолога-спеціаліста та фармацевта-спеціаліста."
   },
   {
     "key": "group.anerkennung.heilberufe.tieraerzte",
     "entityType": "group",
-    "name": "Ветеринари"
+    "name": "Ветеринари",
+    "description": "Ліцензія на практику, тимчасова робота та визнання ветеринара-спеціаліста."
   },
   {
     "key": "group.anerkennung.heilberufe.apotheker",
     "entityType": "group",
-    "name": "Фармацевти"
+    "name": "Фармацевти",
+    "description": "Визнання для фармацевтів з країн ЄС і третіх країн."
   },
   {
     "key": "group.anerkennung.gesundheit",
     "entityType": "group",
-    "name": "Догляд та медичні професії"
+    "name": "Догляд та медичні професії",
+    "description": "Визнання професій у сфері догляду, терапії, акушерства та медичної допомоги."
   },
   {
     "key": "group.anerkennung.gesundheit.pflege",
     "entityType": "group",
-    "name": "Догляд"
+    "name": "Догляд",
+    "description": "Медсестри та медбрати, догляд за літніми, дитяча медсестра, помічник з догляду."
   },
   {
     "key": "group.anerkennung.gesundheit.pflege.fachperson",
     "entityType": "group",
-    "name": "Фахівці з догляду"
+    "name": "Фахівці з догляду",
+    "description": "Визнання як фахівця з догляду та як медсестри/медбрата."
   },
   {
     "key": "group.anerkennung.gesundheit.pflege.alten",
     "entityType": "group",
-    "name": "Догляд за літніми, дитяча медсестра, помічник з догляду"
+    "name": "Догляд за літніми, дитяча медсестра, помічник з догляду",
+    "description": "Визнання у сфері догляду за літніми, дитячого догляду та як помічника з догляду."
   },
   {
     "key": "group.anerkennung.gesundheit.therapie",
     "entityType": "group",
-    "name": "Терапія та акушерство"
+    "name": "Терапія та акушерство",
+    "description": "Терапевтичні професії, акушерки, дієтологи та парамедики."
   },
   {
     "key": "group.anerkennung.gesundheit.therapie.physio",
     "entityType": "group",
-    "name": "Ерго- та фізіотерапія, масаж"
+    "name": "Ерго- та фізіотерапія, масаж",
+    "description": "Ерготерапія, фізіотерапія та масаж."
   },
   {
     "key": "group.anerkennung.gesundheit.therapie.logo",
     "entityType": "group",
-    "name": "Логопедія, подологія, ортоптика"
+    "name": "Логопедія, подологія, ортоптика",
+    "description": "Логопедія, подологія та ортоптика."
   },
   {
     "key": "group.anerkennung.gesundheit.therapie.hebamme",
     "entityType": "group",
-    "name": "Акушерки, дієтологи, парамедики"
+    "name": "Акушерки, дієтологи, парамедики",
+    "description": "Акушерки, дієтологи та парамедики."
   },
   {
     "key": "group.anerkennung.gesundheit.mta",
     "entityType": "group",
-    "name": "Технічні асистенти"
+    "name": "Технічні асистенти",
+    "description": "Медико-технічні, фармацевтичні та ветеринарні асистенти."
   },
   {
     "key": "group.anerkennung.gesundheit.mta.medizin",
     "entityType": "group",
-    "name": "Медико-технічні асистенти"
+    "name": "Медико-технічні асистенти",
+    "description": "Медико-технічні асистенти в лабораторії, радіології та функціональній діагностиці."
   },
   {
     "key": "group.anerkennung.gesundheit.mta.pharma",
     "entityType": "group",
-    "name": "Фармацевтичні та ветеринарні асистенти"
+    "name": "Фармацевтичні та ветеринарні асистенти",
+    "description": "Фармацевтичні та ветеринарні технічні асистенти."
   },
   {
     "key": "group.anerkennung.bildung",
     "entityType": "group",
-    "name": "Вчителі та вихователі"
+    "name": "Вчителі та вихователі",
+    "description": "Визнання для вчителів, вихователів і лікувальних педагогів."
   },
   {
     "key": "group.anerkennung.bildung.lehrkraefte",
     "entityType": "group",
-    "name": "Вчителі"
+    "name": "Вчителі",
+    "description": "Вчителі з країн ЄС, третіх країн та з дипломами НДР."
   },
   {
     "key": "group.anerkennung.bildung.erziehung",
     "entityType": "group",
-    "name": "Виховання та лікувальна педагогіка"
+    "name": "Виховання та лікувальна педагогіка",
+    "description": "Вихователі, фахівці з лікувального виховання та лікувальні педагоги з іноземною кваліфікацією."
   },
   {
     "key": "group.anerkennung.weitere",
     "entityType": "group",
-    "name": "Право, податки та інші професії"
+    "name": "Право, податки та інші професії",
+    "description": "Визнання професій у сфері права, податків, техніки, безпеки та інших галузях."
   },
   {
     "key": "group.anerkennung.weitere.recht",
     "entityType": "group",
-    "name": "Право та податки"
+    "name": "Право та податки",
+    "description": "Адвокати, європейські адвокати та податкові консультанти."
   },
   {
     "key": "group.anerkennung.weitere.technik",
     "entityType": "group",
-    "name": "Техніка, безпека та ремесла"
+    "name": "Техніка, безпека та ремесла",
+    "description": "Архітектори, маркшейдери, охоронні професії, кваліфікація та ремесла."
   },
   {
     "key": "group.anerkennung.weitere.sonstige",
     "entityType": "group",
-    "name": "Перекладачі та навчальні професії"
+    "name": "Перекладачі та навчальні професії",
+    "description": "Загальне право на переклади та навчальні професії у веденні ТПП."
   },
   {
     "key": "group.jobsuche.arbeitslos",
     "entityType": "group",
-    "name": "Безробіття та виплати"
+    "name": "Безробіття та виплати",
+    "description": "Реєстрація безробітним, допомога по безробіттю та інші виплати."
   },
   {
     "key": "group.jobsuche.arbeitslos.melden",
     "entityType": "group",
-    "name": "Реєстрація та допомога по безробіттю"
+    "name": "Реєстрація та допомога по безробіттю",
+    "description": "Зареєструватися як особа, що шукає роботу, та безробітний, допомога по безробіттю та повідомлення про зміни."
   },
   {
     "key": "group.jobsuche.arbeitslos.weitere",
     "entityType": "group",
-    "name": "Інші виплати та довідки"
+    "name": "Інші виплати та довідки",
+    "description": "Допомога на мінімальне забезпечення, стартова допомога, субсидія на заснування бізнесу та важливі довідки."
   },
   {
     "key": "group.jobsuche.foerderung",
     "entityType": "group",
-    "name": "Підтримка при працевлаштуванні"
+    "name": "Підтримка при працевлаштуванні",
+    "description": "Дотації та заходи, що полегшують початок роботи."
   },
   {
     "key": "group.jobsuche.foerderung.vermittlung",
     "entityType": "group",
-    "name": "Бюджет посередництва та інтеграція"
+    "name": "Бюджет посередництва та інтеграція",
+    "description": "Бюджет посередництва, дотація на інтеграцію та робочі місця для залучення до праці."
   },
   {
     "key": "group.jobsuche.foerderung.aktivierung",
     "entityType": "group",
-    "name": "Активізація та участь у трудовому житті"
+    "name": "Активізація та участь у трудовому житті",
+    "description": "Заходи з активізації та участі в трудовому житті."
   },
   {
     "key": "group.jobsuche.behinderung",
     "entityType": "group",
-    "name": "Люди з інвалідністю"
+    "name": "Люди з інвалідністю",
+    "description": "Підтримка й дотації для людей з інвалідністю при працевлаштуванні."
   },
   {
     "key": "group.jobsuche.europa",
     "entityType": "group",
-    "name": "Робота в Європі"
+    "name": "Робота в Європі",
+    "description": "Пошук роботи, початок роботи та рівне ставлення в інших країнах ЄС."
   },
   {
     "key": "group.jobsuche.sonstiges",
     "entityType": "group",
-    "name": "Мінімальна зарплата та програми підтримки"
+    "name": "Мінімальна зарплата та програми підтримки",
+    "description": "Мінімальна зарплата та програми підтримки ESF Plus."
   },
   {
     "key": "group.berufszulassung.heilberufe",
     "entityType": "group",
-    "name": "Ліцензія на практику (медичні професії)"
+    "name": "Ліцензія на практику (медичні професії)",
+    "description": "Отримати ліцензію на практику або відмовитися від неї."
   },
   {
     "key": "group.berufszulassung.heilberufe.approbation",
     "entityType": "group",
-    "name": "Отримати ліцензію на практику"
+    "name": "Отримати ліцензію на практику",
+    "description": "Ліцензія на практику для лікарів, фармацевтів і психотерапевтів та дублікат документа."
   },
   {
     "key": "group.berufszulassung.heilberufe.verzicht",
     "entityType": "group",
-    "name": "Відмова від ліцензії на практику"
+    "name": "Відмова від ліцензії на практику",
+    "description": "Заява про відмову від ліцензії на практику в різних медичних професіях."
   },
   {
     "key": "group.berufszulassung.pruefungen",
     "entityType": "group",
-    "name": "Іспити та дозволи"
+    "name": "Іспити та дозволи",
+    "description": "Іспити, допуски та дозволи для різних професій."
   },
   {
     "key": "group.berufszulassung.luftfahrt",
     "entityType": "group",
-    "name": "Авіація та гірнича справа"
+    "name": "Авіація та гірнича справа",
+    "description": "Підтвердження ліцензії пілотів та визнання в гірничій справі."
   },
   {
     "key": "group.weiterbildung.beratung",
     "entityType": "group",
-    "name": "Консультації, навчальна відпустка, кваліфікація"
+    "name": "Консультації, навчальна відпустка, кваліфікація",
+    "description": "Профорієнтація, навчальна відпустка, виплата на кваліфікацію та курси народних університетів."
   },
   {
     "key": "group.weiterbildung.aufstieg",
     "entityType": "group",
-    "name": "Підвищення кваліфікації та майстер"
+    "name": "Підвищення кваліфікації та майстер",
+    "description": "Aufstiegs-BAföG, бонус за підвищення та підвищення кваліфікації для майстрів."
   },
   {
     "key": "group.weiterbildung.steuerberater",
     "entityType": "group",
-    "name": "Податкові консультанти та аудитори"
+    "name": "Податкові консультанти та аудитори",
+    "description": "Іспит, призначення та допуск для податкових консультантів і аудиторів."
   },
   {
     "key": "group.weiterbildung.steuerberater.pruefung",
     "entityType": "group",
-    "name": "Іспит на податкового консультанта"
+    "name": "Іспит на податкового консультанта",
+    "description": "Подати заяву на іспит податкового консультанта, скорочений іспит або звільнення від нього."
   },
   {
     "key": "group.weiterbildung.steuerberater.bestellung",
     "entityType": "group",
-    "name": "Призначення та компанії"
+    "name": "Призначення та компанії",
+    "description": "Призначення податковим консультантом, представником та компанією для здійснення професії."
   },
   {
     "key": "group.weiterbildung.behinderung",
     "entityType": "group",
-    "name": "Інвалідність та соціальна компенсація"
+    "name": "Інвалідність та соціальна компенсація",
+    "description": "Виплати для участі в трудовому житті при інвалідності та соціальна компенсація."
   },
   {
     "key": "group.weiterbildung.europa-foerderung",
     "entityType": "group",
-    "name": "Європа, підтримка та кваліфікація"
+    "name": "Європа, підтримка та кваліфікація",
+    "description": "Освіта в Європі, фінансування та визнання професійної кваліфікації."
   },
   {
     "key": "group.weiterbildung.europa-foerderung.eu",
     "entityType": "group",
-    "name": "Освіта та практика в Європі"
+    "name": "Освіта та практика в Європі",
+    "description": "Освіта, практика та дослідження в інших країнах ЄС."
   },
   {
     "key": "group.weiterbildung.europa-foerderung.foerdermittel",
     "entityType": "group",
-    "name": "Фінансування та програми"
+    "name": "Фінансування та програми",
+    "description": "Фінансування та програми професійного навчання і підвищення кваліфікації."
   },
   {
     "key": "group.weiterbildung.europa-foerderung.sachkunde",
     "entityType": "group",
-    "name": "Кваліфікація та визнання"
+    "name": "Кваліфікація та визнання",
+    "description": "Іспити з професійної кваліфікації та визнання кваліфікацій."
   },
   {
     "key": "group.anerkennung.heilberufe.psycho",
     "entityType": "group",
-    "name": "Психотерапія та посвідчення медпрацівника"
+    "name": "Психотерапія та посвідчення медпрацівника",
+    "description": "Ліцензія на практику для психотерапевтів та електронна картка медичного працівника."
   }
 ]
