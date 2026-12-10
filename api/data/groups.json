@@ -254,5 +254,268 @@
       "L100039.LB.8969605",
       "B100019.LB.102837942"
     ]
+  },
+  {
+    "key": "group.einwanderung.aufenthalt",
+    "parentKey": "category.einwanderung",
+    "name": "Visum und Aufenthalt",
+    "description": "Visum, Aufenthaltserlaubnisse und Daueraufenthalt.",
+    "order": 0,
+    "serviceIds": []
+  },
+  {
+    "key": "group.einwanderung.aufenthalt.arbeit-studium",
+    "parentKey": "group.einwanderung.aufenthalt",
+    "name": "Arbeit, Studium und Sprache",
+    "description": "Aufenthaltserlaubnis für Beschäftigung, Arbeitsplatzsuche, Studium, Sprachkurs und Qualifizierung.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.195434219",
+      "L100039.LB.195434218",
+      "L100039.LB.13350387",
+      "L100039.LB.195445718",
+      "L100039.LB.231441026"
+    ]
+  },
+  {
+    "key": "group.einwanderung.aufenthalt.familiennachzug",
+    "parentKey": "group.einwanderung.aufenthalt",
+    "name": "Familiennachzug",
+    "description": "Aufenthaltserlaubnis für den Nachzug von Familienangehörigen.",
+    "order": 1,
+    "serviceIds": [
+      "L100039.LB.13950774",
+      "L100039.LB.13952786"
+    ]
+  },
+  {
+    "key": "group.einwanderung.aufenthalt.daueraufenthalt",
+    "parentKey": "group.einwanderung.aufenthalt",
+    "name": "Kurzaufenthalt und Daueraufenthalt",
+    "description": "Schengen-Visum und Daueraufenthaltsrecht.",
+    "order": 2,
+    "serviceIds": [
+      "B100019.LB.583471",
+      "L100039.LB.13944854",
+      "L100039.LB.196025002"
+    ]
+  },
+  {
+    "key": "group.einwanderung.einbuergerung",
+    "parentKey": "category.einwanderung",
+    "name": "Einbürgerung und Spätaussiedler",
+    "description": "Deutsche Staatsangehörigkeit erwerben und Aufnahme als Spätaussiedler.",
+    "order": 1,
+    "serviceIds": [
+      "B100019.LB.103882089",
+      "B100019.LB.580861"
+    ]
+  },
+  {
+    "key": "group.einwanderung.einbuergerung.ausland",
+    "parentKey": "group.einwanderung.einbuergerung",
+    "name": "Einbürgerung aus dem Ausland",
+    "description": "Einbürgerung für ehemalige Deutsche, Personen im Ausland und Wiedergutmachung.",
+    "order": 0,
+    "serviceIds": [
+      "B100019.LB.102758197",
+      "B100019.LB.102762701",
+      "B100019.LB.102762705",
+      "B100019.LB.124379860"
+    ]
+  },
+  {
+    "key": "group.einwanderung.einbuergerung.eu-ehe",
+    "parentKey": "group.einwanderung.einbuergerung",
+    "name": "EU-Staatsangehörige und Ehe",
+    "description": "Einbürgerung bei EU-Staatsangehörigkeit und durch Ehe oder Lebenspartnerschaft.",
+    "order": 1,
+    "serviceIds": [
+      "B100019.LB.102837928",
+      "L100039.LB.210958309",
+      "L100039.LB.210958315"
+    ]
+  },
+  {
+    "key": "group.einwanderung.daten",
+    "parentKey": "category.einwanderung",
+    "name": "Daten und Auskunft",
+    "description": "Auskunft und Sperre bei Ausländerzentralregister und Visa-Dateien.",
+    "order": 2,
+    "serviceIds": [
+      "B100019.LB.100386554",
+      "B100019.LB.102879353",
+      "B100019.LB.102795217",
+      "B100019.LB.102795220",
+      "B100019.LB.102795223"
+    ]
+  },
+  {
+    "key": "group.einwanderung.fachkraefte",
+    "parentKey": "category.einwanderung",
+    "name": "Fachkräfte und EU-Mobilität",
+    "description": "Mobilität im EU-Ausland und Anerkennung von Berufsabschlüssen.",
+    "order": 3,
+    "serviceIds": []
+  },
+  {
+    "key": "group.einwanderung.fachkraefte.mobilitaet",
+    "parentKey": "group.einwanderung.fachkraefte",
+    "name": "Kurzfristige Mobilität",
+    "description": "Mitteilungen zu Studium, Forschung und Erwerbstätigkeit im Ausland.",
+    "order": 0,
+    "serviceIds": [
+      "B100019.LB.104219444",
+      "B100019.LB.104219446",
+      "B100019.LB.104219448"
+    ]
+  },
+  {
+    "key": "group.einwanderung.fachkraefte.berufsanerkennung",
+    "parentKey": "group.einwanderung.fachkraefte",
+    "name": "Anerkennung als Fachzahnarzt oder Fachapotheker",
+    "description": "Anerkennung von Berufsabschlüssen aus der EU und Drittstaaten.",
+    "order": 1,
+    "serviceIds": [
+      "L100039.LB.201082330",
+      "L100039.LB.247321863",
+      "L100039.LB.208680722",
+      "L100039.LB.253191409"
+    ]
+  },
+  {
+    "key": "group.einwanderung.hilfen",
+    "parentKey": "category.einwanderung",
+    "name": "Beratung und Hilfen",
+    "description": "Hotline, Asyl, Verpflichtungserklärung und Integrationskurs.",
+    "order": 4,
+    "serviceIds": [
+      "L100039.LB.201015777",
+      "L100039.LB.247015068",
+      "L100039.LB.8967248",
+      "L100039.LB.206495778"
+    ]
+  },
+  {
+    "key": "group.einwanderung.hilfen.integrationskurs",
+    "parentKey": "group.einwanderung.hilfen",
+    "name": "Integrationskurs",
+    "description": "Fahrtkosten und Kostenrückerstattung.",
+    "order": 0,
+    "serviceIds": [
+      "B100019.LB.102854638",
+      "B100019.LB.102854640"
+    ]
+  },
+  {
+    "key": "group.einbuergerung.antrag",
+    "parentKey": "category.einbuergerung",
+    "name": "Einbürgerung beantragen",
+    "description": "Einbürgerung im Ausland, durch Ehe oder als EU-Staatsangehörige.",
+    "order": 0,
+    "serviceIds": [
+      "B100019.LB.102762701",
+      "B100019.LB.102837928",
+      "L100039.LB.210958309",
+      "L100039.LB.210958315",
+      "B100019.LB.102854640"
+    ]
+  },
+  {
+    "key": "group.einbuergerung.wiedergutmachung",
+    "parentKey": "category.einbuergerung",
+    "name": "Wiedergutmachung und ehemalige Deutsche",
+    "description": "Einbürgerung nach Entzug der Staatsangehörigkeit und für ehemalige Deutsche.",
+    "order": 1,
+    "serviceIds": [
+      "B100019.LB.102758197",
+      "B100019.LB.102762705",
+      "B100019.LB.124379860"
+    ]
+  },
+  {
+    "key": "group.einbuergerung.ausland",
+    "parentKey": "category.einbuergerung",
+    "name": "Staatsangehörigkeit im Ausland",
+    "description": "Erwerb, Nachweis und Bescheinigung für Personen im Ausland.",
+    "order": 2,
+    "serviceIds": [
+      "B100019.LB.124379856",
+      "B100019.LB.124379861",
+      "B100019.LB.124379863"
+    ]
+  },
+  {
+    "key": "group.einbuergerung.spaetaussiedler",
+    "parentKey": "category.einbuergerung",
+    "name": "Spätaussiedler",
+    "description": "Aufnahme, Einbeziehung von Angehörigen und Höherstufung.",
+    "order": 3,
+    "serviceIds": [
+      "B100019.LB.103882089",
+      "B100019.LB.103882091",
+      "B100019.LB.103882093",
+      "B100019.LB.580861"
+    ]
+  },
+  {
+    "key": "group.asyl.eu-arbeit",
+    "parentKey": "category.asyl",
+    "name": "Arbeiten in der EU",
+    "description": "Arbeitssuche, EURES und Gleichbehandlung von EU-Arbeitnehmern.",
+    "order": 0,
+    "serviceIds": [
+      "B100019.LB.102835431",
+      "B100019.LB.102837980",
+      "B100019.LB.103710701"
+    ]
+  },
+  {
+    "key": "group.asyl.berufsqualifikation",
+    "parentKey": "category.asyl",
+    "name": "Berufsqualifikationen",
+    "description": "Anerkennung und Beratung zu ausländischen Berufsabschlüssen.",
+    "order": 1,
+    "serviceIds": [
+      "B100019.LB.102835433",
+      "B100019.LB.102837976",
+      "B100019.LB.102837978"
+    ]
+  },
+  {
+    "key": "group.asyl.integrationskurs",
+    "parentKey": "category.asyl",
+    "name": "Integrationskurs",
+    "description": "Fahrtkosten und Kostenrückerstattung.",
+    "order": 2,
+    "serviceIds": [
+      "B100019.LB.102854638",
+      "B100019.LB.102854640"
+    ]
+  },
+  {
+    "key": "group.integration.integrationskurs",
+    "parentKey": "category.integration",
+    "name": "Integrationskurs",
+    "description": "Fahrtkosten und Kostenrückerstattung.",
+    "order": 0,
+    "serviceIds": [
+      "B100019.LB.102854638",
+      "B100019.LB.102854640"
+    ]
+  },
+  {
+    "key": "group.integration.foerderung",
+    "parentKey": "category.integration",
+    "name": "Förderprogramme und Projekte",
+    "description": "Förderung für Integrationsprojekte, Schulungen und Deutschkurse.",
+    "order": 1,
+    "serviceIds": [
+      "B100019.LB.102858419",
+      "B100019.LB.102858421",
+      "B100019.LB.103963657",
+      "B100019.LB.104107127",
+      "L100039.LB.367163986"
+    ]
   }
 ]

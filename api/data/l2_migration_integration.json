@@ -1,0 +1,62 @@
+[
+  {
+    "id": "category.einwanderung",
+    "name": "Einwanderung",
+    "description": "Eine Person möchte nach Deutschland einwandern, benötigt einen Aufenthaltstitel oder hat Fragen zu Einreise, Aufenthalt, Niederlassung und den damit verbundenen ausländerrechtlichen Angelegenheiten.",
+    "intentExamples": [
+      "Ich möchte nach Deutschland einwandern.",
+      "Welches Visum brauche ich für die Einreise nach Deutschland?",
+      "Ich brauche einen Aufenthaltstitel.",
+      "Mein Aufenthaltstitel läuft bald ab.",
+      "Ich möchte meine Aufenthaltserlaubnis verlängern.",
+      "Wie kann ich eine Niederlassungserlaubnis bekommen?",
+      "Ich möchte meinen Aufenthaltstitel ändern."
+    ],
+    "parentId": "situation.migration-integration"
+  },
+  {
+    "id": "category.asyl",
+    "name": "Asyl",
+    "description": "Eine Person sucht Informationen zu Asyl, Flüchtlingsschutz oder anderen Schutzformen und benötigt Orientierung zum Asylverfahren, zur Unterbringung oder zu ihren Rechten und Pflichten.",
+    "intentExamples": [
+      "Ich möchte Asyl beantragen.",
+      "Wie läuft das Asylverfahren ab?",
+      "Wo kann ich einen Asylantrag stellen?",
+      "Ich brauche Informationen zum Flüchtlingsschutz.",
+      "Was passiert nach der Anhörung beim Bundesamt für Migration und Flüchtlinge?",
+      "Welche Rechte habe ich während des Asylverfahrens?",
+      "Ich habe einen ablehnenden Asylbescheid erhalten."
+    ],
+    "parentId": "situation.migration-integration"
+  },
+  {
+    "id": "category.einbuergerung",
+    "name": "Einbürgerung",
+    "description": "Eine Person möchte die deutsche Staatsangehörigkeit erwerben oder benötigt Informationen zu den Voraussetzungen, dem Verfahren und den erforderlichen Unterlagen für eine Einbürgerung.",
+    "intentExamples": [
+      "Ich möchte die deutsche Staatsangehörigkeit beantragen.",
+      "Welche Voraussetzungen muss ich für die Einbürgerung erfüllen?",
+      "Wie lange muss ich in Deutschland leben, bevor ich mich einbürgern lassen kann?",
+      "Welche Unterlagen brauche ich für meinen Einbürgerungsantrag?",
+      "Wo kann ich den Einbürgerungstest machen?",
+      "Wie läuft das Einbürgerungsverfahren ab?",
+      "Kann ich meine bisherige Staatsangehörigkeit behalten?"
+    ],
+    "parentId": "situation.migration-integration"
+  },
+  {
+    "id": "category.integration",
+    "name": "Integration",
+    "description": "Eine Person sucht Unterstützung beim Ankommen und bei der gesellschaftlichen, sprachlichen, schulischen oder beruflichen Integration in Deutschland, etwa durch Integrationskurse, Sprachförderung oder Beratung.",
+    "intentExamples": [
+      "Ich möchte einen Integrationskurs besuchen.",
+      "Wo kann ich Deutsch lernen?",
+      "Ich brauche eine Beratung für Menschen mit Migrationshintergrund.",
+      "Welche Unterstützung gibt es für meine Integration?",
+      "Ich suche einen Sprachkurs in meiner Nähe.",
+      "Wo bekomme ich Hilfe beim Ankommen in Deutschland?",
+      "Ich möchte mich beruflich und sozial integrieren."
+    ],
+    "parentId": "situation.migration-integration"
+  }
+]
