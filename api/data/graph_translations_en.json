@@ -514,5 +514,270 @@
     "entityType": "group",
     "name": "Boats and aviation",
     "description": "Flag certificate for sport boats and rules for unmanned aviation."
+  },
+  {
+    "key": "group.anerkennung.allgemein",
+    "entityType": "group",
+    "name": "General procedures"
+  },
+  {
+    "key": "group.anerkennung.allgemein.beratung",
+    "entityType": "group",
+    "name": "Advice centres"
+  },
+  {
+    "key": "group.anerkennung.allgemein.verfahren",
+    "entityType": "group",
+    "name": "Apply for recognition"
+  },
+  {
+    "key": "group.anerkennung.allgemein.besonderes",
+    "entityType": "group",
+    "name": "Special cases"
+  },
+  {
+    "key": "group.anerkennung.heilberufe",
+    "entityType": "group",
+    "name": "Doctors, dentists, vets, pharmacists"
+  },
+  {
+    "key": "group.anerkennung.heilberufe.aerzte",
+    "entityType": "group",
+    "name": "Doctors"
+  },
+  {
+    "key": "group.anerkennung.heilberufe.zahnaerzte",
+    "entityType": "group",
+    "name": "Dentists"
+  },
+  {
+    "key": "group.anerkennung.heilberufe.fachaerzte",
+    "entityType": "group",
+    "name": "Specialist doctors"
+  },
+  {
+    "key": "group.anerkennung.heilberufe.tieraerzte",
+    "entityType": "group",
+    "name": "Veterinarians"
+  },
+  {
+    "key": "group.anerkennung.heilberufe.apotheker",
+    "entityType": "group",
+    "name": "Pharmacists"
+  },
+  {
+    "key": "group.anerkennung.gesundheit",
+    "entityType": "group",
+    "name": "Nursing and health professions"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.pflege",
+    "entityType": "group",
+    "name": "Nursing"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.pflege.fachperson",
+    "entityType": "group",
+    "name": "Nursing professionals"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.pflege.alten",
+    "entityType": "group",
+    "name": "Elderly care, paediatric nursing, care assistants"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.therapie",
+    "entityType": "group",
+    "name": "Therapy and midwifery"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.therapie.physio",
+    "entityType": "group",
+    "name": "Occupational therapy, physiotherapy, massage"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.therapie.logo",
+    "entityType": "group",
+    "name": "Speech therapy, podiatry, orthoptics"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.therapie.hebamme",
+    "entityType": "group",
+    "name": "Midwives, dietitians, paramedics"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.mta",
+    "entityType": "group",
+    "name": "Technical assistants"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.mta.medizin",
+    "entityType": "group",
+    "name": "Medical-technical assistants"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.mta.pharma",
+    "entityType": "group",
+    "name": "Pharmaceutical and veterinary technical assistants"
+  },
+  {
+    "key": "group.anerkennung.bildung",
+    "entityType": "group",
+    "name": "Teachers and educators"
+  },
+  {
+    "key": "group.anerkennung.bildung.lehrkraefte",
+    "entityType": "group",
+    "name": "Teachers"
+  },
+  {
+    "key": "group.anerkennung.bildung.erziehung",
+    "entityType": "group",
+    "name": "Education and special-needs pedagogy"
+  },
+  {
+    "key": "group.anerkennung.weitere",
+    "entityType": "group",
+    "name": "Law, tax and other professions"
+  },
+  {
+    "key": "group.anerkennung.weitere.recht",
+    "entityType": "group",
+    "name": "Law and tax"
+  },
+  {
+    "key": "group.anerkennung.weitere.technik",
+    "entityType": "group",
+    "name": "Engineering, security and trades"
+  },
+  {
+    "key": "group.anerkennung.weitere.sonstige",
+    "entityType": "group",
+    "name": "Translators and training occupations"
+  },
+  {
+    "key": "group.jobsuche.arbeitslos",
+    "entityType": "group",
+    "name": "Unemployment and benefits"
+  },
+  {
+    "key": "group.jobsuche.arbeitslos.melden",
+    "entityType": "group",
+    "name": "Registering and unemployment benefit"
+  },
+  {
+    "key": "group.jobsuche.arbeitslos.weitere",
+    "entityType": "group",
+    "name": "Other benefits and certificates"
+  },
+  {
+    "key": "group.jobsuche.foerderung",
+    "entityType": "group",
+    "name": "Support when starting work"
+  },
+  {
+    "key": "group.jobsuche.foerderung.vermittlung",
+    "entityType": "group",
+    "name": "Placement budget and integration"
+  },
+  {
+    "key": "group.jobsuche.foerderung.aktivierung",
+    "entityType": "group",
+    "name": "Activation and participation"
+  },
+  {
+    "key": "group.jobsuche.behinderung",
+    "entityType": "group",
+    "name": "People with disabilities"
+  },
+  {
+    "key": "group.jobsuche.europa",
+    "entityType": "group",
+    "name": "Working in Europe"
+  },
+  {
+    "key": "group.jobsuche.sonstiges",
+    "entityType": "group",
+    "name": "Minimum wage and funding programmes"
+  },
+  {
+    "key": "group.berufszulassung.heilberufe",
+    "entityType": "group",
+    "name": "Professional licence (health professions)"
+  },
+  {
+    "key": "group.berufszulassung.heilberufe.approbation",
+    "entityType": "group",
+    "name": "Apply for a professional licence"
+  },
+  {
+    "key": "group.berufszulassung.heilberufe.verzicht",
+    "entityType": "group",
+    "name": "Waiver of professional licence"
+  },
+  {
+    "key": "group.berufszulassung.pruefungen",
+    "entityType": "group",
+    "name": "Exams and permits"
+  },
+  {
+    "key": "group.berufszulassung.luftfahrt",
+    "entityType": "group",
+    "name": "Aviation and mining"
+  },
+  {
+    "key": "group.weiterbildung.beratung",
+    "entityType": "group",
+    "name": "Advice, educational leave, qualification"
+  },
+  {
+    "key": "group.weiterbildung.aufstieg",
+    "entityType": "group",
+    "name": "Advanced vocational training and master craftsperson"
+  },
+  {
+    "key": "group.weiterbildung.steuerberater",
+    "entityType": "group",
+    "name": "Tax advisers and auditors"
+  },
+  {
+    "key": "group.weiterbildung.steuerberater.pruefung",
+    "entityType": "group",
+    "name": "Tax adviser exam"
+  },
+  {
+    "key": "group.weiterbildung.steuerberater.bestellung",
+    "entityType": "group",
+    "name": "Appointment and firms"
+  },
+  {
+    "key": "group.weiterbildung.behinderung",
+    "entityType": "group",
+    "name": "Disability and social compensation"
+  },
+  {
+    "key": "group.weiterbildung.europa-foerderung",
+    "entityType": "group",
+    "name": "Europe, funding and expertise"
+  },
+  {
+    "key": "group.weiterbildung.europa-foerderung.eu",
+    "entityType": "group",
+    "name": "Education and internships in Europe"
+  },
+  {
+    "key": "group.weiterbildung.europa-foerderung.foerdermittel",
+    "entityType": "group",
+    "name": "Funding and programmes"
+  },
+  {
+    "key": "group.weiterbildung.europa-foerderung.sachkunde",
+    "entityType": "group",
+    "name": "Expertise and recognition"
+  },
+  {
+    "key": "group.anerkennung.heilberufe.psycho",
+    "entityType": "group",
+    "name": "Psychotherapy and health professional card"
   }
 ]

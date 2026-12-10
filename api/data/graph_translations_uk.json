@@ -514,5 +514,270 @@
     "entityType": "group",
     "name": "Судна та авіація",
     "description": "Прапорне свідоцтво для катерів і правила для безпілотної авіації."
+  },
+  {
+    "key": "group.anerkennung.allgemein",
+    "entityType": "group",
+    "name": "Загальні процедури"
+  },
+  {
+    "key": "group.anerkennung.allgemein.beratung",
+    "entityType": "group",
+    "name": "Консультаційні центри"
+  },
+  {
+    "key": "group.anerkennung.allgemein.verfahren",
+    "entityType": "group",
+    "name": "Подати заяву на визнання"
+  },
+  {
+    "key": "group.anerkennung.allgemein.besonderes",
+    "entityType": "group",
+    "name": "Особливі випадки"
+  },
+  {
+    "key": "group.anerkennung.heilberufe",
+    "entityType": "group",
+    "name": "Лікарі, стоматологи, ветеринари, фармацевти"
+  },
+  {
+    "key": "group.anerkennung.heilberufe.aerzte",
+    "entityType": "group",
+    "name": "Лікарі"
+  },
+  {
+    "key": "group.anerkennung.heilberufe.zahnaerzte",
+    "entityType": "group",
+    "name": "Стоматологи"
+  },
+  {
+    "key": "group.anerkennung.heilberufe.fachaerzte",
+    "entityType": "group",
+    "name": "Лікарі-спеціалісти"
+  },
+  {
+    "key": "group.anerkennung.heilberufe.tieraerzte",
+    "entityType": "group",
+    "name": "Ветеринари"
+  },
+  {
+    "key": "group.anerkennung.heilberufe.apotheker",
+    "entityType": "group",
+    "name": "Фармацевти"
+  },
+  {
+    "key": "group.anerkennung.gesundheit",
+    "entityType": "group",
+    "name": "Догляд та медичні професії"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.pflege",
+    "entityType": "group",
+    "name": "Догляд"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.pflege.fachperson",
+    "entityType": "group",
+    "name": "Фахівці з догляду"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.pflege.alten",
+    "entityType": "group",
+    "name": "Догляд за літніми, дитяча медсестра, помічник з догляду"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.therapie",
+    "entityType": "group",
+    "name": "Терапія та акушерство"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.therapie.physio",
+    "entityType": "group",
+    "name": "Ерго- та фізіотерапія, масаж"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.therapie.logo",
+    "entityType": "group",
+    "name": "Логопедія, подологія, ортоптика"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.therapie.hebamme",
+    "entityType": "group",
+    "name": "Акушерки, дієтологи, парамедики"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.mta",
+    "entityType": "group",
+    "name": "Технічні асистенти"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.mta.medizin",
+    "entityType": "group",
+    "name": "Медико-технічні асистенти"
+  },
+  {
+    "key": "group.anerkennung.gesundheit.mta.pharma",
+    "entityType": "group",
+    "name": "Фармацевтичні та ветеринарні асистенти"
+  },
+  {
+    "key": "group.anerkennung.bildung",
+    "entityType": "group",
+    "name": "Вчителі та вихователі"
+  },
+  {
+    "key": "group.anerkennung.bildung.lehrkraefte",
+    "entityType": "group",
+    "name": "Вчителі"
+  },
+  {
+    "key": "group.anerkennung.bildung.erziehung",
+    "entityType": "group",
+    "name": "Виховання та лікувальна педагогіка"
+  },
+  {
+    "key": "group.anerkennung.weitere",
+    "entityType": "group",
+    "name": "Право, податки та інші професії"
+  },
+  {
+    "key": "group.anerkennung.weitere.recht",
+    "entityType": "group",
+    "name": "Право та податки"
+  },
+  {
+    "key": "group.anerkennung.weitere.technik",
+    "entityType": "group",
+    "name": "Техніка, безпека та ремесла"
+  },
+  {
+    "key": "group.anerkennung.weitere.sonstige",
+    "entityType": "group",
+    "name": "Перекладачі та навчальні професії"
+  },
+  {
+    "key": "group.jobsuche.arbeitslos",
+    "entityType": "group",
+    "name": "Безробіття та виплати"
+  },
+  {
+    "key": "group.jobsuche.arbeitslos.melden",
+    "entityType": "group",
+    "name": "Реєстрація та допомога по безробіттю"
+  },
+  {
+    "key": "group.jobsuche.arbeitslos.weitere",
+    "entityType": "group",
+    "name": "Інші виплати та довідки"
+  },
+  {
+    "key": "group.jobsuche.foerderung",
+    "entityType": "group",
+    "name": "Підтримка при працевлаштуванні"
+  },
+  {
+    "key": "group.jobsuche.foerderung.vermittlung",
+    "entityType": "group",
+    "name": "Бюджет посередництва та інтеграція"
+  },
+  {
+    "key": "group.jobsuche.foerderung.aktivierung",
+    "entityType": "group",
+    "name": "Активізація та участь у трудовому житті"
+  },
+  {
+    "key": "group.jobsuche.behinderung",
+    "entityType": "group",
+    "name": "Люди з інвалідністю"
+  },
+  {
+    "key": "group.jobsuche.europa",
+    "entityType": "group",
+    "name": "Робота в Європі"
+  },
+  {
+    "key": "group.jobsuche.sonstiges",
+    "entityType": "group",
+    "name": "Мінімальна зарплата та програми підтримки"
+  },
+  {
+    "key": "group.berufszulassung.heilberufe",
+    "entityType": "group",
+    "name": "Ліцензія на практику (медичні професії)"
+  },
+  {
+    "key": "group.berufszulassung.heilberufe.approbation",
+    "entityType": "group",
+    "name": "Отримати ліцензію на практику"
+  },
+  {
+    "key": "group.berufszulassung.heilberufe.verzicht",
+    "entityType": "group",
+    "name": "Відмова від ліцензії на практику"
+  },
+  {
+    "key": "group.berufszulassung.pruefungen",
+    "entityType": "group",
+    "name": "Іспити та дозволи"
+  },
+  {
+    "key": "group.berufszulassung.luftfahrt",
+    "entityType": "group",
+    "name": "Авіація та гірнича справа"
+  },
+  {
+    "key": "group.weiterbildung.beratung",
+    "entityType": "group",
+    "name": "Консультації, навчальна відпустка, кваліфікація"
+  },
+  {
+    "key": "group.weiterbildung.aufstieg",
+    "entityType": "group",
+    "name": "Підвищення кваліфікації та майстер"
+  },
+  {
+    "key": "group.weiterbildung.steuerberater",
+    "entityType": "group",
+    "name": "Податкові консультанти та аудитори"
+  },
+  {
+    "key": "group.weiterbildung.steuerberater.pruefung",
+    "entityType": "group",
+    "name": "Іспит на податкового консультанта"
+  },
+  {
+    "key": "group.weiterbildung.steuerberater.bestellung",
+    "entityType": "group",
+    "name": "Призначення та компанії"
+  },
+  {
+    "key": "group.weiterbildung.behinderung",
+    "entityType": "group",
+    "name": "Інвалідність та соціальна компенсація"
+  },
+  {
+    "key": "group.weiterbildung.europa-foerderung",
+    "entityType": "group",
+    "name": "Європа, підтримка та кваліфікація"
+  },
+  {
+    "key": "group.weiterbildung.europa-foerderung.eu",
+    "entityType": "group",
+    "name": "Освіта та практика в Європі"
+  },
+  {
+    "key": "group.weiterbildung.europa-foerderung.foerdermittel",
+    "entityType": "group",
+    "name": "Фінансування та програми"
+  },
+  {
+    "key": "group.weiterbildung.europa-foerderung.sachkunde",
+    "entityType": "group",
+    "name": "Кваліфікація та визнання"
+  },
+  {
+    "key": "group.anerkennung.heilberufe.psycho",
+    "entityType": "group",
+    "name": "Психотерапія та посвідчення медпрацівника"
   }
 ]
