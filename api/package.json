@@ -12,6 +12,10 @@
       "development": "./src/routes/index.ts",
       "default": "./dist/routes/index.js"
     },
+    "#middleware": {
+      "development": "./src/middleware/index.ts",
+      "default": "./dist/middleware/index.js"
+    },
     "#schemas": {
       "development": "./src/schemas/index.ts",
       "default": "./dist/schemas/index.js"
