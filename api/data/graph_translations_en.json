@@ -262,5 +262,137 @@
     "entityType": "group",
     "name": "Custody, guardian and representative",
     "description": "Parental custody, guardianship, statutory representation and information from the custody register."
+  },
+  {
+    "key": "group.einwanderung.aufenthalt",
+    "entityType": "group",
+    "name": "Visa and residence",
+    "description": "Visa, residence permits and permanent residence."
+  },
+  {
+    "key": "group.einwanderung.aufenthalt.arbeit-studium",
+    "entityType": "group",
+    "name": "Work, study and language",
+    "description": "Residence permits for employment, job search, study, language courses and qualification."
+  },
+  {
+    "key": "group.einwanderung.aufenthalt.familiennachzug",
+    "entityType": "group",
+    "name": "Family reunification",
+    "description": "Residence permit for joining family members."
+  },
+  {
+    "key": "group.einwanderung.aufenthalt.daueraufenthalt",
+    "entityType": "group",
+    "name": "Short stay and permanent residence",
+    "description": "Schengen visa and permanent residence right."
+  },
+  {
+    "key": "group.einwanderung.einbuergerung",
+    "entityType": "group",
+    "name": "Naturalisation and ethnic German resettlers",
+    "description": "Acquiring German citizenship and admission as an ethnic German resettler."
+  },
+  {
+    "key": "group.einwanderung.einbuergerung.ausland",
+    "entityType": "group",
+    "name": "Naturalisation from abroad",
+    "description": "Naturalisation for former Germans, people abroad and reparation cases."
+  },
+  {
+    "key": "group.einwanderung.einbuergerung.eu-ehe",
+    "entityType": "group",
+    "name": "EU citizens and marriage",
+    "description": "Naturalisation for EU nationals and through marriage or partnership."
+  },
+  {
+    "key": "group.einwanderung.daten",
+    "entityType": "group",
+    "name": "Data and information requests",
+    "description": "Information requests and blocking of data in the Central Register of Foreigners and visa databases."
+  },
+  {
+    "key": "group.einwanderung.fachkraefte",
+    "entityType": "group",
+    "name": "Skilled workers and EU mobility",
+    "description": "Mobility within the EU and recognition of professional qualifications."
+  },
+  {
+    "key": "group.einwanderung.fachkraefte.mobilitaet",
+    "entityType": "group",
+    "name": "Short-term mobility",
+    "description": "Notifications for study, research and employment abroad."
+  },
+  {
+    "key": "group.einwanderung.fachkraefte.berufsanerkennung",
+    "entityType": "group",
+    "name": "Recognition as specialist dentist or pharmacist",
+    "description": "Recognition of qualifications from EU and third countries."
+  },
+  {
+    "key": "group.einwanderung.hilfen",
+    "entityType": "group",
+    "name": "Advice and support",
+    "description": "Hotline, asylum, declaration of commitment and integration course."
+  },
+  {
+    "key": "group.einwanderung.hilfen.integrationskurs",
+    "entityType": "group",
+    "name": "Integration course",
+    "description": "Travel costs and partial refund."
+  },
+  {
+    "key": "group.einbuergerung.antrag",
+    "entityType": "group",
+    "name": "Apply for naturalisation",
+    "description": "Naturalisation from abroad, through marriage or as an EU national."
+  },
+  {
+    "key": "group.einbuergerung.wiedergutmachung",
+    "entityType": "group",
+    "name": "Reparation and former Germans",
+    "description": "Naturalisation after deprivation of citizenship and for former Germans."
+  },
+  {
+    "key": "group.einbuergerung.ausland",
+    "entityType": "group",
+    "name": "Citizenship while living abroad",
+    "description": "Acquisition, proof and certificates for people living abroad."
+  },
+  {
+    "key": "group.einbuergerung.spaetaussiedler",
+    "entityType": "group",
+    "name": "Ethnic German resettlers",
+    "description": "Admission, inclusion of family members and upgrading."
+  },
+  {
+    "key": "group.asyl.eu-arbeit",
+    "entityType": "group",
+    "name": "Working in the EU",
+    "description": "Job search, EURES and equal treatment for EU workers."
+  },
+  {
+    "key": "group.asyl.berufsqualifikation",
+    "entityType": "group",
+    "name": "Professional qualifications",
+    "description": "Recognition and advice on foreign professional qualifications."
+  },
+  {
+    "key": "group.asyl.integrationskurs",
+    "entityType": "group",
+    "name": "Integration course",
+    "description": "Travel costs and partial refund."
+  },
+  {
+    "key": "group.integration.integrationskurs",
+    "entityType": "group",
+    "name": "Integration course",
+    "description": "Travel costs and partial refund."
+  },
+  {
+    "key": "group.integration.foerderung",
+    "entityType": "group",
+    "name": "Funding programmes and projects",
+    "description": "Funding for integration projects, trainings and German courses."
   }
 ]

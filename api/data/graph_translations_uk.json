@@ -262,5 +262,137 @@
     "entityType": "group",
     "name": "Опіка, опікун і представник",
     "description": "Право на опіку, опікунство, представництво інтересів дитини та довідка з реєстру опіки."
+  },
+  {
+    "key": "group.einwanderung.aufenthalt",
+    "entityType": "group",
+    "name": "Віза та проживання",
+    "description": "Віза, дозволи на проживання та постійне проживання."
+  },
+  {
+    "key": "group.einwanderung.aufenthalt.arbeit-studium",
+    "entityType": "group",
+    "name": "Робота, навчання та мова",
+    "description": "Дозвіл на проживання для роботи, пошуку роботи, навчання, мовних курсів і кваліфікації."
+  },
+  {
+    "key": "group.einwanderung.aufenthalt.familiennachzug",
+    "entityType": "group",
+    "name": "Возз’єднання сім’ї",
+    "description": "Дозвіл на проживання для возз’єднання з членами сім’ї."
+  },
+  {
+    "key": "group.einwanderung.aufenthalt.daueraufenthalt",
+    "entityType": "group",
+    "name": "Короткий і постійний побут",
+    "description": "Шенгенська віза та право на постійне проживання."
+  },
+  {
+    "key": "group.einwanderung.einbuergerung",
+    "entityType": "group",
+    "name": "Натуралізація та переселенці",
+    "description": "Отримання німецького громадянства та прийом як переселенця (Spätaussiedler)."
+  },
+  {
+    "key": "group.einwanderung.einbuergerung.ausland",
+    "entityType": "group",
+    "name": "Натуралізація з-за кордону",
+    "description": "Натуралізація колишніх німців, осіб за кордоном і відшкодування за переслідування."
+  },
+  {
+    "key": "group.einwanderung.einbuergerung.eu-ehe",
+    "entityType": "group",
+    "name": "Громадяни ЄС і шлюб",
+    "description": "Натуралізація для громадян ЄС і через шлюб або партнерство."
+  },
+  {
+    "key": "group.einwanderung.daten",
+    "entityType": "group",
+    "name": "Дані та довідки",
+    "description": "Довідки та блокування даних у Центральному реєстрі іноземців і візових базах."
+  },
+  {
+    "key": "group.einwanderung.fachkraefte",
+    "entityType": "group",
+    "name": "Фахівці та мобільність у ЄС",
+    "description": "Мобільність у ЄС та визнання професійних кваліфікацій."
+  },
+  {
+    "key": "group.einwanderung.fachkraefte.mobilitaet",
+    "entityType": "group",
+    "name": "Короткострокова мобільність",
+    "description": "Повідомлення про навчання, дослідження та роботу за кордоном."
+  },
+  {
+    "key": "group.einwanderung.fachkraefte.berufsanerkennung",
+    "entityType": "group",
+    "name": "Визнання: стоматолог-спеціаліст і фармацевт-спеціаліст",
+    "description": "Визнання кваліфікацій з країн ЄС і третіх країн."
+  },
+  {
+    "key": "group.einwanderung.hilfen",
+    "entityType": "group",
+    "name": "Консультації та допомога",
+    "description": "Гаряча лінія, притулок, зобов’язання щодо витрат і інтеграційний курс."
+  },
+  {
+    "key": "group.einwanderung.hilfen.integrationskurs",
+    "entityType": "group",
+    "name": "Інтеграційний курс",
+    "description": "Витрати на проїзд і повернення частини вартості."
+  },
+  {
+    "key": "group.einbuergerung.antrag",
+    "entityType": "group",
+    "name": "Подати заяву на натуралізацію",
+    "description": "Натуралізація за кордоном, через шлюб або для громадян ЄС."
+  },
+  {
+    "key": "group.einbuergerung.wiedergutmachung",
+    "entityType": "group",
+    "name": "Відшкодування та колишні німці",
+    "description": "Натуралізація після позбавлення громадянства та для колишніх німців."
+  },
+  {
+    "key": "group.einbuergerung.ausland",
+    "entityType": "group",
+    "name": "Громадянство за кордоном",
+    "description": "Отримання, підтвердження та довідки для осіб за кордоном."
+  },
+  {
+    "key": "group.einbuergerung.spaetaussiedler",
+    "entityType": "group",
+    "name": "Переселенці (Spätaussiedler)",
+    "description": "Прийом, залучення членів сім’ї та підвищення статусу."
+  },
+  {
+    "key": "group.asyl.eu-arbeit",
+    "entityType": "group",
+    "name": "Робота в ЄС",
+    "description": "Пошук роботи, EURES і рівне ставлення до працівників з ЄС."
+  },
+  {
+    "key": "group.asyl.berufsqualifikation",
+    "entityType": "group",
+    "name": "Професійні кваліфікації",
+    "description": "Визнання та консультації щодо іноземних професійних кваліфікацій."
+  },
+  {
+    "key": "group.asyl.integrationskurs",
+    "entityType": "group",
+    "name": "Інтеграційний курс",
+    "description": "Витрати на проїзд і повернення частини вартості."
+  },
+  {
+    "key": "group.integration.integrationskurs",
+    "entityType": "group",
+    "name": "Інтеграційний курс",
+    "description": "Витрати на проїзд і повернення частини вартості."
+  },
+  {
+    "key": "group.integration.foerderung",
+    "entityType": "group",
+    "name": "Програми підтримки та проєкти",
+    "description": "Підтримка інтеграційних проєктів, навчань і курсів німецької."
   }
 ]
