@@ -517,5 +517,262 @@
       "B100019.LB.104107127",
       "L100039.LB.367163986"
     ]
+  },
+  {
+    "key": "group.fuehrerscheine.erwerb",
+    "parentKey": "category.fuehrerscheine",
+    "name": "Führerschein erwerben",
+    "description": "Fahrerlaubnis Klasse B, begleitetes Fahren, Mofa und Zusatzklassen.",
+    "order": 0,
+    "serviceIds": [
+      "B100019.LB.102837920",
+      "L100039.LB.266509198",
+      "L100039.LB.8963320",
+      "L100039.LB.8958560"
+    ]
+  },
+  {
+    "key": "group.fuehrerscheine.erwerb.zusatz",
+    "parentKey": "group.fuehrerscheine.erwerb",
+    "name": "Weitere Klassen und Schlüsselzahlen",
+    "description": "Klassen AM/A, L, T, Anhängerklasse E und Schlüsselzahlen für Klasse B.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.234198228",
+      "L100039.LB.233855253",
+      "L100039.LB.233209522",
+      "L100039.LB.266511803",
+      "L100039.LB.266511808"
+    ]
+  },
+  {
+    "key": "group.fuehrerscheine.erweiterung",
+    "parentKey": "category.fuehrerscheine",
+    "name": "Fahrerlaubnis erweitern",
+    "description": "Erweiterung um weitere Klassen.",
+    "order": 1,
+    "serviceIds": [
+      "L100039.LB.206579263",
+      "L100039.LB.266511814",
+      "L100039.LB.266511819"
+    ]
+  },
+  {
+    "key": "group.fuehrerscheine.erweiterung.klassen",
+    "parentKey": "group.fuehrerscheine.erweiterung",
+    "name": "Erweiterung um L, T, C und D",
+    "description": "Erweiterung um Landwirtschaft-, Lkw- und Busklassen.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.266511821",
+      "L100039.LB.266511824",
+      "L100039.LB.266511830",
+      "L100039.LB.266511834"
+    ]
+  },
+  {
+    "key": "group.fuehrerscheine.verlaengerung",
+    "parentKey": "category.fuehrerscheine",
+    "name": "Verlängern, umtauschen, ersetzen",
+    "description": "Führerschein verlängern, umtauschen oder bei Verlust ersetzen.",
+    "order": 2,
+    "serviceIds": [
+      "L100039.LB.206579297",
+      "L100039.LB.8938850",
+      "L100039.LB.8939107",
+      "L100039.LB.8939501"
+    ]
+  },
+  {
+    "key": "group.fuehrerscheine.verlaengerung.befristet",
+    "parentKey": "group.fuehrerscheine.verlaengerung",
+    "name": "Befristete Fahrerlaubnis verlängern",
+    "description": "Verlängerung befristeter Fahrerlaubnisse, auch der Klassen C und D.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.198815530",
+      "L100039.LB.233209512",
+      "L100039.LB.233209519"
+    ]
+  },
+  {
+    "key": "group.fuehrerscheine.ausland",
+    "parentKey": "category.fuehrerscheine",
+    "name": "Ausländische und besondere Fahrerlaubnisse",
+    "description": "Umschreibung aus dem Ausland, internationaler Führerschein, Dienstfahrerlaubnis, Fahrgastbeförderung.",
+    "order": 3,
+    "serviceIds": [
+      "L100039.LB.233209526",
+      "L100039.LB.8939276",
+      "L100039.LB.8958291",
+      "L100039.LB.199056848",
+      "L100039.LB.8963482"
+    ]
+  },
+  {
+    "key": "group.fuehrerscheine.register",
+    "parentKey": "category.fuehrerscheine",
+    "name": "Register, Punkte und Eignung",
+    "description": "Auskunft aus dem Fahrerlaubnisregister, Punktestand und Kurse zur Wiederherstellung der Eignung.",
+    "order": 4,
+    "serviceIds": [
+      "B100019.LB.102351316",
+      "B100019.LB.102351318",
+      "L100039.LB.233439038"
+    ]
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige",
+    "parentKey": "category.fuehrerscheine",
+    "name": "Boots-, Funk- und Flugscheine",
+    "description": "Sportbootführerschein, Funkzeugnisse, Drohnen und Triebfahrzeugführerschein.",
+    "order": 5,
+    "serviceIds": []
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.boot",
+    "parentKey": "group.fuehrerscheine.sonstige",
+    "name": "Sportboot und Binnenfunk",
+    "description": "Sportbootführerschein und UKW-Sprechfunkzeugnis.",
+    "order": 0,
+    "serviceIds": [
+      "B100019.LB.104921744",
+      "B100019.LB.104921746",
+      "B100019.LB.104921748",
+      "B100019.LB.105905200",
+      "B100019.LB.105905201"
+    ]
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.src",
+    "parentKey": "group.fuehrerscheine.sonstige",
+    "name": "Seefunk SRC",
+    "description": "Short-Range-Certificate beantragen, ersetzen und umschreiben.",
+    "order": 1,
+    "serviceIds": [
+      "B100019.LB.105905204",
+      "B100019.LB.105905205",
+      "B100019.LB.105905206"
+    ]
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.lrc",
+    "parentKey": "group.fuehrerscheine.sonstige",
+    "name": "Seefunk LRC",
+    "description": "Long-Range-Certificate beantragen, ersetzen und umschreiben.",
+    "order": 2,
+    "serviceIds": [
+      "B100019.LB.105905209",
+      "B100019.LB.105905210",
+      "B100019.LB.105905211"
+    ]
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.flugfunk",
+    "parentKey": "group.fuehrerscheine.sonstige",
+    "name": "Flugfunkzeugnisse",
+    "description": "Zulassung zur Prüfung, Anerkennung und Zweitschrift.",
+    "order": 3,
+    "serviceIds": [
+      "B100019.LB.102974974",
+      "B100019.LB.102974979",
+      "B100019.LB.102974980",
+      "B100019.LB.103404553"
+    ]
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.drohnen",
+    "parentKey": "group.fuehrerscheine.sonstige",
+    "name": "Drohnen und Triebfahrzeuge",
+    "description": "Erklärungen für Fernpiloten und Triebfahrzeugführerschein.",
+    "order": 4,
+    "serviceIds": [
+      "B100019.LB.105369370",
+      "B100019.LB.105369380",
+      "B100019.LB.104107188"
+    ]
+  },
+  {
+    "key": "group.fahrzeugbesitz.zulassung",
+    "parentKey": "category.fahrzeugbesitz",
+    "name": "Zulassung und Fahrzeugpapiere",
+    "description": "Erst- und Außerbetriebsetzung, Kennzeichen, Daten ändern und Zulassungsbescheinigungen.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.277413462",
+      "L100039.LB.277413493",
+      "L100039.LB.8958410",
+      "L100039.LB.8969822"
+    ]
+  },
+  {
+    "key": "group.fahrzeugbesitz.zulassung.papiere",
+    "parentKey": "group.fahrzeugbesitz.zulassung",
+    "name": "Papiere und Zulassung im Ausland",
+    "description": "Zulassungsbescheinigungen, Zulassung im EU-Ausland, Betriebserlaubnis.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.8937710",
+      "L100039.LB.8937747",
+      "B100019.LB.102837919",
+      "B100019.LB.107484602",
+      "B100019.LB.112342922"
+    ]
+  },
+  {
+    "key": "group.fahrzeugbesitz.steuer",
+    "parentKey": "category.fahrzeugbesitz",
+    "name": "Kfz-Steuer und Elektromobilität",
+    "description": "Steuer bezahlen, Ermäßigungen, Befreiung für Elektrofahrzeuge und Ladepunkte.",
+    "order": 1,
+    "serviceIds": [
+      "B100019.LB.102748133",
+      "B100019.LB.102748135",
+      "B100019.LB.593465",
+      "B100019.LB.100673440",
+      "B100019.LB.102831864"
+    ]
+  },
+  {
+    "key": "group.fahrzeugbesitz.parken",
+    "parentKey": "category.fahrzeugbesitz",
+    "name": "Parken, Plaketten und Sicherheit",
+    "description": "Bewohnerparkausweis, Umweltplakette, Ausnahmen und Kindersitz.",
+    "order": 2,
+    "serviceIds": [
+      "L100039.LB.198714245",
+      "L100039.LB.8963738",
+      "L100039.LB.8963660",
+      "L100039.LB.8962699",
+      "B100019.LB.102841969"
+    ]
+  },
+  {
+    "key": "group.fahrzeugbesitz.auskunft",
+    "parentKey": "category.fahrzeugbesitz",
+    "name": "Auskunft, Kauf und Beratung",
+    "description": "Fahrzeugregisterauskunft, Fahrzeugkauf, Verbraucherberatung und Funkstörungen.",
+    "order": 3,
+    "serviceIds": [
+      "B100019.LB.111359891",
+      "L100039.LB.8939253",
+      "B100019.LB.102837922",
+      "B100019.LB.105318912",
+      "B100019.LB.102915768"
+    ]
+  },
+  {
+    "key": "group.fahrzeugbesitz.sonstige",
+    "parentKey": "category.fahrzeugbesitz",
+    "name": "Boote und Luftfahrt",
+    "description": "Flaggenzertifikat für Sportboote und Regeln für unbemannte Luftfahrt.",
+    "order": 4,
+    "serviceIds": [
+      "B100019.LB.580781",
+      "B100019.LB.580784",
+      "L100039.LB.13680775",
+      "B100019.LB.105435529",
+      "B100019.LB.103990488"
+    ]
   }
 ]

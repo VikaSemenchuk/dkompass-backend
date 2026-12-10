@@ -394,5 +394,125 @@
     "entityType": "group",
     "name": "Програми підтримки та проєкти",
     "description": "Підтримка інтеграційних проєктів, навчань і курсів німецької."
+  },
+  {
+    "key": "group.fuehrerscheine.erwerb",
+    "entityType": "group",
+    "name": "Отримати посвідчення водія",
+    "description": "Категорія B, супроводжувана їзда, мофа та додаткові категорії."
+  },
+  {
+    "key": "group.fuehrerscheine.erwerb.zusatz",
+    "entityType": "group",
+    "name": "Інші категорії та кодові числа",
+    "description": "Категорії AM/A, L, T, причіп E та кодові числа для категорії B."
+  },
+  {
+    "key": "group.fuehrerscheine.erweiterung",
+    "entityType": "group",
+    "name": "Розширити право керування",
+    "description": "Розширення на інші категорії."
+  },
+  {
+    "key": "group.fuehrerscheine.erweiterung.klassen",
+    "entityType": "group",
+    "name": "Розширення на L, T, C і D",
+    "description": "Розширення на сільськогосподарські категорії, вантажівки та автобуси."
+  },
+  {
+    "key": "group.fuehrerscheine.verlaengerung",
+    "entityType": "group",
+    "name": "Продовжити, обміняти, замінити",
+    "description": "Продовження, обмін або заміна посвідчення водія."
+  },
+  {
+    "key": "group.fuehrerscheine.verlaengerung.befristet",
+    "entityType": "group",
+    "name": "Продовжити обмежене в часі право керування",
+    "description": "Продовження обмежених у часі прав, зокрема категорій C і D."
+  },
+  {
+    "key": "group.fuehrerscheine.ausland",
+    "entityType": "group",
+    "name": "Іноземні та особливі права керування",
+    "description": "Заміна іноземних прав, міжнародне посвідчення, службові права, перевезення пасажирів."
+  },
+  {
+    "key": "group.fuehrerscheine.register",
+    "entityType": "group",
+    "name": "Реєстр, бали та придатність",
+    "description": "Довідки з реєстру, кількість балів та курси відновлення придатності."
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige",
+    "entityType": "group",
+    "name": "Посвідчення для суден, радіозв’язку та польотів",
+    "description": "Посвідчення для катерів, радіозв’язку, дронів та машиніста."
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.boot",
+    "entityType": "group",
+    "name": "Катери та внутрішній радіозв’язок",
+    "description": "Посвідчення для катерів і УКХ-радіозв’язку."
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.src",
+    "entityType": "group",
+    "name": "Морський радіозв’язок SRC",
+    "description": "Short-Range-Certificate: заява, заміна та перевидання."
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.lrc",
+    "entityType": "group",
+    "name": "Морський радіозв’язок LRC",
+    "description": "Long-Range-Certificate: заява, заміна та перевидання."
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.flugfunk",
+    "entityType": "group",
+    "name": "Посвідчення авіаційного радіозв’язку",
+    "description": "Допуск до іспиту, визнання та дублікат."
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.drohnen",
+    "entityType": "group",
+    "name": "Дрони та локомотиви",
+    "description": "Декларації для пілотів дронів та посвідчення машиніста."
+  },
+  {
+    "key": "group.fahrzeugbesitz.zulassung",
+    "entityType": "group",
+    "name": "Реєстрація та документи на авто",
+    "description": "Реєстрація, зняття з обліку, номерні знаки, зміна даних і свідоцтва про реєстрацію."
+  },
+  {
+    "key": "group.fahrzeugbesitz.zulassung.papiere",
+    "entityType": "group",
+    "name": "Документи та реєстрація за кордоном",
+    "description": "Свідоцтва про реєстрацію, реєстрація в країнах ЄС, дозвіл на експлуатацію."
+  },
+  {
+    "key": "group.fahrzeugbesitz.steuer",
+    "entityType": "group",
+    "name": "Транспортний податок та електромобілі",
+    "description": "Сплата податку, пільги, звільнення для електромобілів і зарядні станції."
+  },
+  {
+    "key": "group.fahrzeugbesitz.parken",
+    "entityType": "group",
+    "name": "Паркування, наліпки та безпека",
+    "description": "Дозвіл на паркування для мешканців, екологічна наліпка, винятки та дитяче крісло."
+  },
+  {
+    "key": "group.fahrzeugbesitz.auskunft",
+    "entityType": "group",
+    "name": "Довідки, купівля та консультації",
+    "description": "Довідки з реєстру транспортних засобів, купівля авто, консультації споживачів і радіоперешкоди."
+  },
+  {
+    "key": "group.fahrzeugbesitz.sonstige",
+    "entityType": "group",
+    "name": "Судна та авіація",
+    "description": "Прапорне свідоцтво для катерів і правила для безпілотної авіації."
   }
 ]

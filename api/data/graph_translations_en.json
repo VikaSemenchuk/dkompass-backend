@@ -394,5 +394,125 @@
     "entityType": "group",
     "name": "Funding programmes and projects",
     "description": "Funding for integration projects, trainings and German courses."
+  },
+  {
+    "key": "group.fuehrerscheine.erwerb",
+    "entityType": "group",
+    "name": "Get a driving licence",
+    "description": "Class B, accompanied driving, moped certificate and additional classes."
+  },
+  {
+    "key": "group.fuehrerscheine.erwerb.zusatz",
+    "entityType": "group",
+    "name": "Other classes and key numbers",
+    "description": "Classes AM/A, L, T, trailer class E and key numbers for class B."
+  },
+  {
+    "key": "group.fuehrerscheine.erweiterung",
+    "entityType": "group",
+    "name": "Extend your driving licence",
+    "description": "Extension to further classes."
+  },
+  {
+    "key": "group.fuehrerscheine.erweiterung.klassen",
+    "entityType": "group",
+    "name": "Extension to L, T, C and D",
+    "description": "Extension to agricultural, lorry and bus classes."
+  },
+  {
+    "key": "group.fuehrerscheine.verlaengerung",
+    "entityType": "group",
+    "name": "Renew, exchange, replace",
+    "description": "Renewing, exchanging or replacing your driving licence."
+  },
+  {
+    "key": "group.fuehrerscheine.verlaengerung.befristet",
+    "entityType": "group",
+    "name": "Renew a time-limited licence",
+    "description": "Renewal of time-limited licences, including classes C and D."
+  },
+  {
+    "key": "group.fuehrerscheine.ausland",
+    "entityType": "group",
+    "name": "Foreign and special licences",
+    "description": "Converting foreign licences, international licence, service licence, passenger transport."
+  },
+  {
+    "key": "group.fuehrerscheine.register",
+    "entityType": "group",
+    "name": "Register, points and fitness",
+    "description": "Information from the licence register, points balance and courses to restore fitness to drive."
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige",
+    "entityType": "group",
+    "name": "Boat, radio and flight certificates",
+    "description": "Boat licence, radio certificates, drones and train driver licence."
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.boot",
+    "entityType": "group",
+    "name": "Boating and inland radio",
+    "description": "Boat licence and VHF radio certificate."
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.src",
+    "entityType": "group",
+    "name": "Maritime radio SRC",
+    "description": "Short-Range Certificate: apply, replace and convert."
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.lrc",
+    "entityType": "group",
+    "name": "Maritime radio LRC",
+    "description": "Long-Range Certificate: apply, replace and convert."
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.flugfunk",
+    "entityType": "group",
+    "name": "Aeronautical radio certificates",
+    "description": "Exam admission, recognition and duplicate."
+  },
+  {
+    "key": "group.fuehrerscheine.sonstige.drohnen",
+    "entityType": "group",
+    "name": "Drones and locomotives",
+    "description": "Declarations for remote pilots and train driver licence."
+  },
+  {
+    "key": "group.fahrzeugbesitz.zulassung",
+    "entityType": "group",
+    "name": "Registration and vehicle papers",
+    "description": "Registration, deregistration, plates, data changes and registration certificates."
+  },
+  {
+    "key": "group.fahrzeugbesitz.zulassung.papiere",
+    "entityType": "group",
+    "name": "Papers and registration abroad",
+    "description": "Registration certificates, registration in other EU countries, operating permit."
+  },
+  {
+    "key": "group.fahrzeugbesitz.steuer",
+    "entityType": "group",
+    "name": "Vehicle tax and electric cars",
+    "description": "Paying tax, reductions, exemption for electric vehicles and charging points."
+  },
+  {
+    "key": "group.fahrzeugbesitz.parken",
+    "entityType": "group",
+    "name": "Parking, stickers and safety",
+    "description": "Resident parking permit, environmental sticker, exceptions and child seat."
+  },
+  {
+    "key": "group.fahrzeugbesitz.auskunft",
+    "entityType": "group",
+    "name": "Information, buying and advice",
+    "description": "Vehicle register information, buying vehicles, consumer advice and radio interference."
+  },
+  {
+    "key": "group.fahrzeugbesitz.sonstige",
+    "entityType": "group",
+    "name": "Boats and aviation",
+    "description": "Flag certificate for sport boats and rules for unmanned aviation."
   }
 ]
