@@ -3,6 +3,7 @@ import bcrypt from "bcryptjs";
 
 import type {
   CredentialType,
+  DeleteAccountType,
   ForgotPasswordType,
   ResetPasswordType,
   VerifyEmailType,
@@ -216,4 +217,55 @@ export const resetPassword: RequestHandler<unknown, {}, ResetPasswordType> = asy
   await PasswordReset.deleteMany({ userId: user._id });
 
   res.json({ message: "Password changed. Please log in." });
+};
+
+// Finds the logged-in user and checks the password.
+// 403 (not 401), so the frontend can tell "wrong password" from "session expired".
+async function requireCorrectPassword(userId: string | undefined, password: string) {
+  if (!userId) {
+    throw new AuthError(401, "Authentication required.");
+  }
+
+  const user = await User.findById(userId);
+  if (!user) {
+    throw new AuthError(401, "Not logged in.");
+  }
+
+  if (!(await bcrypt.compare(password, user.passwordHash))) {
+    throw new AuthError(403, "Wrong password.");
+  }
+
+  return user;
+}
+
+// ---------verifyPassword---------
+// Used before an account deletion: the frontend deletes the data in the api
+// service first, so the password must be checked before anything is deleted.
+
+export const verifyPassword: RequestHandler<unknown, {}, DeleteAccountType> = async (
+  req,
+  res,
+) => {
+  await requireCorrectPassword(req.user?.id, req.body.password);
+  res.status(204).end();
+};
+
+// ---------deleteAccount---------
+// Deletes the account of the logged-in user. The password is asked again, so a
+// forgotten open session cannot be used to delete the account.
+// The data in the api service is deleted by the frontend before this call.
+
+export const deleteAccount: RequestHandler<unknown, {}, DeleteAccountType> = async (
+  req,
+  res,
+) => {
+  const user = await requireCorrectPassword(req.user?.id, req.body.password);
+
+  await RefreshToken.deleteMany({ userId: user._id });
+  await PasswordReset.deleteMany({ userId: user._id });
+  await EmailVerification.deleteMany({ email: user.email });
+  await User.deleteOne({ _id: user._id });
+
+  clearRefreshCookie(res);
+  res.status(204).end();
 };
