@@ -3,7 +3,7 @@ import type { RequestHandler } from "express";
 import { AuthError } from "#errors";
 import { accessClaimsSchema } from "#schemas";
 
-export const requireAccessToken: RequestHandler = (req, res, next) => {
+export const requireAccessToken: RequestHandler = (req, _res, next) => {
   const token = req.get("Authorization")?.match(/^Bearer +(\S+)$/i)?.[1];
 
   if (!token) {
@@ -30,8 +30,5 @@ export const requireAccessToken: RequestHandler = (req, res, next) => {
   }
 
   req.user = { id: claims.data.sub, role: claims.data.role };
-  next();
-
-  res.locals.userId = payload.sub;
   next();
 };

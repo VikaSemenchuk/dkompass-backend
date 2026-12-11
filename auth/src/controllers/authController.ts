@@ -1,8 +1,13 @@
 import type { RequestHandler } from "express";
 import bcrypt from "bcryptjs";
 
-import type { CredentialType, VerifyEmailType } from "#schemas";
-import { EmailVerification, RefreshToken, User } from "#models";
+import type {
+  CredentialType,
+  ForgotPasswordType,
+  ResetPasswordType,
+  VerifyEmailType,
+} from "#schemas";
+import { EmailVerification, PasswordReset, RefreshToken, User } from "#models";
 import { AuthError, HttpError } from "#errors";
 import {
   REFRESH_COOKIE_NAME,
@@ -11,12 +16,18 @@ import {
   hashToken,
   issueRefreshToken,
   sendAccountExistsEmail,
+  sendPasswordResetEmail,
   sendVerificationEmail,
 } from "#auth";
 
 const REGISTER_RESPONSE = {
   message:
     "We have sent an email to this address. Please check your inbox (and spam folder). If you already have an account, please log in.",
+};
+
+const FORGOT_PASSWORD_RESPONSE = {
+  message:
+    "If an account exists for this address, we have sent an email with a link to reset the password.",
 };
 
 // -------verifyEmail-------
@@ -34,13 +45,10 @@ export const verifyEmail: RequestHandler<unknown, {}, VerifyEmailType> = async (
     throw new HttpError(400, "The link is invalid or has expired.");
   }
 
-  // Records from the old flow have no email or password; an account for
-  // this address may also have appeared in the meantime.
   if (!record.email || !record.passwordHash || (await User.exists({ email: record.email }))) {
     throw new HttpError(400, "The link is invalid or has expired.");
   }
 
-  // The account is created only now, after the owner opened the link.
   const user = await User.create({
     email: record.email,
     passwordHash: record.passwordHash,
@@ -67,8 +75,6 @@ export const register: RequestHandler<unknown, {}, CredentialType> = async (
     return;
   }
 
-  // An unverified account can only come from the old registration flow.
-  // It cannot log in, so it is safe to remove it.
   if (existing) await User.deleteOne({ _id: existing._id });
 
   const passwordHash = await bcrypt.hash(password, 12);
@@ -153,4 +159,61 @@ export const me: RequestHandler = async (req, res) => {
   }
 
   res.json({ id: user._id.toHexString(), email: user.email, role: user.role });
+};
+
+// ---------forgotPassword---------
+
+export const forgotPassword: RequestHandler<unknown, {}, ForgotPasswordType> = async (
+  req,
+  res,
+) => {
+  const user = await User.findOne({ email: req.body.email });
+
+  if (user?.emailVerified) {
+    await sendPasswordResetEmail(user);
+  }
+
+  res.status(200).json(FORGOT_PASSWORD_RESPONSE);
+};
+
+// ---------requestPasswordReset---------
+
+export const requestPasswordReset: RequestHandler = async (req, res) => {
+  if (!req.user) {
+    throw new AuthError(401, "Authentication required.");
+  }
+
+  const user = await User.findById(req.user.id);
+  if (!user) {
+    throw new AuthError(401, "Not logged in.");
+  }
+
+  await sendPasswordResetEmail(user);
+  res.status(200).json(FORGOT_PASSWORD_RESPONSE);
+};
+
+// ---------resetPassword---------
+
+export const resetPassword: RequestHandler<unknown, {}, ResetPasswordType> = async (
+  req,
+  res,
+) => {
+  
+  const record = await PasswordReset.findOneAndDelete({
+    tokenHash: hashToken(req.body.token),
+    expiresAt: { $gt: new Date() },
+  });
+
+  const user = record ? await User.findById(record.userId) : null;
+  if (!user) {
+    throw new HttpError(400, "The link is invalid or has expired.");
+  }
+
+  user.passwordHash = await bcrypt.hash(req.body.password, 12);
+  await user.save();
+
+  await RefreshToken.deleteMany({ userId: user._id });
+  await PasswordReset.deleteMany({ userId: user._id });
+
+  res.json({ message: "Password changed. Please log in." });
 };
