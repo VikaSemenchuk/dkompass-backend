@@ -24,7 +24,12 @@ export const resetPasswordSchema = z.object({
   password: passwordField,
 });
 
+export const deleteAccountSchema = z.object({
+  password: z.string("Password is required").min(1, "Password is required").max(72, "Invalid password"),
+});
+
 export type CredentialType = z.infer<typeof credentialSchema>
 export type VerifyEmailType = z.infer<typeof verifyEmailSchema>;
 export type ForgotPasswordType = z.infer<typeof forgotPasswordSchema>;
 export type ResetPasswordType = z.infer<typeof resetPasswordSchema>;
+export type DeleteAccountType = z.infer<typeof deleteAccountSchema>;

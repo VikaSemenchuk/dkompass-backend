@@ -1,7 +1,12 @@
 import express from "express";
 import cors from "cors";
 import { connectToDB } from "./db.ts";
-import { catalogRoutes, profileRoutes, progressRoutes } from "#routes";
+import {
+  accountRoutes,
+  catalogRoutes,
+  profileRoutes,
+  progressRoutes,
+} from "#routes";
 
 const app = express();
 
@@ -23,6 +28,7 @@ app.use(express.json());
 app.use("/api", catalogRoutes);
 app.use("/api/progress", progressRoutes);
 app.use("/api/profile", profileRoutes);
+app.use("/api/account", accountRoutes);
 
 await connectToDB();
 
