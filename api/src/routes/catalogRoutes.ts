@@ -140,7 +140,11 @@ catalogRoutes.get("/graph", async (req, res) => {
       ? {
           ...s,
           name: t.name,
-          teaser: t.teaser?.trim() ? t.teaser : s.teaser,
+          // No translated teaser: build one from the translated description,
+          // and only then fall back to the German text.
+          teaser: t.teaser?.trim()
+            ? t.teaser
+            : buildTeaserFallback(t.description) || s.teaser,
         }
       : s;
   });
