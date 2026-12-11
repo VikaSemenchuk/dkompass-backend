@@ -34,15 +34,18 @@ export const verifyEmail: RequestHandler<unknown, {}, VerifyEmailType> = async (
     throw new HttpError(400, "The link is invalid or has expired.");
   }
 
-  const user = await User.findByIdAndUpdate(
-    record.userId,
-    { emailVerified: true },
-    { returnDocument: "after" },
-  );
-
-  if (!user) {
+  // Records from the old flow have no email or password; an account for
+  // this address may also have appeared in the meantime.
+  if (!record.email || !record.passwordHash || (await User.exists({ email: record.email }))) {
     throw new HttpError(400, "The link is invalid or has expired.");
   }
+
+  // The account is created only now, after the owner opened the link.
+  const user = await User.create({
+    email: record.email,
+    passwordHash: record.passwordHash,
+    emailVerified: true,
+  });
 
   const { accessToken } = await createToken(user);
   await issueRefreshToken(res, user._id);
@@ -64,11 +67,12 @@ export const register: RequestHandler<unknown, {}, CredentialType> = async (
     return;
   }
 
-  const user = existing ?? new User({ email });
-  user.passwordHash = await bcrypt.hash(password, 12);
-  await user.save();
+  // An unverified account can only come from the old registration flow.
+  // It cannot log in, so it is safe to remove it.
+  if (existing) await User.deleteOne({ _id: existing._id });
 
-  await sendVerificationEmail(user);
+  const passwordHash = await bcrypt.hash(password, 12);
+  await sendVerificationEmail(email, passwordHash);
   res.status(200).json(REGISTER_RESPONSE);
 };
 
