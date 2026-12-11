@@ -832,5 +832,59 @@
     "entityType": "group",
     "name": "Psychotherapy and health professional card",
     "description": "Professional licence for psychotherapists and the electronic health professional card."
+  },
+  {
+    "key": "group.wohngeld.antrag",
+    "entityType": "group",
+    "name": "Apply for and change housing benefit",
+    "description": "First application, continuation, increase and reporting changes."
+  },
+  {
+    "key": "group.wohngeld.wohnraum",
+    "entityType": "group",
+    "name": "Housing and homelessness",
+    "description": "Eligibility certificate for subsidised housing, help with homelessness and housing support."
+  },
+  {
+    "key": "group.weiterbildung.europa-foerderung.foerdermittel.bmz",
+    "entityType": "group",
+    "name": "BMZ funding for training and further education",
+    "description": "Apply for, change, request and account for funding in the programme for vocational training and further education."
+  },
+  {
+    "key": "group.weiterbildung.europa-foerderung.foerdermittel.weitere",
+    "entityType": "group",
+    "name": "Energy efficiency and other support",
+    "description": "Energy experts in the federal programme for agriculture and horticulture, and support for soldiers serving a fixed term."
+  },
+  {
+    "key": "group.eheschliessung.heirat.anmelden",
+    "entityType": "group",
+    "name": "Giving notice of marriage and certificates",
+    "description": "Give notice of marriage and request marriage and civil partnership certificates."
+  },
+  {
+    "key": "group.eheschliessung.heirat.nachweise",
+    "entityType": "group",
+    "name": "Capacity to marry and marriages abroad",
+    "description": "Certificates of legal capacity to marry, recording marriages concluded abroad and recognition of marriages."
+  },
+  {
+    "key": "group.kinderbetreuung.hilfen-beratung",
+    "entityType": "group",
+    "name": "Support, advice and protection",
+    "description": "Child and youth welfare, educational support, and advice, protection and youth services."
+  },
+  {
+    "key": "group.fuehrerscheine.aendern",
+    "entityType": "group",
+    "name": "Extend and renew your licence",
+    "description": "Extend licence classes and renew, exchange or replace a driving licence."
+  },
+  {
+    "key": "group.fuehrerscheine.ausland-register",
+    "entityType": "group",
+    "name": "Foreign licences, register and fitness",
+    "description": "Foreign and special driving permits, the driving-licence register, points and fitness to drive."
   }
 ]

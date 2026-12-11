@@ -63,10 +63,10 @@
   },
   {
     "key": "group.kinderbetreuung.hilfen",
-    "parentKey": "category.kinderbetreuung",
+    "parentKey": "group.kinderbetreuung.hilfen-beratung",
     "name": "Hilfen für Familien und Jugendhilfe",
     "description": "Hilfen zur Erziehung, Frühe Hilfen und Unterstützung für junge Volljährige und unbegleitete minderjährige Flüchtlinge.",
-    "order": 1,
+    "order": 0,
     "serviceIds": [
       "L100039.LB.206342580",
       "L100039.LB.231403502",
@@ -124,10 +124,10 @@
   },
   {
     "key": "group.kinderbetreuung.bildung",
-    "parentKey": "category.kinderbetreuung",
+    "parentKey": "group.kinderbetreuung.schule",
     "name": "Weiterführende Schule und Abschlüsse",
     "description": "Beratung zur weiterführenden Schule, Abendgymnasium, Berufliches Gymnasium, Schulfremdenprüfung und Abschlüsse.",
-    "order": 3,
+    "order": 2,
     "serviceIds": [
       "L100039.LB.8970220",
       "L100039.LB.232126212",
@@ -149,10 +149,10 @@
   },
   {
     "key": "group.kinderbetreuung.beratung",
-    "parentKey": "category.kinderbetreuung",
+    "parentKey": "group.kinderbetreuung.hilfen-beratung",
     "name": "Beratung, Schutz und Jugendangebote",
     "description": "Schulpsychologische Beratung, Schutz von Kindern und Jugendlichen, Jugendarbeit und Ferienangebote.",
-    "order": 4,
+    "order": 1,
     "serviceIds": [
       "L100039.LB.8965560",
       "L100039.LB.8970011",
@@ -167,7 +167,7 @@
     "parentKey": "category.kinderbetreuung",
     "name": "Weitere Leistungen",
     "description": "Elternzeit, Haushaltshilfe, Gleichbehandlungsstelle für EU-Arbeitnehmer und Forschungsvorhaben an Schulen.",
-    "order": 5,
+    "order": 3,
     "serviceIds": [
       "L100039.LB.203250725",
       "B100019.LB.644070",
@@ -181,15 +181,7 @@
     "name": "Heirat und Nachweise",
     "description": "Heirat anmelden, Ehefähigkeitszeugnis, Urkunden und Anerkennung von Ehen.",
     "order": 0,
-    "serviceIds": [
-      "L100039.LB.8967221",
-      "L100039.LB.8968001",
-      "L100039.LB.233018658",
-      "L100039.LB.8967201",
-      "L100039.LB.8967364",
-      "L100039.LB.13690136",
-      "B100019.LB.102837942"
-    ]
+    "serviceIds": []
   },
   {
     "key": "group.eheschliessung.namen",
@@ -547,10 +539,10 @@
   },
   {
     "key": "group.fuehrerscheine.erweiterung",
-    "parentKey": "category.fuehrerscheine",
+    "parentKey": "group.fuehrerscheine.aendern",
     "name": "Fahrerlaubnis erweitern",
     "description": "Erweiterung um weitere Klassen.",
-    "order": 1,
+    "order": 0,
     "serviceIds": [
       "L100039.LB.206579263",
       "L100039.LB.266511814",
@@ -572,10 +564,10 @@
   },
   {
     "key": "group.fuehrerscheine.verlaengerung",
-    "parentKey": "category.fuehrerscheine",
+    "parentKey": "group.fuehrerscheine.aendern",
     "name": "Verlängern, umtauschen, ersetzen",
     "description": "Führerschein verlängern, umtauschen oder bei Verlust ersetzen.",
-    "order": 2,
+    "order": 1,
     "serviceIds": [
       "L100039.LB.206579297",
       "L100039.LB.8938850",
@@ -597,10 +589,10 @@
   },
   {
     "key": "group.fuehrerscheine.ausland",
-    "parentKey": "category.fuehrerscheine",
+    "parentKey": "group.fuehrerscheine.ausland-register",
     "name": "Ausländische und besondere Fahrerlaubnisse",
     "description": "Umschreibung aus dem Ausland, internationaler Führerschein, Dienstfahrerlaubnis, Fahrgastbeförderung.",
-    "order": 3,
+    "order": 0,
     "serviceIds": [
       "L100039.LB.233209526",
       "L100039.LB.8939276",
@@ -611,10 +603,10 @@
   },
   {
     "key": "group.fuehrerscheine.register",
-    "parentKey": "category.fuehrerscheine",
+    "parentKey": "group.fuehrerscheine.ausland-register",
     "name": "Register, Punkte und Eignung",
     "description": "Auskunft aus dem Fahrerlaubnisregister, Punktestand und Kurse zur Wiederherstellung der Eignung.",
-    "order": 4,
+    "order": 1,
     "serviceIds": [
       "B100019.LB.102351316",
       "B100019.LB.102351318",
@@ -626,7 +618,7 @@
     "parentKey": "category.fuehrerscheine",
     "name": "Boots-, Funk- und Flugscheine",
     "description": "Sportbootführerschein, Funkzeugnisse, Drohnen und Triebfahrzeugführerschein.",
-    "order": 5,
+    "order": 3,
     "serviceIds": []
   },
   {
@@ -1394,17 +1386,7 @@
     "parentKey": "group.weiterbildung.europa-foerderung",
     "name": "Fördermittel und Programme",
     "order": 1,
-    "serviceIds": [
-      "B100019.LB.104030861",
-      "B100019.LB.104030864",
-      "B100019.LB.104040915",
-      "B100019.LB.104030862",
-      "B100019.LB.104030863",
-      "B100019.LB.105435504",
-      "B100019.LB.105435505",
-      "B100019.LB.105435506",
-      "B100019.LB.582986"
-    ],
+    "serviceIds": [],
     "description": "Fördermittel und Programme für berufliche Aus- und Weiterbildung."
   },
   {
@@ -1434,5 +1416,107 @@
       "L100039.LB.250050885"
     ],
     "description": "Approbation für Psychotherapeuten und elektronischer Heilberufsausweis."
+  },
+  {
+    "key": "group.wohngeld.antrag",
+    "parentKey": "category.wohngeld",
+    "name": "Wohngeld beantragen und ändern",
+    "description": "Erstantrag, Weiterleistung, Erhöhung und Änderungen mitteilen.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.230369127",
+      "L100039.LB.230369125",
+      "L100039.LB.230369105",
+      "L100039.LB.206308595"
+    ]
+  },
+  {
+    "key": "group.wohngeld.wohnraum",
+    "parentKey": "category.wohngeld",
+    "name": "Wohnraum und Wohnungsnot",
+    "description": "Wohnberechtigungsschein, Hilfe bei Obdachlosigkeit und Wohnraumförderung.",
+    "order": 1,
+    "serviceIds": [
+      "L100039.LB.13624734",
+      "L100039.LB.13624872",
+      "L100039.LB.200042140",
+      "L100039.LB.9042646"
+    ]
+  },
+  {
+    "key": "group.weiterbildung.europa-foerderung.foerdermittel.bmz",
+    "parentKey": "group.weiterbildung.europa-foerderung.foerdermittel",
+    "name": "BMZ-Förderung Aus- und Fortbildung",
+    "description": "Fördermittel beantragen, ändern, anfordern und abrechnen im Programm Berufliche Aus- und Fortbildung.",
+    "order": 0,
+    "serviceIds": [
+      "B100019.LB.104030861",
+      "B100019.LB.104030862",
+      "B100019.LB.104040915",
+      "B100019.LB.104030863",
+      "B100019.LB.104030864"
+    ]
+  },
+  {
+    "key": "group.weiterbildung.europa-foerderung.foerdermittel.weitere",
+    "parentKey": "group.weiterbildung.europa-foerderung.foerdermittel",
+    "name": "Energieeffizienz und weitere Hilfen",
+    "description": "Energiesachverständige im Bundesprogramm für Landwirtschaft und Gartenbau sowie Unterstützung für Soldatinnen und Soldaten auf Zeit.",
+    "order": 1,
+    "serviceIds": [
+      "B100019.LB.105435504",
+      "B100019.LB.105435505",
+      "B100019.LB.105435506",
+      "B100019.LB.582986"
+    ]
+  },
+  {
+    "key": "group.eheschliessung.heirat.anmelden",
+    "parentKey": "group.eheschliessung.heirat",
+    "name": "Heirat anmelden und Urkunden",
+    "description": "Heirat anmelden sowie Ehe- und Lebenspartnerschaftsurkunden beantragen.",
+    "order": 0,
+    "serviceIds": [
+      "L100039.LB.8967221",
+      "L100039.LB.8968001",
+      "L100039.LB.8967364"
+    ]
+  },
+  {
+    "key": "group.eheschliessung.heirat.nachweise",
+    "parentKey": "group.eheschliessung.heirat",
+    "name": "Ehefähigkeit und Auslandsehe",
+    "description": "Ehefähigkeitszeugnisse, Nachbeurkundung von Auslandsehen und Anerkennung von Ehen.",
+    "order": 1,
+    "serviceIds": [
+      "L100039.LB.8967201",
+      "L100039.LB.233018658",
+      "L100039.LB.13690136",
+      "B100019.LB.102837942"
+    ]
+  },
+  {
+    "key": "group.kinderbetreuung.hilfen-beratung",
+    "parentKey": "category.kinderbetreuung",
+    "name": "Hilfen, Beratung und Schutz",
+    "description": "Jugendhilfe und Hilfen zur Erziehung sowie Beratung, Schutz und Jugendangebote.",
+    "order": 1,
+    "serviceIds": []
+  },
+  {
+    "key": "group.fuehrerscheine.aendern",
+    "parentKey": "category.fuehrerscheine",
+    "name": "Fahrerlaubnis erweitern und erneuern",
+    "description": "Klassen erweitern sowie Führerschein verlängern, umtauschen oder ersetzen.",
+    "order": 1,
+    "serviceIds": []
+  },
+  {
+    "key": "group.fuehrerscheine.ausland-register",
+    "parentKey": "category.fuehrerscheine",
+    "name": "Ausland, Register und Eignung",
+    "description": "Ausländische und besondere Fahrerlaubnisse sowie Register, Punkte und Eignung.",
+    "order": 2,
+    "serviceIds": []
   }
 ]
