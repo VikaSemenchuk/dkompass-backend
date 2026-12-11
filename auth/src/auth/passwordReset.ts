@@ -1,7 +1,7 @@
 import type { Types } from "mongoose";
 import { randomBytes } from "node:crypto";
 import { PasswordReset } from "#models";
-import { renderEmail, sendEmail } from "#utils";
+import { getClientUrl, renderEmail, sendEmail } from "#utils";
 import { hashToken } from "./tokens.ts";
 
 const RESET_HOURS = 1;
@@ -20,7 +20,7 @@ export async function sendPasswordResetEmail(user: {
     expiresAt: new Date(Date.now() + RESET_TTL_MS),
   });
 
-  const link = `${process.env.CLIENT_URL}/reset-password?token=${token}`;
+  const link = `${getClientUrl()}/reset-password?token=${token}`;
   await sendEmail(
     user.email,
     "Passwort zurücksetzen – DKompass",
