@@ -6,6 +6,7 @@ import {
   catalogRoutes,
   profileRoutes,
   progressRoutes,
+  searchRoutes,
 } from "#routes";
 
 const app = express();
@@ -26,6 +27,7 @@ app.use(
 app.use(express.json());
 
 app.use("/api", catalogRoutes);
+app.use("/api", searchRoutes);
 app.use("/api/progress", progressRoutes);
 app.use("/api/profile", profileRoutes);
 app.use("/api/account", accountRoutes);
