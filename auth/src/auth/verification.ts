@@ -1,7 +1,7 @@
 import { EmailVerification } from "#models";
 import { randomBytes } from "node:crypto";
 import { hashToken } from "./tokens.ts";
-import { renderEmail, sendEmail } from "#utils";
+import { getClientUrl, renderEmail, sendEmail } from "#utils";
 
 const VERIFICATION_HOURS = 2;
 const VERIFICATION_TTL_MS = VERIFICATION_HOURS * 60 * 60 * 1000;
@@ -20,7 +20,7 @@ export async function sendVerificationEmail(email: string, passwordHash: string)
     expiresAt: new Date(Date.now() + VERIFICATION_TTL_MS),
   });
 
-  const link = `${process.env.CLIENT_URL}/verify-email?token=${token}`;
+  const link = `${getClientUrl()}/verify-email?token=${token}`;
   await sendEmail(
     email,
     "Bestätigen Sie Ihre E-Mail-Adresse – DKompass",
@@ -44,7 +44,7 @@ export async function sendAccountExistsEmail(email: string) {
       paragraphs: [
         "Jemand (möglicherweise Sie) hat versucht, sich mit dieser E-Mail-Adresse bei DKompass zu registrieren. Für diese Adresse existiert bereits ein Konto.",
       ],
-      button: { label: "Jetzt anmelden", url: `${process.env.CLIENT_URL}/login` },
+      button: { label: "Jetzt anmelden", url: `${getClientUrl()}/login` },
       footer: "Wenn Sie das nicht waren, können Sie diese E-Mail ignorieren.",
     }),
   );
