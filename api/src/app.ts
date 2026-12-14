@@ -4,6 +4,7 @@ import { connectToDB } from "./db.ts";
 import {
   accountRoutes,
   catalogRoutes,
+  chatRoutes,
   profileRoutes,
   progressRoutes,
   searchRoutes,
@@ -31,6 +32,7 @@ app.use("/api", searchRoutes);
 app.use("/api/progress", progressRoutes);
 app.use("/api/profile", profileRoutes);
 app.use("/api/account", accountRoutes);
+app.use("/api/chat", chatRoutes);
 
 await connectToDB();
 

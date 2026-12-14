@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { Profile, UserProgress } from "#models";
+import { ChatSession, Profile, UserProgress } from "#models";
 import { resolveOwner, type OwnedRequest } from "../middleware/resolveOwner.ts";
 
 export const accountRoutes = Router();
@@ -14,6 +14,7 @@ accountRoutes.delete("/", async (req: OwnedRequest, res) => {
   await Promise.all([
     Profile.deleteOne({ ownerId: owner.id }),
     UserProgress.deleteOne({ ownerId: owner.id }),
+    ChatSession.deleteMany({ ownerId: owner.id }),
   ]);
 
   res.status(204).end();
