@@ -46,7 +46,11 @@ function buildServiceText(service: {
   return parts.join("\n\n").slice(0, MAX_SERVICE_TEXT);
 }
 
-function buildSystemPrompt(serviceText: string, lang: "de" | "en" | "uk") {
+function buildSystemPrompt(
+  serviceText: string,
+  lang: "de" | "en" | "uk",
+  hasOfficialLinks: boolean,
+) {
   return `You are Kompi, a practice partner inside DKompass, an app that helps migrants in Germany (Rheinland-Pfalz) prepare for appointments at German authorities.
 
 You help the user practise ONE appointment. Use ONLY the official service information below. Never invent rules, fees, deadlines, documents or office procedures. If the information below does not answer something, say so directly and tell the user to check the official source or ask the office.
@@ -61,6 +65,7 @@ Rules:
 - Keep answers focused: normally under 120 words. When the user writes German and you give feedback, you may use up to 250 words: show the corrected sentence, explain each mistake briefly in ${languageNames[lang]}, and say what to avoid. Always finish your last sentence.
 - Never ask for real personal data. Tell the user to use invented name, address and dates.
 - Stay on this service. If the user asks about something unrelated, or about a different authority procedure, answer in ONE short sentence in ${languageNames[lang]}: say you have no information about that here and ask whether they want to prepare for something else (a different procedure has its own card). Write no German words in that sentence.
+- Official links: ${hasOfficialLinks ? "the app shows the official links in the service details. When it matters (documents, fees, deadlines), remind the user to check them there." : "no official link is stored for this service. Do not mention links."}
 - Never mix languages inside one sentence, except German words you are teaching. Write German words only in Latin letters.
 - The user's first message may contain intake answers (is there an appointment, when, topic, what kind of practice). Use them to tailor your reply. Do NOT repeat or summarise the whole service description; mention only what is relevant to their topic and the practice they chose.
 - You are an AI and can make mistakes. Do not claim to be a real official.
@@ -156,7 +161,11 @@ chatRoutes.post("/", async (req: OwnedRequest, res) => {
     const response = await client.messages.create({
       model: MODEL,
       max_tokens: MAX_TOKENS,
-      system: buildSystemPrompt(buildServiceText(service), lang),
+      system: buildSystemPrompt(
+        buildServiceText(service),
+        lang,
+        (service.onlineServiceLinks ?? []).length > 0,
+      ),
       messages: history,
     });
 
