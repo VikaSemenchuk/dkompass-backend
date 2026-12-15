@@ -5,6 +5,7 @@ import {
   accountRoutes,
   catalogRoutes,
   chatRoutes,
+  flowRoutes,
   profileRoutes,
   progressRoutes,
   searchRoutes,
@@ -33,6 +34,7 @@ app.use("/api/progress", progressRoutes);
 app.use("/api/profile", profileRoutes);
 app.use("/api/account", accountRoutes);
 app.use("/api/chat", chatRoutes);
+app.use("/api/flows", flowRoutes);
 
 await connectToDB();
 

@@ -1,0 +1,200 @@
+[
+  {
+    "key": "anmeldung-nach-einzug",
+    "categoryKey": "category.meldung-wohnsitz",
+    "title": {
+      "de": "Anmeldung nach dem Einzug",
+      "en": "Registering after you move in",
+      "uk": "Реєстрація після заселення"
+    },
+    "description": {
+      "de": "Erste Schritte nach dem Einzug in eine Wohnung: Meldebehörde, Rundfunkbeitrag, Abmeldung.",
+      "en": "First steps after moving into a home: registration office, broadcasting contribution, deregistration.",
+      "uk": "Перші кроки після заселення: орган реєстрації, внесок за радіо- й телемовлення, зняття з реєстрації."
+    },
+    "startStepId": "start",
+    "steps": [
+      {
+        "id": "start",
+        "kind": "question",
+        "title": {
+          "de": "Was trifft auf Sie zu?",
+          "en": "Which applies to you?",
+          "uk": "Що вам підходить?"
+        },
+        "text": {
+          "de": "Dieser Ablauf führt Sie durch die ersten Schritte nach einem Wohnungswechsel: Anmeldung bei der Meldebehörde und Rundfunkbeitrag.",
+          "en": "This guide takes you through the first steps after changing your home: registering at the registration office (Meldebehörde) and the broadcasting contribution (Rundfunkbeitrag).",
+          "uk": "Ця схема веде вас через перші кроки після зміни житла: реєстрація в органі реєстрації (Meldebehörde) і внесок за радіо- й телемовлення (Rundfunkbeitrag)."
+        },
+        "next": [
+          {
+            "to": "unterlagen",
+            "condition": {
+              "de": "Ich bin in eine neue Wohnung in Deutschland eingezogen",
+              "en": "I have moved into a new home in Germany",
+              "uk": "Я заселився або заселилась у нове житло в Німеччині"
+            }
+          },
+          {
+            "to": "abmeldung",
+            "condition": {
+              "de": "Ich ziehe ins Ausland oder gebe eine Nebenwohnung auf",
+              "en": "I am moving abroad or giving up a secondary residence (Nebenwohnung)",
+              "uk": "Я виїжджаю за кордон або залишаю додаткове житло (Nebenwohnung)"
+            }
+          }
+        ]
+      },
+      {
+        "id": "unterlagen",
+        "kind": "action",
+        "serviceId": "L100039.LB.8967090",
+        "sourceUrls": [
+          "https://bus.rlp.de/portaldeeplink?tsa_leistung_id=8967090&tsa_gebiet_id=8955645&tsa_sprache=de_DE"
+        ],
+        "verifiedAt": "2026-12-15",
+        "title": {
+          "de": "Unterlagen bereitlegen",
+          "en": "Prepare your documents",
+          "uk": "Підготуйте документи"
+        },
+        "text": {
+          "de": "Sie brauchen mindestens einen Identitätsnachweis, zum Beispiel einen gültigen Pass oder Personalausweis. Bei einer Mietwohnung brauchen Sie die Wohnungsgeberbestätigung. Bei Zuzug aus dem Ausland brauchen Sie die letzte Wohnanschrift in Deutschland (Anmeldebestätigung, Tag des Ein- und Auszugs). Außer bei automatisiertem Melderegister füllen Sie den Meldeschein aus. Die Meldebehörde kann weitere Unterlagen verlangen.",
+          "en": "You need at least one proof of identity, for example a valid passport or identity card. For a rented home you need the confirmation from the person providing the housing (Wohnungsgeberbestätigung). If you are moving from abroad, you need your last address in Germany (registration confirmation, dates of moving in and out). Unless the register is automated, you fill in the registration form (Meldeschein). The registration office (Meldebehörde) may ask for further documents.",
+          "uk": "Потрібен щонайменше один документ, що посвідчує особу, наприклад чинний паспорт або Personalausweis. Для орендованого житла потрібне підтвердження від особи, що надає житло (Wohnungsgeberbestätigung). Якщо ви приїжджаєте з-за кордону, потрібна остання адреса в Німеччині (Anmeldebestätigung, дати в'їзду й виїзду). Крім випадків автоматизованого реєстру, ви заповнюєте анкету реєстрації (Meldeschein). Орган реєстрації (Meldebehörde) може вимагати й інші документи."
+        },
+        "next": [
+          {
+            "to": "anmelden"
+          }
+        ]
+      },
+      {
+        "id": "anmelden",
+        "kind": "action",
+        "serviceId": "L100039.LB.8967090",
+        "sourceUrls": [
+          "https://bus.rlp.de/portaldeeplink?tsa_leistung_id=8967090&tsa_gebiet_id=8955645&tsa_sprache=de_DE",
+          "https://bus.rlp.de/portaldeeplink?tsa_leistung_id=229972490&tsa_gebiet_id=8955645&tsa_sprache=de_DE"
+        ],
+        "verifiedAt": "2026-12-15",
+        "title": {
+          "de": "Bei der Meldebehörde anmelden",
+          "en": "Register at the registration office",
+          "uk": "Зареєструйтеся в органі реєстрації"
+        },
+        "text": {
+          "de": "Melden Sie sich innerhalb von zwei Wochen nach dem Einzug persönlich bei der zuständigen Meldebehörde am neuen Wohnort an. Eine Vertretung mit Vollmacht ist möglich, aber nicht der Regelfall. Es fallen keine Gebühren an. Zum Schluss erhalten Sie eine amtliche Meldebestätigung. Ein Abmelden bei der Meldebehörde der bisherigen Wohnung ist nicht nötig.",
+          "en": "Register in person at the responsible registration office (Meldebehörde) in your new place within two weeks after moving in. You can be represented by someone with a power of attorney, but this is not the usual case. There are no fees. At the end you receive an official registration confirmation (Meldebestätigung). You do not need to deregister at the registration office of your previous home.",
+          "uk": "Протягом двох тижнів після заселення особисто зареєструйтеся в компетентному органі реєстрації (Meldebehörde) за новим місцем проживання. Можна доручити це іншій особі за довіреністю, але це не типовий випадок. Збори не стягуються. Наприкінці ви отримуєте офіційне підтвердження реєстрації (Meldebestätigung). Знімати з реєстрації в органі за попередньою адресою не потрібно."
+        },
+        "next": [
+          {
+            "to": "rundfunk_frage"
+          }
+        ]
+      },
+      {
+        "id": "rundfunk_frage",
+        "kind": "question",
+        "serviceId": "L100039.LB.195899742",
+        "sourceUrls": [
+          "https://bus.rlp.de/portaldeeplink?tsa_leistung_id=195899742&tsa_sprache=de_DE"
+        ],
+        "verifiedAt": "2026-12-15",
+        "title": {
+          "de": "Wird für Ihre Wohnung schon Rundfunkbeitrag gezahlt?",
+          "en": "Is the broadcasting contribution already being paid for your home?",
+          "uk": "Чи вже сплачують внесок за радіо- й телемовлення за вашу квартиру?"
+        },
+        "text": {
+          "de": "Sie müssen die Wohnung nur beim Rundfunkbeitrag anmelden, wenn für sie noch kein Rundfunkbeitrag gezahlt wird.",
+          "en": "You only need to register the home for the broadcasting contribution (Rundfunkbeitrag) if no contribution is being paid for it yet.",
+          "uk": "Реєструвати квартиру для сплати внеску (Rundfunkbeitrag) потрібно лише тоді, якщо за неї ще ніхто не платить."
+        },
+        "next": [
+          {
+            "to": "rundfunk",
+            "condition": {
+              "de": "Nein, für die Wohnung wird noch nichts gezahlt",
+              "en": "No, nothing is being paid for the home yet",
+              "uk": "Ні, за квартиру ще ніхто не платить"
+            }
+          },
+          {
+            "to": "fertig",
+            "condition": {
+              "de": "Ja, es wird schon gezahlt",
+              "en": "Yes, it is already being paid",
+              "uk": "Так, за неї вже платять"
+            }
+          }
+        ]
+      },
+      {
+        "id": "rundfunk",
+        "kind": "action",
+        "serviceId": "L100039.LB.195899742",
+        "sourceUrls": [
+          "https://bus.rlp.de/portaldeeplink?tsa_leistung_id=195899742&tsa_sprache=de_DE"
+        ],
+        "verifiedAt": "2026-12-15",
+        "title": {
+          "de": "Wohnung beim Beitragsservice anmelden",
+          "en": "Register your home with the Beitragsservice",
+          "uk": "Зареєструйте квартиру в службі внесків"
+        },
+        "text": {
+          "de": "Melden Sie sich direkt nach dem Einzug beim Beitragsservice an. Das geht online, postalisch oder telefonisch. Online öffnen Sie das Portal „Ihr Rundfunkbeitrag“ und klicken auf „Wohnung anmelden“ oder geben den Webcode „BF02“ ein.",
+          "en": "Register with the contribution service (Beitragsservice) right after you move in. You can do this online, by post or by phone. Online, open the portal “Ihr Rundfunkbeitrag” and click “Wohnung anmelden”, or enter the web code “BF02”.",
+          "uk": "Зареєструйтеся в службі внесків (Beitragsservice) одразу після заселення. Це можна зробити онлайн, поштою або телефоном. Онлайн відкрийте портал «Ihr Rundfunkbeitrag» і натисніть «Wohnung anmelden» або введіть вебкод «BF02»."
+        },
+        "next": [
+          {
+            "to": "fertig"
+          }
+        ]
+      },
+      {
+        "id": "abmeldung",
+        "kind": "action",
+        "serviceId": "L100039.LB.8966482",
+        "sourceUrls": [
+          "https://bus.rlp.de/portaldeeplink?tsa_leistung_id=8966482&tsa_gebiet_id=8955645&tsa_sprache=de_DE"
+        ],
+        "verifiedAt": "2026-12-15",
+        "title": {
+          "de": "Wohnsitz abmelden",
+          "en": "Deregister your residence",
+          "uk": "Зніміться з реєстрації"
+        },
+        "text": {
+          "de": "Wenn Sie aus einer Wohnung ausziehen und keine andere Wohnung im Inland beziehen, müssen Sie sich abmelden, zum Beispiel beim Wegzug ins Ausland oder bei der Abmeldung einer Nebenwohnung. Das müssen Sie innerhalb von zwei Wochen nach dem Auszug tun. Schon in der Woche vor dem Auszug ist es möglich (in Koblenz nur beim Wegzug ins Ausland). Bei einem Umzug innerhalb Deutschlands genügt die Anmeldung an der neuen Adresse.",
+          "en": "If you move out and do not move into another home in Germany, you must deregister, for example when moving abroad or giving up a secondary residence (Nebenwohnung). Do this within two weeks after moving out. It is already possible in the week before moving out (in Koblenz only when moving abroad). If you move within Germany, registering at the new address is enough.",
+          "uk": "Якщо ви виїжджаєте з житла і не заселяєтеся в інше в Німеччині, вам потрібно зніматися з реєстрації (Abmeldung), наприклад, при виїзді за кордон або при відмові від додаткового житла (Nebenwohnung). Зробити це потрібно протягом двох тижнів після виїзду. Це можна зробити вже за тиждень до виїзду (у Кобленці лише при виїзді за кордон). Якщо ви переїжджаєте всередині Німеччини, достатньо зареєструватися за новою адресою."
+        },
+        "next": [
+          {
+            "to": "fertig"
+          }
+        ]
+      },
+      {
+        "id": "fertig",
+        "kind": "end",
+        "title": {
+          "de": "Geschafft",
+          "en": "Done",
+          "uk": "Готово"
+        },
+        "text": {
+          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen. Sie können das Gespräch im Trainer üben.",
+          "en": "Please check deadlines and documents for your city once more in the linked official sources. You can practise the conversation in the trainer.",
+          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями. Розмову можна потренувати в тренажері."
+        },
+        "next": []
+      }
+    ]
+  }
+]

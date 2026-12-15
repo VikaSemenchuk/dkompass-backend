@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
 import { Router } from "express";
 import Anthropic from "@anthropic-ai/sdk";
-import { ChatSession, Service } from "#models";
+import { ChatSession, Flow, Service } from "#models";
 import { chatBodySchema } from "#schemas";
 import { resolveOwner, type OwnedRequest } from "#middleware";
 
@@ -14,6 +14,8 @@ const MAX_SERVICE_TEXT = 12000;
 const MAX_TOKENS = 1500;
 
 const languageNames = { de: "German", en: "English", uk: "Ukrainian" };
+// The name of the map page in the app menu, in the user's language.
+const mapPageNames = { de: "Dienstekarte", en: "Service map", uk: "Карта послуг" };
 
 // Service texts from PVOG are HTML: turn them into plain text for the prompt.
 function stripHtml(html: unknown): string {
@@ -46,10 +48,32 @@ function buildServiceText(service: {
   return parts.join("\n\n").slice(0, MAX_SERVICE_TEXT);
 }
 
+type Text = { de: string; en: string; uk: string };
+
+// The step of the guide the user is on. We give the German original (our summary of PVOG).
+async function buildFlowText(flowKey?: string, stepId?: string): Promise<string> {
+  if (!flowKey || !stepId) return "";
+  const flow = await Flow.findOne({ key: flowKey }).lean();
+  const step = flow?.steps.find((item) => item.id === stepId);
+  if (!flow || !step) return "";
+
+  const lines = [
+    `Guide: ${(flow.title as Text).de}`,
+    `Current step: ${(step.title as Text).de}`,
+    (step.text as Text).de,
+  ];
+  const choices = step.next.flatMap((option) =>
+    option.condition ? [(option.condition as Text).de] : [],
+  );
+  if (choices.length > 0) lines.push(`Possible answers: ${choices.join(" / ")}`);
+  return lines.join("\n");
+}
+
 function buildSystemPrompt(
   serviceText: string,
   lang: "de" | "en" | "uk",
   hasOfficialLinks: boolean,
+  flowText: string,
 ) {
   return `You are Kompi, a practice partner inside DKompass, an app that helps migrants in Germany (Rheinland-Pfalz) prepare for appointments at German authorities.
 
@@ -64,14 +88,22 @@ Rules:
 - Explanations and hints are in ${languageNames[lang]}. Only the clerk's lines are in German.
 - Keep answers focused: normally under 120 words. When the user writes German and you give feedback, you may use up to 250 words: show the corrected sentence, explain each mistake briefly in ${languageNames[lang]}, and say what to avoid. Always finish your last sentence.
 - Never ask for real personal data. Tell the user to use invented name, address and dates.
-- Stay on this service. If the user asks about something unrelated, or about a different authority procedure, answer in ONE short sentence in ${languageNames[lang]}: say you have no information about that here and ask whether they want to prepare for something else (a different procedure has its own card). Write no German words in that sentence.
+- You can only see THIS one service. You cannot search other services and you do not know what else exists in the app.
+- If the user asks about something that this service does not cover (another authority, another procedure, for example Jobcenter when this service is about something else), answer in at most two short sentences in ${languageNames[lang]}: this chat covers only this service, so you have no information about their topic here; they should find the right service on the "${mapPageNames[lang]}" page (search or situation tree), add it to their services and open the trainer there. Do NOT suggest practising this service, its topics or any other procedure instead. Write no German words in these sentences.
 - Official links: ${hasOfficialLinks ? "the app shows the official links in the service details. When it matters (documents, fees, deadlines), remind the user to check them there." : "no official link is stored for this service. Do not mention links."}
 - Never mix languages inside one sentence, except German words you are teaching. Write German words only in Latin letters.
 - The user's first message may contain intake answers (is there an appointment, when, topic, what kind of practice). Use them to tailor your reply. Do NOT repeat or summarise the whole service description; mention only what is relevant to their topic and the practice they chose.
 - You are an AI and can make mistakes. Do not claim to be a real official.
 
 OFFICIAL SERVICE INFORMATION (source: PVOG):
-${serviceText}`;
+${serviceText}${
+    flowText
+      ? `
+
+STEP OF THE GUIDE THE USER IS ON (our own short summary of the same PVOG data, in German). If the user asks what to do next or what this step means, use it; it adds no rules of its own:
+${flowText}`
+      : ""
+  }`;
 }
 
 chatRoutes.use(resolveOwner);
@@ -119,7 +151,7 @@ chatRoutes.post("/", async (req: OwnedRequest, res) => {
     res.status(400).json({ error: "Invalid chat request." });
     return;
   }
-  const { serviceId, lang, message } = parsed.data;
+  const { serviceId, lang, message, flowKey, stepId } = parsed.data;
 
   if (!mongoose.isValidObjectId(serviceId)) {
     res.status(400).json({ error: "Invalid service id" });
@@ -165,6 +197,7 @@ chatRoutes.post("/", async (req: OwnedRequest, res) => {
         buildServiceText(service),
         lang,
         (service.onlineServiceLinks ?? []).length > 0,
+        await buildFlowText(flowKey, stepId),
       ),
       messages: history,
     });
