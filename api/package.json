@@ -26,7 +26,8 @@
     "build": "tsc",
     "start": "node dist/app.js",
     "seed": "node --env-file=.env --conditions development src/scripts/seed.ts",
-    "seed:translations": "node --env-file=.env --conditions development src/scripts/seedTranslations.ts"
+    "seed:translations": "node --env-file=.env --conditions development src/scripts/seedTranslations.ts",
+    "seed:flows": "node --env-file=.env --conditions development src/scripts/seedFlows.ts"
   },
   "keywords": [],
   "type": "module",
