@@ -217,3 +217,11 @@ export async function searchServices(
       ...(snippet ? { snippet } : {}),
     }));
 }
+
+/** Id and name of every service in the given language (for the help chat catalogue). */
+export async function listServiceNames(
+  lang: SearchLang,
+): Promise<Array<{ _id: string; name: string }>> {
+  const entries = await getIndex(lang);
+  return entries.map((entry) => ({ _id: entry.id, name: entry.name }));
+}
