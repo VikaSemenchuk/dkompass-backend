@@ -6,12 +6,15 @@ import {
   catalogRoutes,
   chatRoutes,
   flowRoutes,
+  helpRoutes,
   profileRoutes,
   progressRoutes,
   searchRoutes,
 } from "#routes";
 
 const app = express();
+// Behind Render's proxy: req.ip must be the real client address (used by the help chat limit).
+app.set("trust proxy", 1);
 
 const allowedOrigins = (process.env.CLIENT_URL ?? "")
   .split(",")
@@ -35,6 +38,7 @@ app.use("/api/profile", profileRoutes);
 app.use("/api/account", accountRoutes);
 app.use("/api/chat", chatRoutes);
 app.use("/api/flows", flowRoutes);
+app.use("/api/help", helpRoutes);
 
 await connectToDB();
 
