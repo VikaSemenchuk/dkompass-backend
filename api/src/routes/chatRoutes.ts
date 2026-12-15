@@ -3,6 +3,7 @@ import { Router } from "express";
 import Anthropic from "@anthropic-ai/sdk";
 import { ChatSession, Flow, Service } from "#models";
 import { chatBodySchema } from "#schemas";
+import { formatUsage } from "../lib/formatUsage.ts";
 import { resolveOwner, type OwnedRequest } from "#middleware";
 
 export const chatRoutes = Router();
@@ -73,7 +74,6 @@ function buildSystemPrompt(
   serviceText: string,
   lang: "de" | "en" | "uk",
   hasOfficialLinks: boolean,
-  flowText: string,
 ) {
   return `You are Kompi, a practice partner inside DKompass, an app that helps migrants in Germany (Rheinland-Pfalz) prepare for appointments at German authorities.
 
@@ -96,14 +96,13 @@ Rules:
 - You are an AI and can make mistakes. Do not claim to be a real official.
 
 OFFICIAL SERVICE INFORMATION (source: PVOG):
-${serviceText}${
-    flowText
-      ? `
+${serviceText}`;
+}
 
-STEP OF THE GUIDE THE USER IS ON (our own short summary of the same PVOG data, in German). If the user asks what to do next or what this step means, use it; it adds no rules of its own:
-${flowText}`
-      : ""
-  }`;
+// Changes with the step, so it goes after the cached part.
+function buildStepPrompt(flowText: string) {
+  return `STEP OF THE GUIDE THE USER IS ON (our own short summary of the same PVOG data, in German). If the user asks what to do next or what this step means, use it; it adds no rules of its own:
+${flowText}`;
 }
 
 chatRoutes.use(resolveOwner);
@@ -189,16 +188,23 @@ chatRoutes.post("/", async (req: OwnedRequest, res) => {
   }
 
   try {
+    const flowText = await buildFlowText(flowKey, stepId);
     const client = new Anthropic();
     const response = await client.messages.create({
       model: MODEL,
       max_tokens: MAX_TOKENS,
-      system: buildSystemPrompt(
-        buildServiceText(service),
-        lang,
-        (service.onlineServiceLinks ?? []).length > 0,
-        await buildFlowText(flowKey, stepId),
-      ),
+      system: [
+        {
+          type: "text",
+          text: buildSystemPrompt(
+            buildServiceText(service),
+            lang,
+            (service.onlineServiceLinks ?? []).length > 0,
+          ),
+          cache_control: { type: "ephemeral" }, // prompt caching: reused for ~5 min
+        },
+        ...(flowText ? [{ type: "text" as const, text: buildStepPrompt(flowText) }] : []),
+      ],
       messages: history,
     });
 
@@ -214,7 +220,7 @@ chatRoutes.post("/", async (req: OwnedRequest, res) => {
       inputTokens: response.usage.input_tokens,
       outputTokens: response.usage.output_tokens,
     };
-    console.log(`Chat tokens: in=${usage.inputTokens} out=${usage.outputTokens}`);
+    console.log(`Chat tokens: ${formatUsage(response.usage)}`);
 
     // Save only after the model answered, so a failed request leaves no half-saved chat.
     const now = new Date();

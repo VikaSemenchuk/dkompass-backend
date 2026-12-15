@@ -18,9 +18,9 @@
         "id": "start",
         "kind": "question",
         "title": {
-          "de": "Was trifft auf Sie zu?",
-          "en": "Which applies to you?",
-          "uk": "Що вам підходить?"
+          "de": "Welche Option passt zu Ihrer Situation?",
+          "en": "Which option matches your situation?",
+          "uk": "Який варіант відповідає вашій ситуації?"
         },
         "text": {
           "de": "Dieser Ablauf führt Sie durch die ersten Schritte nach einem Wohnungswechsel: Anmeldung bei der Meldebehörde und Rundfunkbeitrag.",
@@ -189,9 +189,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen. Sie können das Gespräch im Trainer üben.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources. You can practise the conversation in the trainer.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями. Розмову можна потренувати в тренажері."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -453,9 +453,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -677,9 +677,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -837,9 +837,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -973,9 +973,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -1245,9 +1245,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -1360,9 +1360,9 @@
         "id": "q_arbeit",
         "kind": "question",
         "title": {
-          "de": "Was trifft zu?",
-          "en": "Which applies?",
-          "uk": "Що вам підходить?"
+          "de": "Welche Option passt zu Ihrer Situation?",
+          "en": "Which option matches your situation?",
+          "uk": "Який варіант відповідає вашій ситуації?"
         },
         "text": {
           "de": "Wählen Sie Ihre Situation.",
@@ -1709,9 +1709,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -1853,9 +1853,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -2269,9 +2269,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -2413,9 +2413,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -2645,9 +2645,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -2789,9 +2789,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -3197,9 +3197,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -3597,9 +3597,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -3797,9 +3797,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -4029,9 +4029,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -4317,9 +4317,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -4549,9 +4549,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -4781,9 +4781,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -4957,9 +4957,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -5133,9 +5133,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -5245,9 +5245,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
@@ -5389,9 +5389,9 @@
           "uk": "Готово"
         },
         "text": {
-          "de": "Prüfen Sie Fristen und Unterlagen für Ihre Stadt noch einmal in den verlinkten amtlichen Quellen.",
-          "en": "Please check deadlines and documents for your city once more in the linked official sources.",
-          "uk": "Ще раз перевірте строки й документи для вашого міста в офіційних джерелах за посиланнями."
+          "de": "Sie haben die Schritte zur Klärung Ihres Anliegens durchgesehen. Jetzt können Sie diesen Ablauf zu Ihrem Bereich hinzufügen, um alle nötigen Unterlagen zu sammeln und sich auf einen möglichen Termin vorzubereiten. In Ihrem Bereich können Sie sich jeden Schritt genauer ansehen.",
+          "en": "You have gone through the steps for resolving your matter. You can now add this guide to your workspace to collect all the documents you need and prepare for an upcoming appointment, if one is required. In your workspace you can read about each step in more detail.",
+          "uk": "Ви ознайомилися з послідовністю кроків для вирішення вашого питання. Тепер можна додати цей сценарій до свого кабінету, щоб зібрати всі потрібні документи й підготуватися до майбутнього терміну, якщо він знадобиться. У кабінеті ви зможете детальніше ознайомитися з кожним кроком."
         },
         "next": []
       }
