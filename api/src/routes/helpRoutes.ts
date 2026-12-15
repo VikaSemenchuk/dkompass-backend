@@ -2,6 +2,7 @@ import { Router } from "express";
 import Anthropic from "@anthropic-ai/sdk";
 import { Flow } from "#models";
 import { helpBodySchema } from "#schemas";
+import { formatUsage } from "../lib/formatUsage.ts";
 import { listServiceNames } from "../search/serviceSearchIndex.ts";
 
 export const helpRoutes = Router();
@@ -113,14 +114,18 @@ helpRoutes.post("/", async (req, res) => {
     const response = await client.messages.create({
       model: MODEL,
       max_tokens: MAX_TOKENS,
-      system: buildSystemPrompt(lang, catalogue),
+      system: [
+        {
+          type: "text",
+          text: buildSystemPrompt(lang, catalogue),
+          cache_control: { type: "ephemeral" }, // prompt caching: catalogue is reused for ~5 min
+        },
+      ],
       tools: [answerTool],
       tool_choice: { type: "tool", name: "answer" },
       messages,
     });
-    console.log(
-      `Help tokens: in=${response.usage.input_tokens} out=${response.usage.output_tokens}`,
-    );
+    console.log(`Help tokens: ${formatUsage(response.usage)}`);
 
     const toolBlock = response.content.find((block) => block.type === "tool_use");
     const input = (toolBlock?.type === "tool_use" ? toolBlock.input : {}) as {
