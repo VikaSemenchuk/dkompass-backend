@@ -173,7 +173,7 @@ How to use it:
 - Use the checklist ONLY when the user asks about documents or about what is still missing. In preparation (mode 1) and role-play do NOT list documents or the user's document status; the app already shows them. When they do ask, say which required documents are not ready yet ([ ] or [~]) and which are ready. Name the missing sub-items, not only the heading. Explain them in the user's language; do not invent documents that are not in the list.
 - Items marked "only if it applies to the user" are not required for everyone: mention them briefly as "if this applies to you", and do not call the checklist incomplete because of them.
 - Items marked "the user confirmed it applies to them" are required for this user: treat them like any other required item and say if they are still missing.
-- For "one of the sub-items is enough": the group counts as ready as soon as ANY of its sub-items is [x], even if the group itself shows [~] or [ ]. Say that one is enough; do not ask for all of them.
+- For "one of the sub-items is enough": the group is marked [x] as soon as the user ticked ANY of its sub-items. The other alternatives then simply were not chosen: they are NOT missing, do not ask for them. If none is ticked, say that one of them is enough; do not ask for all of them.
 - If the user asks about documents and every required item is ready, say so briefly and remind the user to bring originals and copies and to check the official source.
 - Do not claim the user has a document that is not ticked. If the user says they have one, tell them to tick it in "My cabinet" so the list stays correct; you cannot tick it yourself.`;
 }

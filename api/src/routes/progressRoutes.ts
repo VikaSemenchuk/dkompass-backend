@@ -20,6 +20,20 @@ interface StepProgressLike {
   pvogId: string;
   status: StoredStepStatus;
   updatedAt?: Date | string | null;
+  flowKey?: string | null;
+  flowOrder?: number | null;
+  flowTotal?: number | null;
+}
+
+interface StepFlow {
+  key: string;
+  order: number;
+  total: number;
+}
+
+function toStepFlow(entry: StepProgressLike | undefined): StepFlow | null {
+  if (!entry?.flowKey || !entry.flowOrder || !entry.flowTotal) return null;
+  return { key: entry.flowKey, order: entry.flowOrder, total: entry.flowTotal };
 }
 
 interface ProgressDocLike {
@@ -41,13 +55,23 @@ function toIsoStringOrNull(value?: Date | string | null): string | null {
 
 function buildNormalizedSteps(
   doc: ProgressDocLike | null | undefined,
-): Array<{ pvogId: string; status: StoredStepStatus; updatedAt: string | null }> {
+): Array<{
+  pvogId: string;
+  status: StoredStepStatus;
+  updatedAt: string | null;
+  flow: StepFlow | null;
+}> {
   const completedSet = new Set(doc?.completedSteps ?? []);
   const inProgressSet = new Set(doc?.inProgressSteps ?? []);
   const fallbackUpdatedAt = toIsoStringOrNull(doc?.updatedAt);
   const byId = new Map<
     string,
-    { pvogId: string; status: StoredStepStatus; updatedAt: string | null }
+    {
+      pvogId: string;
+      status: StoredStepStatus;
+      updatedAt: string | null;
+      flow: StepFlow | null;
+    }
   >();
 
   for (const entry of doc?.steps ?? []) {
@@ -57,6 +81,7 @@ function buildNormalizedSteps(
       pvogId: entry.pvogId,
       status: entry.status,
       updatedAt: toIsoStringOrNull(entry.updatedAt) ?? fallbackUpdatedAt,
+      flow: toStepFlow(entry),
     });
   }
 
@@ -67,6 +92,7 @@ function buildNormalizedSteps(
         pvogId,
         status: "in_progress",
         updatedAt: fallbackUpdatedAt,
+        flow: null,
       });
     }
   }
@@ -76,6 +102,7 @@ function buildNormalizedSteps(
         pvogId,
         status: "completed",
         updatedAt: fallbackUpdatedAt,
+        flow: null,
       });
     }
   }
@@ -154,9 +181,30 @@ progressRoutes.patch("/steps/:pvogId", async (req: OwnedRequest, res) => {
   );
   const fallbackDate = doc.updatedAt instanceof Date ? doc.updatedAt : new Date();
 
+  // A step keeps its scenario when its status changes; a new scenario replaces it.
+  const previousFlow = toStepFlow(
+    (doc.steps ?? []).find((entry) => entry?.pvogId === pvogId),
+  );
+  const newFlow = "status" in bodyParsed.data ? bodyParsed.data.flow : undefined;
+  const flowToSave = newFlow ?? previousFlow;
+  const previousEntry = (doc.steps ?? []).find((entry) => entry?.pvogId === pvogId);
+  // A card that joins a scenario with the same status keeps its own date.
+  const keepDate =
+    Boolean(newFlow) &&
+    previousEntry?.status === targetStatus &&
+    previousEntry.updatedAt instanceof Date;
+  const savedDate = keepDate ? (previousEntry!.updatedAt as Date) : new Date();
+
   const stepsById = new Map<
     string,
-    { pvogId: string; status: StoredStepStatus; updatedAt: Date }
+    {
+      pvogId: string;
+      status: StoredStepStatus;
+      updatedAt: Date;
+      flowKey?: string;
+      flowOrder?: number;
+      flowTotal?: number;
+    }
   >();
   for (const entry of doc.steps ?? []) {
     if (!entry?.pvogId || entry.pvogId === pvogId) continue;
@@ -165,6 +213,9 @@ progressRoutes.patch("/steps/:pvogId", async (req: OwnedRequest, res) => {
       pvogId: entry.pvogId,
       status: entry.status,
       updatedAt: entry.updatedAt instanceof Date ? entry.updatedAt : fallbackDate,
+      flowKey: entry.flowKey ?? undefined,
+      flowOrder: entry.flowOrder ?? undefined,
+      flowTotal: entry.flowTotal ?? undefined,
     });
   }
 
@@ -192,14 +243,20 @@ progressRoutes.patch("/steps/:pvogId", async (req: OwnedRequest, res) => {
     stepsById.set(pvogId, {
       pvogId,
       status: "completed",
-      updatedAt: new Date(),
+      updatedAt: savedDate,
+      flowKey: flowToSave?.key,
+      flowOrder: flowToSave?.order,
+      flowTotal: flowToSave?.total,
     });
   } else if (targetStatus === "in_progress") {
     nextInProgress.push(pvogId);
     stepsById.set(pvogId, {
       pvogId,
       status: "in_progress",
-      updatedAt: new Date(),
+      updatedAt: savedDate,
+      flowKey: flowToSave?.key,
+      flowOrder: flowToSave?.order,
+      flowTotal: flowToSave?.total,
     });
   }
 

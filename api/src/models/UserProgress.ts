@@ -9,6 +9,11 @@ const stepProgressSchema = new Schema(
       required: true,
     },
     updatedAt: { type: Date, required: true, default: Date.now },
+    // Set when the service was taken into work from a ready-made scenario (flow):
+    // which flow, and which step of the user's route it is.
+    flowKey: { type: String, default: undefined },
+    flowOrder: { type: Number, default: undefined },
+    flowTotal: { type: Number, default: undefined },
   },
   { _id: false },
 );

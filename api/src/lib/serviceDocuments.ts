@@ -231,7 +231,10 @@ export function getDocumentStates(
       done[index] = isTicked(index);
       anyTicked[index] = done[index]!;
     } else {
-      done[index] = kids.every((kid) => done[kid]);
+      // "One of these is enough": satisfied as soon as one alternative is ticked.
+      done[index] = docs[index]!.anyOf
+        ? kids.some((kid) => done[kid])
+        : kids.every((kid) => done[kid]);
       anyTicked[index] = kids.some((kid) => anyTicked[kid]);
     }
   }
