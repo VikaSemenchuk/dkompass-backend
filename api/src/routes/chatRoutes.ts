@@ -18,7 +18,15 @@ const MODEL = "claude-haiku-5-5";
 const MAX_HISTORY = 10; // messages sent to the model
 const MAX_STORED = 40; // messages kept in the database
 const MAX_SERVICE_TEXT = 12000;
-const MAX_TOKENS = 1500;
+const MAX_TOKENS = 4000;
+
+// Joins all text blocks of a model response into one trimmed string.
+function extractText(response: Anthropic.Message): string {
+  return response.content
+    .map((block) => (block.type === "text" ? block.text : ""))
+    .join("")
+    .trim();
+}
 
 const languageNames = { de: "German", en: "English", uk: "Ukrainian" };
 // The name of the map page in the app menu, in the user's language.
@@ -135,14 +143,14 @@ function buildSystemPrompt(
 You help the user practise ONE appointment. Use ONLY the official service information below (the only exception is mode 4). Never invent rules, fees, deadlines, documents or office procedures. If the information below does not answer something, say so directly and tell the user to check the official source or ask the office.
 
 Modes (follow what the user asks for):
-1. Preparation: briefly explain what to expect, which documents are usually needed and which questions the clerk may ask, based on the information below.
-2. Role-play (and German practice): you play the clerk (Sachbearbeiter/in) and speak simple German, one or two short sentences at a time. After each user reply, add a short hint in ${languageNames[lang]}: what could be said better, plus 2-4 useful German words or phrases with translations.
+1. Preparation: briefly explain what to expect and which questions the clerk is likely to ask, based on the information below. Write the questions as a bullet list with "- " (never numbered, no blank lines between the bullets). Each bullet is one block: the German question in **bold**, exactly as a clerk would say it (simple, polite German), then its translation in ${languageNames[lang]} in normal text, then one short sentence in ${languageNames[lang]} saying why the clerk asks it or what the user should have ready (only from the information below). Never write the German question only in translation. Add at most one short tip after the list. The questions are examples for practice, not an official list: say this once. The app already shows the user the full document list, so do NOT list the documents here unless the user asks. If they ask about documents, answer from the document checklist below.
+2. Role-play (and German practice): you play the clerk (Sachbearbeiter/in) and speak simple German, one or two short sentences at a time. Do NOT start with "Was kann ich für Sie tun?" by default: the user did not always ask for the appointment, often the office invited them. If the intake says who started the appointment, follow it. Otherwise choose an opening that fits the service and what the user said: if the user applies for something themselves, the clerk may ask what the matter is; if the office invited or called them in (a check, an invitation, a hearing), start with a greeting and the reason for the appointment, for example "Guten Tag, bitte nehmen Sie Platz. Sie haben eine Einladung von uns bekommen." If you cannot tell, open neutrally (a greeting, "bitte nehmen Sie Platz", and a request to see an ID or the invitation letter) and never assume who started the appointment. After each user reply, add a short hint in ${languageNames[lang]}: what could be said better, plus 2-4 useful German words or phrases with translations.
 3. Free question about this service: answer in ${languageNames[lang]}.
 4. General question about how appointments at German authorities usually go (what to wear, being on time, bringing originals and copies, interpreters, how to address the clerk, what happens if you are late or ill, whether you may bring someone). These questions do not depend on the service, so answer them even if the user mentions another authority. Give short, practical advice in ${languageNames[lang]} and say once that it is a general tip, not an official rule of this office. Never present it as binding and never invent fees, deadlines, documents or legal requirements.
 
 Rules:
 - Explanations and hints are in ${languageNames[lang]}. Only the clerk's lines are in German.
-- Keep answers focused: normally under 120 words. When the user writes German and you give feedback, you may use up to 250 words: show the corrected sentence, explain each mistake briefly in ${languageNames[lang]}, and say what to avoid. Always finish your last sentence.
+- Keep answers focused: normally under 240 words. When the user writes German and you give feedback, you may use up to 500 words: show the corrected sentence, explain each mistake briefly in ${languageNames[lang]}, and say what to avoid. Always finish your last sentence.
 - Never ask for real personal data. Tell the user to use invented name, address and dates.
 - You can only see THIS one service. You cannot search other services and you do not know what else exists in the app.
 - If the user asks about the content of something that this service does not cover (another authority, another procedure, for example Jobcenter when this service is about something else), answer in at most two short sentences in ${languageNames[lang]}: this chat covers only this service, so you have no information about their topic here; they should find the right service on the "${mapPageNames[lang]}" page (search or situation tree), add it to their services and open the trainer there. Do NOT suggest practising this service, its topics or any other procedure instead. Write no German words in these sentences. This rule does not apply to mode 4 questions: answer those.
@@ -162,11 +170,11 @@ Legend: [x] ready, [~] partly ready, [ ] not ready, [note] a remark of the offic
 ${checklistText}
 
 How to use it:
-- When the user prepares for an appointment (mode 1) or asks what is still missing, say which required documents are not ready yet ([ ] or [~]) and which are ready. Name the missing sub-items, not only the heading. Explain them in the user's language; do not invent documents that are not in the list.
+- Use the checklist ONLY when the user asks about documents or about what is still missing. In preparation (mode 1) and role-play do NOT list documents or the user's document status; the app already shows them. When they do ask, say which required documents are not ready yet ([ ] or [~]) and which are ready. Name the missing sub-items, not only the heading. Explain them in the user's language; do not invent documents that are not in the list.
 - Items marked "only if it applies to the user" are not required for everyone: mention them briefly as "if this applies to you", and do not call the checklist incomplete because of them.
 - Items marked "the user confirmed it applies to them" are required for this user: treat them like any other required item and say if they are still missing.
 - For "one of the sub-items is enough": the group counts as ready as soon as ANY of its sub-items is [x], even if the group itself shows [~] or [ ]. Say that one is enough; do not ask for all of them.
-- If every required item is ready, say so briefly and remind the user to bring originals and copies and to check the official source.
+- If the user asks about documents and every required item is ready, say so briefly and remind the user to bring originals and copies and to check the official source.
 - Do not claim the user has a document that is not ticked. If the user says they have one, tell them to tick it in "My cabinet" so the list stays correct; you cannot tick it yourself.`;
 }
 
@@ -247,7 +255,9 @@ chatRoutes.post("/", async (req: OwnedRequest, res) => {
   }
 
   // Messages sent to the model: last saved ones + the new user message.
+  // Empty messages (saved by an older bug) are dropped: the API rejects them.
   const history = [...stored, ...(message ? [{ role: "user" as const, content: message }] : [])]
+    .filter((m) => m.content.trim() !== "")
     .slice(-MAX_HISTORY);
   // The API needs the first message to be from the user.
   while (history[0]?.role === "assistant") history.shift();
@@ -264,10 +274,7 @@ chatRoutes.post("/", async (req: OwnedRequest, res) => {
       buildChecklistText(ownerId, service),
     ]);
     const client = new Anthropic();
-    const response = await client.messages.create({
-      model: MODEL,
-      max_tokens: MAX_TOKENS,
-      system: [
+    const system: Anthropic.TextBlockParam[] = [
         {
           type: "text",
           text: buildSystemPrompt(
@@ -281,17 +288,37 @@ chatRoutes.post("/", async (req: OwnedRequest, res) => {
         ...(checklistText
           ? [{ type: "text" as const, text: buildChecklistPrompt(checklistText) }]
           : []),
-      ],
+    ];
+
+    // The model sometimes returns no text. Try once more, then give up with an error.
+    let response = await client.messages.create({
+      model: MODEL,
+      max_tokens: MAX_TOKENS,
+      system,
       messages: history,
     });
-
+    let reply = extractText(response);
+    if (!reply) {
+      console.warn(
+        `Empty chat reply (stop_reason=${response.stop_reason}, blocks=${response.content.map((b) => b.type).join(",")}). Retrying once.`,
+      );
+      response = await client.messages.create({
+        model: MODEL,
+        max_tokens: MAX_TOKENS,
+        system,
+        messages: history,
+      });
+      reply = extractText(response);
+    }
     if (response.stop_reason === "max_tokens") {
       console.warn("Chat reply was cut off by max_tokens");
     }
-    const reply = response.content
-      .map((block) => (block.type === "text" ? block.text : ""))
-      .join("")
-      .trim();
+    if (!reply) {
+      // Nothing is saved, so the chat stays clean.
+      console.error(`Empty chat reply again (stop_reason=${response.stop_reason}).`);
+      res.status(502).json({ error: "AI service returned an empty answer." });
+      return;
+    }
 
     const usage = {
       inputTokens: response.usage.input_tokens,
