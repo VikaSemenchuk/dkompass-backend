@@ -2,10 +2,13 @@ import { Router } from "express";
 import { UserProgress } from "#models";
 import {
   pvogIdParamSchema,
+  setDocumentAppliesBodySchema,
+  toggleDocumentBodySchema,
   updateNavigationBodySchema,
   updateStepBodySchema,
 } from "#schemas";
 import { resolveOwner, type OwnedRequest } from "../middleware/resolveOwner.ts";
+import { documentKey } from "../lib/serviceDocuments.ts";
 
 export const progressRoutes = Router();
 
@@ -23,6 +26,8 @@ interface ProgressDocLike {
   completedSteps?: string[];
   inProgressSteps?: string[];
   steps?: StepProgressLike[];
+  checkedDocuments?: string[];
+  appliedDocuments?: string[];
   lastSituationKey?: string | null;
   lastCategoryKey?: string | null;
   updatedAt?: Date | string | null;
@@ -85,6 +90,8 @@ function serializeProgress(doc: ProgressDocLike | null | undefined) {
     completedSteps,
     inProgressSteps,
     steps: buildNormalizedSteps(doc),
+    checkedDocuments: doc?.checkedDocuments ?? [],
+    appliedDocuments: doc?.appliedDocuments ?? [],
     lastSituationKey: doc?.lastSituationKey ?? null,
     lastCategoryKey: doc?.lastCategoryKey ?? null,
     updatedAt: doc?.updatedAt ?? null,
@@ -202,6 +209,88 @@ progressRoutes.patch("/steps/:pvogId", async (req: OwnedRequest, res) => {
   await doc.save();
 
   res.json(serializeProgress(doc.toObject()));
+});
+
+// Tick or untick one or more required documents of a service.
+// $addToSet / $pull change only this one value in the database, so two quick
+// clicks cannot overwrite each other.
+progressRoutes.patch("/documents", async (req: OwnedRequest, res) => {
+  const owner = req.owner!;
+  const parsed = toggleDocumentBodySchema.safeParse(req.body);
+
+  if (!parsed.success) {
+    res.status(400).json({
+      error: "Invalid body. Expected { pvogId, indexes, checked }.",
+    });
+    return;
+  }
+
+  const { pvogId, indexes, checked } = parsed.data;
+  const keys = [...new Set(indexes)].map((index) => documentKey(pvogId, index));
+
+  const doc = checked
+    ? await UserProgress.findOneAndUpdate(
+        { ownerId: owner.id },
+        {
+          $setOnInsert: {
+            ownerId: owner.id,
+            ownerType: owner.type,
+            completedSteps: [],
+            inProgressSteps: [],
+            steps: [],
+          },
+          $addToSet: { checkedDocuments: { $each: keys } },
+        },
+        { upsert: true, returnDocument: "after" },
+      ).lean()
+    // Unticking needs no new document: with no progress there is nothing to untick.
+    : await UserProgress.findOneAndUpdate(
+        { ownerId: owner.id },
+        { $pull: { checkedDocuments: { $in: keys } } },
+        { returnDocument: "after" },
+      ).lean();
+
+  res.json(serializeProgress(doc));
+});
+
+// "This situational document applies to me" on or off. Same idea as /documents:
+// one atomic $addToSet / $pull on a single value.
+progressRoutes.patch("/documents/applies", async (req: OwnedRequest, res) => {
+  const owner = req.owner!;
+  const parsed = setDocumentAppliesBodySchema.safeParse(req.body);
+
+  if (!parsed.success) {
+    res.status(400).json({
+      error: "Invalid body. Expected { pvogId, index, applies }.",
+    });
+    return;
+  }
+
+  const { pvogId, index, applies } = parsed.data;
+  const key = documentKey(pvogId, index);
+
+  const doc = applies
+    ? await UserProgress.findOneAndUpdate(
+        { ownerId: owner.id },
+        {
+          $setOnInsert: {
+            ownerId: owner.id,
+            ownerType: owner.type,
+            completedSteps: [],
+            inProgressSteps: [],
+            steps: [],
+          },
+          $addToSet: { appliedDocuments: key },
+        },
+        { upsert: true, returnDocument: "after" },
+      ).lean()
+    : await UserProgress.findOneAndUpdate(
+        { ownerId: owner.id },
+        { $pull: { appliedDocuments: key } },
+        { returnDocument: "after" },
+      ).lean();
+
+  res.json(serializeProgress(doc));
 });
 
 progressRoutes.patch("/navigation", async (req: OwnedRequest, res) => {

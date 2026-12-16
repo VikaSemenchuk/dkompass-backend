@@ -1,9 +1,15 @@
 import mongoose from "mongoose";
 import { Router } from "express";
 import Anthropic from "@anthropic-ai/sdk";
-import { ChatSession, Flow, Service } from "#models";
+import { ChatSession, Flow, Service, UserProgress } from "#models";
 import { chatBodySchema } from "#schemas";
 import { formatUsage } from "../lib/formatUsage.ts";
+import {
+  documentKey,
+  getDocumentStates,
+  getRequiredProgress,
+  getServiceDocuments,
+} from "../lib/serviceDocuments.ts";
 import { resolveOwner, type OwnedRequest } from "#middleware";
 
 export const chatRoutes = Router();
@@ -70,6 +76,55 @@ async function buildFlowText(flowKey?: string, stepId?: string): Promise<string>
   return lines.join("\n");
 }
 
+// The documents of this service and what the user has already ticked in the app
+// (German originals; Kompi explains them in the user's language).
+// The state of a group is worked out here, so the model does not have to guess it.
+async function buildChecklistText(
+  ownerId: string,
+  service: { pvogId: string; details?: Detail[] },
+): Promise<string> {
+  const documents = getServiceDocuments(service.details);
+  if (documents.length === 0) return "";
+
+  const progress = await UserProgress.findOne(
+    { ownerId },
+    { checkedDocuments: 1, appliedDocuments: 1 },
+  ).lean();
+  const checked = new Set(progress?.checkedDocuments ?? []);
+  const appliedKeys = new Set(progress?.appliedDocuments ?? []);
+  const applied = new Set(
+    documents.flatMap((_, index) =>
+      appliedKeys.has(documentKey(service.pvogId, index)) ? [index] : [],
+    ),
+  );
+
+  const states = getDocumentStates(documents, (index) =>
+    checked.has(documentKey(service.pvogId, index)),
+  );
+  const { done, total } = getRequiredProgress(documents, states, applied);
+  const mark = { done: "x", partial: "~", open: " " };
+
+  const lines = documents.map((doc, index) => {
+    const notes = [
+      doc.anyOf ? "one of the sub-items is enough" : "",
+      doc.optional
+        ? applied.has(index) || states[index] !== "open"
+          ? "situational; the user confirmed it applies to them, so it is required for them"
+          : "only if it applies to the user"
+        : "",
+    ].filter(Boolean);
+    if (doc.note) return `${"  ".repeat(doc.level)}${index + 1}. [note] ${doc.text}`;
+    return `${"  ".repeat(doc.level)}${index + 1}. [${mark[states[index]!]}] ${doc.text}${
+      notes.length > 0 ? ` (${notes.join("; ")})` : ""
+    }`;
+  });
+
+  return [
+    `Required items ready: ${done} of ${total}. Items marked "only if it applies" are counted only after the user has confirmed that they apply or ticked something in them, so they may be missing from this number.`,
+    ...lines,
+  ].join("\n");
+}
+
 function buildSystemPrompt(
   serviceText: string,
   lang: "de" | "en" | "uk",
@@ -98,6 +153,21 @@ Rules:
 
 OFFICIAL SERVICE INFORMATION (source: PVOG):
 ${serviceText}`;
+}
+
+// Changes whenever the user ticks a document, so it goes after the cached part.
+function buildChecklistPrompt(checklistText: string) {
+  return `THE USER'S DOCUMENT CHECKLIST FOR THIS SERVICE. The user ticks documents in the app themselves, so this is their own status, not an official rule. The numbering is the order of the required documents in the official information above. Indented items belong to the item above them.
+Legend: [x] ready, [~] partly ready, [ ] not ready, [note] a remark of the office, not a document (never ask the user to prepare it, but you may mention it). A group whose sub-items are listed under it is only a heading: the real documents are its sub-items.
+${checklistText}
+
+How to use it:
+- When the user prepares for an appointment (mode 1) or asks what is still missing, say which required documents are not ready yet ([ ] or [~]) and which are ready. Name the missing sub-items, not only the heading. Explain them in the user's language; do not invent documents that are not in the list.
+- Items marked "only if it applies to the user" are not required for everyone: mention them briefly as "if this applies to you", and do not call the checklist incomplete because of them.
+- Items marked "the user confirmed it applies to them" are required for this user: treat them like any other required item and say if they are still missing.
+- For "one of the sub-items is enough": the group counts as ready as soon as ANY of its sub-items is [x], even if the group itself shows [~] or [ ]. Say that one is enough; do not ask for all of them.
+- If every required item is ready, say so briefly and remind the user to bring originals and copies and to check the official source.
+- Do not claim the user has a document that is not ticked. If the user says they have one, tell them to tick it in "My cabinet" so the list stays correct; you cannot tick it yourself.`;
 }
 
 // Changes with the step, so it goes after the cached part.
@@ -189,7 +259,10 @@ chatRoutes.post("/", async (req: OwnedRequest, res) => {
   }
 
   try {
-    const flowText = await buildFlowText(flowKey, stepId);
+    const [flowText, checklistText] = await Promise.all([
+      buildFlowText(flowKey, stepId),
+      buildChecklistText(ownerId, service),
+    ]);
     const client = new Anthropic();
     const response = await client.messages.create({
       model: MODEL,
@@ -205,6 +278,9 @@ chatRoutes.post("/", async (req: OwnedRequest, res) => {
           cache_control: { type: "ephemeral" }, // prompt caching: reused for ~5 min
         },
         ...(flowText ? [{ type: "text" as const, text: buildStepPrompt(flowText) }] : []),
+        ...(checklistText
+          ? [{ type: "text" as const, text: buildChecklistPrompt(checklistText) }]
+          : []),
       ],
       messages: history,
     });
