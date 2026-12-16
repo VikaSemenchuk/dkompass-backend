@@ -10,6 +10,7 @@ import {
 } from "#models";
 import { langQuerySchema } from "#schemas";
 import { buildCatalogTree } from "./catalogTree.ts";
+import { getServiceDocuments } from "../lib/serviceDocuments.ts";
 
 type DetailItem = { code?: string; text?: string; [key: string]: unknown };
 type LinkItem = { title?: string; uri?: string; [key: string]: unknown };
@@ -30,6 +31,26 @@ function mergeLinks(original: LinkItem[] = [], translated: LinkItem[] = []) {
 }
 
 export const catalogRoutes = Router();
+
+// The list of required documents, ready for the checklist (same numbers as in
+// UserProgress.checkedDocuments, in every language).
+function withDocuments<T extends { details?: DetailItem[] }>(
+  service: T,
+  germanDetails: DetailItem[] | undefined = service.details,
+) {
+  const documents = getServiceDocuments(service.details, germanDetails);
+  return {
+    ...service,
+    documents: documents.map((item) => item.text),
+    // 0 = normal document, 1 = listed inside another one, ...
+    documentLevels: documents.map((item) => item.level),
+    // true = one item of this group is enough / only needed in some cases
+    documentAnyOf: documents.map((item) => item.anyOf),
+    documentOptional: documents.map((item) => item.optional),
+    // true = a remark (for example "further documents may be requested"), not a document
+    documentNotes: documents.map((item) => item.note),
+  };
+}
 
 function buildTeaserFallback(description?: unknown): string {
   if (typeof description !== "string" || !description.trim()) return "";
@@ -189,7 +210,7 @@ catalogRoutes.get("/services/:_id", async (req, res) => {
   }
 
   if (lang === "de") {
-    res.json({ ...service, lang: "de", isAiTranslated: false });
+    res.json(withDocuments({ ...service, lang: "de", isAiTranslated: false }));
     return;
   }
 
@@ -199,16 +220,19 @@ catalogRoutes.get("/services/:_id", async (req, res) => {
   }).lean();
 
   if (!translation) {
-    res.json({
-      ...service,
-      lang: "de",
-      isAiTranslated: false,
-      translationMissing: true,
-    });
+    res.json(
+      withDocuments({
+        ...service,
+        lang: "de",
+        isAiTranslated: false,
+        translationMissing: true,
+      }),
+    );
     return;
   }
 
-  res.json({
+  res.json(
+    withDocuments({
     ...service,
     name: translation.name,
     teaser: translation.teaser,
@@ -221,5 +245,6 @@ catalogRoutes.get("/services/:_id", async (req, res) => {
     ),
     lang,
     isAiTranslated: true,
-  });
+    }, service.details),
+  );
 });

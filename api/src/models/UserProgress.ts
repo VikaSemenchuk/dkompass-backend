@@ -20,6 +20,10 @@ const userProgressSchema = new Schema(
     completedSteps: { type: [String], default: [] },
     inProgressSteps: { type: [String], default: [] },
     steps: { type: [stepProgressSchema], default: [] },
+    // Documents the user ticked, as "<pvogId>:<number of the document>".
+    checkedDocuments: { type: [String], default: [] },
+    // Situational documents the user confirmed apply to them ("<pvogId>:<index>").
+    appliedDocuments: { type: [String], default: [] },
     lastSituationKey: { type: String, default: null },
     lastCategoryKey: { type: String, default: null },
   },
